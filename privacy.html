@@ -73,13 +73,13 @@
 
   <section id="ru" lang="ru">
     <h2>Политика конфиденциальности расширения TrueEvents</h2>
-    <p class="updated">Дата обновления: 29.12.2026</p>
+    <p class="updated">Дата обновления: 30.12.2026</p>
     <p>TrueEvents - браузерное расширение (Manifest V3) с календарём юридических и LegalTech-событий: лекций, конференций, вебинаров и хакатонов, а также архивом прошедших событий с материалами.</p>
 
     <h3>Коротко</h3>
     <ul>
       <li>Расширение не собирает, не хранит на своих серверах и не передаёт третьим лицам персональные данные.</li>
-      <li>Расширение не собирает историю просмотров, cookies, IP-адреса, данные аналитики и телеметрию.</li>
+      <li>Мы не собираем историю просмотров, cookies, IP-адреса, данные аналитики и телеметрию. При обновлении списка событий IP-адрес запроса технически получает хостинг файла, GitHub Pages. Подробнее ниже.</li>
       <li>Регистрация и аккаунт не требуются.</li>
       <li>Закладки, фильтры, настройки и локальная копия списка событий хранятся только на устройстве пользователя.</li>
     </ul>
@@ -95,7 +95,7 @@
     <p>Эти данные не покидают устройство пользователя. Их можно удалить в любой момент, удалив расширение из браузера.</p>
 
     <h3>Обновление списка событий</h3>
-    <p>Список событий поставляется вместе с расширением. Если разработчик настроил адрес обновления базы (<code>EVENTS_DATA_URL</code>), расширение периодически запрашивает публичный файл <code>events.json</code> по этому адресу. Это обычный запрос на чтение по HTTPS (GET). Расширение не добавляет в него данные пользователя, его настройки или идентификаторы. Как и при любом обращении к сайту, сервер, на котором размещён файл, технически получает IP-адрес запроса; Евгений Иванищев, который предоставляет расширение TrueEvents, эти данные не собирает и не анализирует.</p>
+    <p>Список событий поставляется вместе с расширением. Чтобы обновлять его, расширение раз в несколько часов запрашивает публичный файл <code>events.json</code>. Сейчас файл размещён на GitHub Pages, сервисе GitHub. Это обычный запрос на чтение по HTTPS (GET). Расширение не добавляет в него данные пользователя, его настройки или идентификаторы. Как и при любом обращении к сайту, GitHub как хостинг технически получает IP-адрес запроса и обрабатывает технические данные соединения по своей политике конфиденциальности. Евгений Иванищев, который предоставляет расширение TrueEvents, эти данные не получает, не хранит и не анализирует.</p>
 
     <h3>Переходы на внешние сайты</h3>
     <p>Расширение открывает внешние страницы только по явному действию пользователя:</p>
@@ -123,13 +123,13 @@
 
   <section id="en" lang="en">
     <h2>Privacy Policy for the TrueEvents Extension</h2>
-    <p class="updated">Last updated: December 29, 2026</p>
+    <p class="updated">Last updated: December 30, 2026</p>
     <p>TrueEvents is a browser extension (Manifest V3) that provides a calendar of legal and LegalTech events: lectures, conferences, webinars and hackathons, plus an archive of past events with post-event materials.</p>
 
     <h3>Summary</h3>
     <ul>
       <li>The extension does not collect, store on its servers, or share personal data with third parties.</li>
-      <li>The extension does not collect browsing history, cookies, IP addresses, analytics or telemetry.</li>
+      <li>We do not collect browsing history, cookies, IP addresses, analytics or telemetry. When the event list is updated, the hosting provider of the file, GitHub Pages, technically receives the IP address of the request. See below.</li>
       <li>No registration or account is required.</li>
       <li>Bookmarks, filters, settings and the local copy of the event list are stored only on the user's device.</li>
     </ul>
@@ -145,7 +145,7 @@
     <p>This data never leaves the user's device. It can be removed at any time by uninstalling the extension.</p>
 
     <h3>Updating the event list</h3>
-    <p>The event list is bundled with the extension. If the developer configures an update address (<code>EVENTS_DATA_URL</code>), the extension periodically requests the public <code>events.json</code> file from that address. This is a plain read-only HTTPS GET request. The extension does not attach user data, settings or identifiers to it. As with any request to a website, the server hosting the file technically receives the IP address of the request; Evgenii Ivanishchev, who provides the TrueEvents extension, does not collect or analyze this data.</p>
+    <p>The event list is bundled with the extension. To keep it up to date, the extension requests the public <code>events.json</code> file every few hours. The file is currently hosted on GitHub Pages, a GitHub service. This is a plain read-only HTTPS GET request. The extension does not attach user data, settings or identifiers to it. As with any request to a website, GitHub as the hosting provider technically receives the IP address of the request and processes connection data under its own privacy statement. Evgenii Ivanishchev, who provides the TrueEvents extension, does not receive, store or analyze this data.</p>
 
     <h3>Links to external sites</h3>
     <p>The extension opens external pages only when the user explicitly clicks:</p>
