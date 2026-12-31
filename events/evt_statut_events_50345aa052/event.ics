@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_50345aa052@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270303
+SUMMARY:ОСНОВЫ СУДЕБНОЙ АНАЛИТИКИ: работа с документами судебной практики для практикующих юристов
+URL:https://statut.ru/events/9242-osnovy-sudebnoy-analitiki-rabota-s-dokumentami-sudebnoy-praktiki-dlya-praktikuyushchikh-yuristov/
+END:VEVENT
+END:VCALENDAR

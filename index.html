@@ -1,90 +1,72 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TrueEvents: афиша мероприятий для юристов / Legal Events &amp; Hackathons</title>
-<style>
-  :root {
-    --navy: #1E3A5F;
-    --bg: #F4F7FA;
-    --white: #FFFFFF;
-    --text: #142233;
-    --muted: #5B6B7C;
-    --border: #D8E1EB;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    font-size: 17px;
-    line-height: 1.6;
-  }
-  header {
-    background: var(--navy);
-    color: var(--white);
-    padding: 28px 20px;
-  }
-  header .inner, main { max-width: 820px; margin: 0 auto; }
-  header h1 { margin: 0; font-size: 28px; letter-spacing: 0.2px; }
-  header p { margin: 6px 0 0; color: #D8E1EB; font-size: 15px; }
-  main { padding: 24px 20px 56px; }
-  section {
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 24px 28px;
-    margin-bottom: 24px;
-  }
-  h2 { color: var(--navy); font-size: 24px; margin: 0 0 4px; }
-  h3 { color: var(--navy); font-size: 19px; margin: 26px 0 8px; }
-  .updated { color: var(--muted); margin: 0 0 16px; font-size: 15px; }
-  ul { padding-left: 22px; }
-  li { margin: 4px 0; }
-  code {
-    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    font-size: 0.92em;
-    background: var(--bg);
-    border: 1px solid var(--border);
-    border-radius: 5px;
-    padding: 1px 5px;
-  }
-  nav.lang { margin: 0 0 18px; font-size: 15px; }
-  nav.lang a { color: var(--navy); margin-right: 14px; }
-  @media (max-width: 560px) {
-    body { font-size: 16px; }
-    section { padding: 18px 18px; }
-    header h1 { font-size: 24px; }
-  }
-</style>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Афиша мероприятий для юристов: конференции, форумы, вебинары | TrueEvents</title>
+<meta name="description" content="TrueEvents - афиша юридических и LegalTech-событий: конференции, лекции, вебинары, хакатоны. Есть архив прошедших событий с материалами и бесплатные онлайн-курсы." />
+<link rel="canonical" href="https://trueevents.app/" />
+<link rel="alternate" hreflang="ru" href="https://trueevents.app/" />
+<link rel="alternate" hreflang="en" href="https://trueevents.app/en/" />
+<link rel="alternate" hreflang="x-default" href="https://trueevents.app/en/" />
+<meta property="og:title" content="Афиша мероприятий для юристов: конференции, форумы, вебинары | TrueEvents" />
+<meta property="og:description" content="TrueEvents - афиша юридических и LegalTech-событий: конференции, лекции, вебинары, хакатоны. Есть архив прошедших событий с материалами и бесплатные онлайн-курсы." />
+<meta property="og:url" content="https://trueevents.app/" />
+<meta property="og:image" content="https://trueevents.app/assets/og-ru.png" />
+<meta property="og:type" content="website" />
+
+<link rel="stylesheet" href="/assets/site.css" />
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "TrueEvents", "url": "https://trueevents.app/"}</script>
+
 </head>
 <body>
-<header>
-  <div class="inner">
-    <h1>TrueEvents</h1>
-    <p>Афиша мероприятий для юристов · Legal Events &amp; Hackathons</p>
+<header class="site"><div class="wrap">
+  <a href="/"><strong>TrueEvents</strong></a>
+  <nav class="menu"><a href="/events/">События</a><a href="/archive/">Архив</a><a href="/learn/">Учиться</a><a href="/about/">О проекте</a><a href="/suggest/">Предложить событие</a></nav>
+  <div class="lang"><a href="/">RU</a> / <a href="/en/">EN</a></div>
+</div></header>
+<main class="wrap">
+<h1>TrueEvents: афиша мероприятий для юристов</h1>
+<p class="lead">TrueEvents - афиша юридических и LegalTech-событий: конференции, лекции, вебинары, хакатоны. Есть архив прошедших событий с материалами и бесплатные онлайн-курсы.</p><p class="hint">217 предстоящих событий · данные обновлены 30 декабря 2026</p>
+<div class="tabs" data-feed-tabs>
+  <button type="button" data-tab="upcoming">Предстоящие</button>
+  <button type="button" data-tab="learn">Учиться</button>
+  <button type="button" data-tab="saved">Интересно</button>
+  <button type="button" data-tab="archive">Архив</button>
+</div>
+<section data-feed data-tab="upcoming" data-today="2026-12-30" hidden>
+  <button class="filter-toggle" type="button" data-filter-toggle aria-expanded="false">Фильтры</button>
+  <div class="filters" data-filter-panel>
+    <label>Специализация<select name="spec"><option value="all">Все темы</option><option value="bankruptcy">Банкротство</option><option value="arbitration">Арбитраж и споры</option><option value="criminal">Уголовное право</option><option value="corporate">Корпоративное и M&amp;A</option><option value="tax">Налоги</option><option value="ip">ИС и IT</option><option value="ai_legaltech">ИИ и LegalTech</option><option value="labor">Трудовое право</option><option value="general">Общие юридические</option></select></label>
+    <label>Страна<select name="country"><option value="all">Все страны</option><option value="AE">ОАЭ</option><option value="AT">Австрия</option><option value="BE">Бельгия</option><option value="CA">Канада</option><option value="CH">Швейцария</option><option value="DE">Германия</option><option value="DK">Дания</option><option value="EE">Эстония</option><option value="ES">Испания</option><option value="FR">Франция</option><option value="GB">Великобритания</option><option value="HK">Гонконг</option><option value="IN">Индия</option><option value="IT">Италия</option><option value="JP">Япония</option><option value="KZ">Казахстан</option><option value="LV">Латвия</option><option value="NL">Нидерланды</option><option value="QA">Катар</option><option value="RO">Румыния</option><option value="RU">Россия</option><option value="SA">Саудовская Аравия</option><option value="SE">Швеция</option><option value="SG">Сингапур</option><option value="US">США</option></select></label>
+    <label>Формат<select name="format"><option value="all">Все</option><option value="online">Онлайн</option><option value="offline">Офлайн</option></select></label>
+    <label>Период<select name="period"><option value="all">Все</option><option value="week">Эта неделя</option><option value="month">Ближайшие 30 дней</option></select></label>
+    <label>Тип<select name="type"><option value="all">Все типы</option><option value="hackathon">Хакатоны</option></select></label>
+    <label>Язык событий<select name="language"><option value="all">Все</option><option value="ru">RU</option><option value="en">EN</option></select></label>
+    <label><span>С часами CLE/CPD</span><input name="cle" type="checkbox" /></label>
+    <label><span>Бесплатно</span><input name="free" type="checkbox" /></label>
   </div>
-</header>
-<main>
-  <nav class="lang"><a href="#ru">Русский</a><a href="#en">English</a></nav>
-
-  <section id="ru" lang="ru">
-    <h2>TrueEvents: афиша мероприятий для юристов</h2>
-    <p class="updated">Браузерное расширение</p>
-    <p>TrueEvents - афиша юридических и LegalTech-событий в России, США, Канаде, Европе и других странах: конференции, лекции, вебинары, хакатоны. В ней также архив прошедших событий с материалами и подборка бесплатных онлайн-курсов, которые можно пройти в любое время. События с зачётом часов CLE/CPD отмечены отдельным значком.</p>
-    <p><a href="./privacy.html">Политика конфиденциальности</a> · <a href="./terms.html">Условия использования</a></p>
-    <p>Контакт: <a href="mailto:trueevents.app@gmail.com">trueevents.app@gmail.com</a></p>
-  </section>
-
-  <section id="en" lang="en">
-    <h2>TrueEvents: Legal Events &amp; Hackathons</h2>
-    <p class="updated">Browser extension</p>
-    <p>TrueEvents is a curated schedule of legal and legal tech events in the US, Canada, Europe and other countries: conferences, lectures, webinars and hackathons. It also has an archive of past events with post-event materials and a selection of free online courses you can take at any time. Events that offer CLE/CPD credit are marked with a badge.</p>
-    <p><a href="./privacy.html">Privacy Policy</a> · <a href="./terms.html">Terms of Use</a></p>
-    <p>Contact: <a href="mailto:trueevents.app@gmail.com">trueevents.app@gmail.com</a></p>
-  </section>
+  <p data-feed-notice hidden></p>
+  <div data-feed-list></div>
+</section>
+<div data-static-list>
+<article class="card"><p class="meta">28 декабря 2026 - 1 января 2027 · Paris</p><h2><a href="/events/evt_legaltech_events_b58fe210e2/">RegTech and SupTech: Compliance Automation and Digital Supervision</a></h2></article><article class="card"><p class="meta">30 декабря 2026</p><h2><a href="/events/evt_legaltech_events_d32d340314/">Cross-Exam Made Simple (Part 2): Impeachment by Inconsistent Statement – Live Online CLE Webcast</a></h2></article><article class="card"><p class="meta">30 декабря 2026 · Chattanooga</p><h2><a href="/events/evt_legaltech_events_95093d6dc1/">Drawing the Line: Setting Client Boundaries in Our Hyperconnected World – Live Online CLE Webcast</a></h2></article><article class="card"><p class="meta">30 декабря 2026</p><h2><a href="/events/evt_legaltech_events_a89cb875c7/">When AI Waives Privilege: Attorney-Client Confidentiality and Work Product After the 2026 Federal Decisions</a></h2></article><article class="card"><p class="meta">31 декабря 2026 · Chattanooga</p><h2><a href="/events/evt_legaltech_events_ae3f2399b1/">Breaking Implicit Bias: Leveraging Narratives to Counteract Bias in the Judicial System</a></h2></article><article class="card"><p class="meta">31 декабря 2026 · Chattanooga</p><h2><a href="/events/evt_legaltech_events_2639848821/">Breaking Implicit Bias: Stronger Legal Cases With Powerful Storytelling – Live Online CLE Webcast</a></h2></article><article class="card"><p class="meta">1 января 2027 · Miami</p><h2><a href="/events/evt_legaltech_events_455470741c/">Future Contracts Miami</a></h2></article><article class="card"><p class="meta">1 января 2027 · Davos</p><h2><a href="/events/evt_legaltech_events_b4c857c8d6/">Generative Legal Davos 2027</a></h2></article><article class="card"><p class="meta">5-6 января 2027 · Stockholm</p><h2><a href="/events/evt_legaltech_events_3149327686/">International Conference on AI, Law &amp; Digital Governance (ICAILDG 2027)</a></h2></article><article class="card"><p class="meta">6 января 2027 · Chattanooga</p><h2><a href="/events/evt_legaltech_events_61454e59b6/">How to Win Tech Vendor Disputes</a></h2></article>
+<p class="hint">Полный список и страницы событий доступны без скриптов.</p>
+<p class="hint"><a href="/country/ru/">Россия</a> · <a href="/country/online/">Онлайн-мероприятия и вебинары для юристов</a> · <a href="/free/">Бесплатные мероприятия для юристов</a> · <a href="/cle/">События с зачётом часов CLE/CPD</a> · <a href="/learn/">Бесплатные онлайн-курсы для юристов</a></p>
+</div>
+<script>window.TRUEEVENTS_STRINGS = {"nav.events": "События", "nav.archive": "Архив", "nav.learn": "Учиться", "nav.about": "О проекте", "nav.suggest": "Предложить событие", "nav.data": "Для разработчиков", "tab.upcoming": "Предстоящие", "tab.learn": "Учиться", "tab.saved": "Интересно", "tab.archive": "Архив", "filter.open": "Фильтры", "filter.close": "Скрыть фильтры", "filter.free": "Бесплатно", "filter.language": "Язык событий", "home.h1": "TrueEvents: афиша мероприятий для юристов", "home.title": "Афиша мероприятий для юристов: конференции, форумы, вебинары | TrueEvents", "home.lead": "TrueEvents - афиша юридических и LegalTech-событий: конференции, лекции, вебинары, хакатоны. Есть архив прошедших событий с материалами и бесплатные онлайн-курсы.", "events.h1": "Юридические конференции и форумы {year}", "events.title": "Юридические конференции и форумы {year}: мероприятия для юристов | TrueEvents", "learn.h1": "Бесплатные онлайн-курсы для юристов", "learn.title": "Бесплатные онлайн-курсы для юристов | TrueEvents", "archive.h1": "Архив юридических мероприятий", "archive.title": "Архив юридических мероприятий | TrueEvents", "about.h1": "О проекте", "about.title": "О проекте TrueEvents | TrueEvents", "suggest.h1": "Предложить событие", "suggest.title": "Предложить событие | TrueEvents", "data.h1": "Для разработчиков и ИИ-ассистентов", "data.title": "Для разработчиков и ИИ-ассистентов | TrueEvents", "cle.h1": "События с зачётом часов CLE/CPD", "cle.title": "События с зачётом часов CLE/CPD | TrueEvents", "free.h1": "Бесплатные мероприятия для юристов", "free.title": "Бесплатные мероприятия для юристов | TrueEvents", "online.h1": "Онлайн-мероприятия и вебинары для юристов", "online.title": "Онлайн-мероприятия и вебинары для юристов | TrueEvents", "topic.ai_legaltech.h1": "Legal tech: мероприятия и хакатоны для юристов", "topic.bankruptcy.h1": "Конференции по банкротству", "topic.arbitration.h1": "Конференции по арбитражу и спорам", "topic.corporate.h1": "Корпоративные конференции для юристов", "topic.tax.h1": "Налоговые конференции для юристов", "topic.ip.h1": "Конференции по интеллектуальной собственности", "topic.criminal.h1": "Конференции по уголовному праву", "topic.labor.h1": "Конференции по трудовому праву", "topic.general.h1": "Общие юридические конференции", "month.h1": "Юридические конференции и форумы в {month} {year}", "country.h1": "Юридические конференции и форумы {place}", "city.h1": "Юридические мероприятия в городе {city}", "date.tbd": "дата уточняется", "date.tbdBanner": "Дата уточняется", "date.planned": "Запланировано на {month} (ориентировочно, по прошлым годам), дата уточняется", "status.cancelled": "Событие отменено", "status.postponed": "Событие перенесено", "status.past": "Архив", "price.tba": "цена уточняется", "price.seeOrganizer": "цена на сайте организатора", "format.tba": "формат уточняется", "cle.hint": "Организатор указывает, что событие даёт часы CLE/CPD. Зачёт уточняйте у организатора и в органе, который ведёт ваш допуск к практике.", "learn.anyCountry": "Для любой страны", "home.updated": "{n} предстоящих событий · данные обновлены {date}", "cle.page": "События с отметкой CLE/CPD указаны организаторами как дающие зачёт часов CLE или CPD. Правила зачёта различаются по штатам и провинциям. Перед регистрацией уточните зачёт у организатора и в органе, который ведёт ваш допуск к практике.", "desc.original": "Описание на языке источника", "action.ics": "Добавить в календарь (.ics)", "action.site": "Открыть официальный сайт", "action.course": "Открыть страницу курса", "action.save": "Интересно", "action.unsave": "Убрать из интересного", "action.hide": "Скрыть", "hide.done": "Скрыто", "hide.undo": "Отменить", "checked.at": "проверено {date}", "similar": "Похожие события", "prev.edition": "Прошлый выпуск", "next.edition": "Следующий выпуск", "materials": "Материалы после события", "reviews": "Независимые обзоры", "error.report": "Нашли ошибку?", "extension.block": "Та же лента есть в расширении TrueEvents для Chrome.", "store.install": "Установить расширение для Chrome", "footer.cc": "Данные: CC BY 4.0, ссылка на TrueEvents обязательна", "footer.terms": "Условия", "footer.privacy": "Конфиденциальность", "noscript.more": "Полный список и страницы событий доступны без скриптов.", "empty": "По текущим фильтрам ничего нет.", "suggest.disabled": "Форма пока не принимает заявки на сайте.", "suggest.ruPlaceholder": "Форма предложения события скоро появится на этой странице.", "suggest.mailto": "Написать на почту продукта", "suggest.otherLang": "English form", "suggest.required": "Официальная страница обязательна.", "notfound.h1": "Страница не найдена", "notfound.lead": "Такой страницы нет. Перейдите к списку событий.", "removed.lead": "Страница снята. Перейти к списку событий.", "month.1": "январе", "month.2": "феврале", "month.3": "марте", "month.4": "апреле", "month.5": "мае", "month.6": "июне", "month.7": "июле", "month.8": "августе", "month.9": "сентябре", "month.10": "октябре", "month.11": "ноябре", "month.12": "декабре", "monthNom.1": "январь", "monthNom.2": "февраль", "monthNom.3": "март", "monthNom.4": "апрель", "monthNom.5": "май", "monthNom.6": "июнь", "monthNom.7": "июль", "monthNom.8": "август", "monthNom.9": "сентябрь", "monthNom.10": "октябрь", "monthNom.11": "ноябрь", "monthNom.12": "декабрь", "monthGen.1": "января", "monthGen.2": "февраля", "monthGen.3": "марта", "monthGen.4": "апреля", "monthGen.5": "мая", "monthGen.6": "июня", "monthGen.7": "июля", "monthGen.8": "августа", "monthGen.9": "сентября", "monthGen.10": "октября", "monthGen.11": "ноября", "monthGen.12": "декабря"}; window.TRUEEVENTS_COUNTRIES = {"RU": {"ru": "Россия", "en": "Russia", "ru_in": "в России", "en_in": "in Russia"}, "US": {"ru": "США", "en": "United States", "ru_in": "в США", "en_in": "in the United States"}, "CA": {"ru": "Канада", "en": "Canada", "ru_in": "в Канаде", "en_in": "in Canada"}, "GB": {"ru": "Великобритания", "en": "United Kingdom", "ru_in": "в Великобритании", "en_in": "in the United Kingdom"}, "AE": {"ru": "ОАЭ", "en": "UAE", "ru_in": "в ОАЭ", "en_in": "in the UAE"}, "CH": {"ru": "Швейцария", "en": "Switzerland", "ru_in": "в Швейцарии", "en_in": "in Switzerland"}, "DK": {"ru": "Дания", "en": "Denmark", "ru_in": "в Дании", "en_in": "in Denmark"}, "HK": {"ru": "Гонконг", "en": "Hong Kong", "ru_in": "в Гонконге", "en_in": "in Hong Kong"}, "NL": {"ru": "Нидерланды", "en": "Netherlands", "ru_in": "в Нидерландах", "en_in": "in the Netherlands"}, "QA": {"ru": "Катар", "en": "Qatar", "ru_in": "в Катаре", "en_in": "in Qatar"}, "SA": {"ru": "Саудовская Аравия", "en": "Saudi Arabia", "ru_in": "в Саудовской Аравии", "en_in": "in Saudi Arabia"}, "DE": {"ru": "Германия", "en": "Germany", "ru_in": "в Германии", "en_in": "in Germany"}, "JP": {"ru": "Япония", "en": "Japan", "ru_in": "в Японии", "en_in": "in Japan"}, "SE": {"ru": "Швеция", "en": "Sweden", "ru_in": "в Швеции", "en_in": "in Sweden"}, "EE": {"ru": "Эстония", "en": "Estonia", "ru_in": "в Эстонии", "en_in": "in Estonia"}, "FR": {"ru": "Франция", "en": "France", "ru_in": "во Франции", "en_in": "in France"}, "IT": {"ru": "Италия", "en": "Italy", "ru_in": "в Италии", "en_in": "in Italy"}, "RO": {"ru": "Румыния", "en": "Romania", "ru_in": "в Румынии", "en_in": "in Romania"}, "SG": {"ru": "Сингапур", "en": "Singapore", "ru_in": "в Сингапуре", "en_in": "in Singapore"}, "IN": {"ru": "Индия", "en": "India", "ru_in": "в Индии", "en_in": "in India"}, "ES": {"ru": "Испания", "en": "Spain", "ru_in": "в Испании", "en_in": "in Spain"}, "LV": {"ru": "Латвия", "en": "Latvia", "ru_in": "в Латвии", "en_in": "in Latvia"}, "KZ": {"ru": "Казахстан", "en": "Kazakhstan", "ru_in": "в Казахстане", "en_in": "in Kazakhstan"}, "AT": {"ru": "Австрия", "en": "Austria", "ru_in": "в Австрии", "en_in": "in Austria"}, "BE": {"ru": "Бельгия", "en": "Belgium", "ru_in": "в Бельгии", "en_in": "in Belgium"}, "CN": {"ru": "Китай", "en": "China", "ru_in": "в Китае", "en_in": "in China"}, "INT": {"ru": "Международные", "en": "International", "ru_in": "международные", "en_in": "international"}, "online": {"ru": "Онлайн", "en": "Online", "ru_in": "онлайн", "en_in": "online"}};</script>
+<script src="/assets/shared/core.js"></script>
+<script src="/assets/shared/feed.js"></script>
+<section class="panel"><p>Та же лента есть в расширении TrueEvents для Chrome.</p><p><a class="btn primary" href="https://chromewebstore.google.com/detail/iipdibcoabihcibkkfljmkhfaajblbif" rel="noopener noreferrer">Установить расширение для Chrome</a></p></section>
 </main>
+<footer class="site"><div class="wrap">
+  <span>Данные: CC BY 4.0, ссылка на TrueEvents обязательна</span>
+  <a href="/terms.html">Условия</a>
+  <a href="/privacy.html">Конфиденциальность</a>
+  <a href="mailto:trueevents.app@gmail.com">trueevents.app@gmail.com</a>
+  <p><a class="btn primary" href="https://chromewebstore.google.com/detail/iipdibcoabihcibkkfljmkhfaajblbif" rel="noopener noreferrer">Установить расширение для Chrome</a></p>
+</div></footer>
+
 </body>
 </html>

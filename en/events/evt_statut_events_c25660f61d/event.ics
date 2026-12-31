@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_c25660f61d@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270605
+SUMMARY:ПРАВА НА РЕЗУЛЬТАТЫ ИНТЕЛЛЕКТУАЛЬНОЙ ДЕЯТЕЛЬНОСТИ: комментарий изменений и практика применения IV Части ГК РФ
+URL:https://statut.ru/events/9586-prava-na-rezultaty-intellektualnoy-deyatelnosti-kommentariy-izmeneniy-i-praktika-primeneniya-iv-chas/
+END:VEVENT
+END:VCALENDAR

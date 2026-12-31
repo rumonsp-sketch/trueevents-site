@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_legaltech_events_61454e59b6@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:How to Win Tech Vendor Disputes
+URL:https://www.legaltechevents.com/events/2027/how-to-win-tech-vendor-disputes-live-online-cle-webcast-chattanooga-tn
+END:VEVENT
+END:VCALENDAR

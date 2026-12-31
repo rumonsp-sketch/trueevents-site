@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_13be05f7cd@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20271123
+SUMMARY:Организация и техника договорной работы (вечерняя форма обучения)
+URL:https://statut.ru/events/11889-organizatsiya-i-tekhnika-dogovornoy-raboty-vechernyaya-forma-obucheniya/
+END:VEVENT
+END:VCALENDAR

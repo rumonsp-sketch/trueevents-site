@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_432a851cd6@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270710
+SUMMARY:НАЛОГОВАЯ БЕЗОПАСНОСТЬ: управление налоговыми рисками\, налоговый контроль и защита прав налогоплательщика
+URL:https://statut.ru/events/10109-nalogovaya-bezopasnost-upravlenie-nalogovymi-riskami-nalogovyy-kontrol-i-zashchita-prav-nalogoplatel/
+END:VEVENT
+END:VCALENDAR

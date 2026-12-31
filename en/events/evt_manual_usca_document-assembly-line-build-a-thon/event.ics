@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_usca_document-assembly-line-build-a-thon@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Document Assembly Line Build-a-Thon
+URL:https://suffolklitlab.org/events/
+END:VEVENT
+END:VCALENDAR

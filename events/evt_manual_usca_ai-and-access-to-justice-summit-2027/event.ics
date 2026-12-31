@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_usca_ai-and-access-to-justice-summit-2027@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270324
+SUMMARY:AI and Access to Justice Summit 2027
+URL:https://conferences.law.stanford.edu/ai-a2j-2027/
+END:VEVENT
+END:VCALENDAR

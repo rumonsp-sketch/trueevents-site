@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_legaltech_events_10a4b1b4e0@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270122
+SUMMARY:Dad\, Esq. Virtual Summit 2027
+URL:https://www.legaltechevents.com/events/2027/dad-esq-virtual-summit-12b36c92-f2fa-4e29-ba00-fb47b64ff72f
+END:VEVENT
+END:VCALENDAR

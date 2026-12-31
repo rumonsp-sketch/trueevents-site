@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_ip_forum_mgua_2027@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270214
+SUMMARY:XV Международный юридический форум «Правовая защита интеллектуальной собственности: проблемы теории и практики» (IP Форум)
+URL:https://ipforum2027.ru/
+END:VEVENT
+END:VCALENDAR

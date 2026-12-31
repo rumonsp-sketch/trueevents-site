@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_m_logos_33e2ee2dfa@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Авторская онлайн-лекция Николая Андрианова «Строительные споры в практике Верховного Суда РФ: итоги 2026 года»
+URL:https://m-logos.ru/online_lectures/avtorskaya-onlajn-lekcziya-nikolaya-andrianova-stroitelnye-spory-v-praktike-verhovnogo-suda-rf-itogi-2026-goda/206588_13012027/
+END:VEVENT
+END:VCALENDAR

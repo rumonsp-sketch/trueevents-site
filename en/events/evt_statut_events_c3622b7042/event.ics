@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_c3622b7042@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270219
+SUMMARY:Ценные бумаги 2027: новое регулирование и судебная практика
+URL:https://statut.ru/events/9926-tsennye-bumagi-2027-novoe-regulirovanie-i-sudebnaya-praktika/
+END:VEVENT
+END:VCALENDAR

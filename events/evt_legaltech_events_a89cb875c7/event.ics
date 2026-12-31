@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_legaltech_events_a89cb875c7@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:When AI Waives Privilege: Attorney-Client Confidentiality and Work Product After the 2026 Federal Decisions
+URL:https://www.legaltechevents.com/events/2026/when-ai-waives-privilege-attorney-client-confidentiality-and-work-product-after-the-federal-decisions
+END:VEVENT
+END:VCALENDAR

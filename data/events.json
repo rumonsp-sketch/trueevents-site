@@ -1,52 +1,6 @@
 {
   "schema_version": "1.0",
   "generated_at": "2026-12-30T13:39:04+03:00",
-  "run_meta": {
-    "sources": [
-      {
-        "source_id": "statut_events",
-        "url": "https://statut.ru/events/",
-        "ok": true,
-        "count": 68,
-        "error": null
-      },
-      {
-        "source_id": "m_logos",
-        "url": "https://m-logos.ru/online_lectures/",
-        "ok": true,
-        "count": 6,
-        "error": null
-      },
-      {
-        "source_id": "kommersant_events_law",
-        "url": "https://events.kommersant.ru/yurisprudencziya/",
-        "ok": true,
-        "count": 3,
-        "error": null
-      },
-      {
-        "source_id": "lexisnexis_middle_east_events",
-        "url": "https://www.lexis.ae/event-type/single-event/feed/",
-        "ok": true,
-        "count": 5,
-        "error": null
-      },
-      {
-        "source_id": "legaltech_events",
-        "url": "https://www.legaltechevents.com/events.rss",
-        "ok": true,
-        "count": 48,
-        "error": null
-      }
-    ],
-    "manual_count": 4,
-    "archive_count": 30,
-    "scraped_count": 130,
-    "invalid_count": 0,
-    "invalid": [],
-    "event_count": 264,
-    "course_count": 24
-  },
   "events": [
     {
       "schema_version": "1.0",
@@ -74,8 +28,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "Swiss Arbitration Association",
-        "url": "https://www.swissarbitration.org/",
-        "contact_email": null
+        "url": "https://www.swissarbitration.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -130,8 +83,7 @@
       "price_note": "Цена не проверена",
       "organizer": {
         "name": "Московский государственный юридический университет имени О.Е. Кутафина (МГЮА)",
-        "url": "https://msal.ru/",
-        "contact_email": "ipforum2027@mail.ru"
+        "url": "https://msal.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -187,8 +139,7 @@
       "price_note": "Цена не проверена",
       "organizer": {
         "name": "Компания «Гарант»",
-        "url": "https://ltd.garant.ru/",
-        "contact_email": null
+        "url": "https://ltd.garant.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -221,8 +172,7 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true,
-      "notes": "ltd.garant.ru отвечает 403 с нашего сервера. Полная запись находится в системе ГАРАНТ и требует регистрации. Условия доступа к полной записи на seminar.garant.ru указаны как «Бесплатно», на ltd.garant.ru (по данным поиска) - платно; цену пометить как непроверенную. Сторонний перезалив выступления В. Наумова на RuTube снят."
+      "archive_entry": true
     },
     {
       "schema_version": "1.0",
@@ -250,8 +200,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "ALM",
-        "url": "https://www.event.law.com/legalweek",
-        "contact_email": null
+        "url": "https://www.event.law.com/legalweek"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -302,8 +251,7 @@
       "language": "en",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true,
-      "notes": "Пост-материал - официальная программа (видеозаписей в открытом доступе не найдено). Обзоры Opus 2 и Steno написаны компаниями-участниками рынка LegalTech, то есть сторонними, но не нейтральными СМИ."
+      "archive_entry": true
     },
     {
       "schema_version": "1.0",
@@ -333,8 +281,7 @@
       "price_note": "Цена не проверена",
       "organizer": {
         "name": "Деловое издание «Ведомости»",
-        "url": "https://events.vedomosti.ru/",
-        "contact_email": null
+        "url": "https://events.vedomosti.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -496,8 +443,7 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true,
-      "notes": "Дата: страница Ведомостей указывает «19 марта - 20 марта 2026», а запись и обзор «Экономики и жизни» - 20 марта 2026. Записано 19-20 марта, день 19.03 требует проверки. Файл записи «ЗАПИСЬ. Юридический форум. 20 марта 2026» на странице помечен замком (доступ к материалу), поэтому как открытая ссылка указан встроенный плеер VK."
+      "archive_entry": true
     },
     {
       "schema_version": "1.0",
@@ -525,8 +471,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "Paris Arbitration Week",
-        "url": "https://parisarbitrationweek.com/",
-        "contact_email": null
+        "url": "https://parisarbitrationweek.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -658,8 +603,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "CodeX, The Stanford Center for Legal Informatics",
-        "url": "https://conferences.law.stanford.edu/futurelaw2027/",
-        "contact_email": null
+        "url": "https://conferences.law.stanford.edu/futurelaw2027/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -714,8 +658,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "Legal Geek",
-        "url": "https://www.legalgeek.co/",
-        "contact_email": null
+        "url": "https://www.legalgeek.co/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -798,8 +741,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "CodeX, The Stanford Center for Legal Informatics",
-        "url": "https://conferences.law.stanford.edu/futurelaw2027/",
-        "contact_email": null
+        "url": "https://conferences.law.stanford.edu/futurelaw2027/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -932,8 +874,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "Corporate Legal Operations Consortium (CLOC)",
-        "url": "https://cloc.org/",
-        "contact_email": null
+        "url": "https://cloc.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -988,8 +929,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "London International Disputes Week (LIDW)",
-        "url": "https://lidw.co.uk/",
-        "contact_email": null
+        "url": "https://lidw.co.uk/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -1065,8 +1005,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "Bucharest Arbitration Days",
-        "url": "https://ro.linkedin.com/company/bucharest-arbitration-days",
-        "contact_email": null
+        "url": "https://ro.linkedin.com/company/bucharest-arbitration-days"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -1191,8 +1130,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "Lexpo",
-        "url": "https://lexpo.com/",
-        "contact_email": null
+        "url": "https://lexpo.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -1247,8 +1185,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "LegalTechTalk",
-        "url": "https://www.legaltech-talk.com/",
-        "contact_email": null
+        "url": "https://www.legaltech-talk.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -1312,8 +1249,7 @@
       "price_note": "Цена не проверена",
       "organizer": {
         "name": "Министерство юстиции Российской Федерации и Фонд Росконгресс",
-        "url": "https://legalforum.info/",
-        "contact_email": null
+        "url": "https://legalforum.info/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -1484,8 +1420,7 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true,
-      "notes": "Официальный сайт legalforum.info отвечает 401 с нашего сервера, поэтому официальный сборник взят с CDN legalforum.info (PDF открывается, 200), а обзор итогов - с Коммерсанта. Даты 24-26 июня 2026 указаны в сборнике Минюста."
+      "archive_entry": true
     },
     {
       "schema_version": "1.0",
@@ -1513,8 +1448,7 @@
       "price_note": "Цена не проверена",
       "organizer": {
         "name": "Коммерсантъ",
-        "url": "https://events.kommersant.ru/",
-        "contact_email": null
+        "url": "https://events.kommersant.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -1569,8 +1503,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "International Legal Technology Association (ILTA)",
-        "url": "https://www.iltanet.org/",
-        "contact_email": null
+        "url": "https://www.iltanet.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -1675,8 +1608,7 @@
       "price_note": "Цена не проверена",
       "organizer": {
         "name": "ТехнологИИ Права",
-        "url": "https://tech-pravo.ru/",
-        "contact_email": null
+        "url": "https://tech-pravo.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -1709,8 +1641,7 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true,
-      "notes": "Организатор пишет, что записи выступлений пока не опубликованы, а презентации доступны в кабинете после отзыва. ПравоТех публично заявила о непричастности к конференции «ТехнологИИ Права 2026», это отдельный организатор."
+      "archive_entry": true
     },
     {
       "schema_version": "1.0",
@@ -1740,8 +1671,7 @@
       "price_note": "For IBA members 3895 EUR, for non-members 4650 EUR (conference page)",
       "organizer": {
         "name": "International Bar Association",
-        "url": "https://www.ibanet.org/",
-        "contact_email": null
+        "url": "https://www.ibanet.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -1937,8 +1867,7 @@
       "language": "en",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true,
-      "notes": "Цифры участников расходятся: IBA пишет «более 6000 из 130 юрисдикций», Leaders League - «более 6400 из 120 стран». Цены указаны в EUR на странице конференции IBA."
+      "archive_entry": true
     },
     {
       "schema_version": "1.0",
@@ -1966,8 +1895,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "Legal Geek",
-        "url": "https://www.legalgeek.co/",
-        "contact_email": null
+        "url": "https://www.legalgeek.co/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2045,8 +1973,7 @@
       "price_note": "Цена не проверена",
       "organizer": {
         "name": "Компания «Гарант»",
-        "url": "https://www.garant.ru/",
-        "contact_email": null
+        "url": "https://www.garant.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2123,8 +2050,7 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true,
-      "notes": "conf.garant.ru и garant.ru отвечают 403 с нашего сервера. Открытой видеозаписи не найдено: по данным Законии, запись выступлений можно приобрести. Материалы - вторичные обзоры и страница партнёра Гаранта; официальный дайджест на garant.ru проверить с VPS в Казахстане. Формат hybrid указан по упоминанию видеотрансляции в обзоре Законии."
+      "archive_entry": true
     },
     {
       "schema_version": "1.0",
@@ -2152,8 +2078,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "Hong Kong International Arbitration Centre (HKIAC)",
-        "url": "https://www.hkiac.org/",
-        "contact_email": null
+        "url": "https://www.hkiac.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2231,8 +2156,7 @@
       "price_note": "Цена не проверена",
       "organizer": {
         "name": "Исследовательский центр частного права имени С.С. Алексеева при Президенте РФ",
-        "url": "https://privlaw.ru/",
-        "contact_email": null
+        "url": "https://privlaw.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2282,8 +2206,7 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true,
-      "notes": "Язык выступлений в видеозаписях отдельно не проверялся; страницы записей на русском."
+      "archive_entry": true
     },
     {
       "schema_version": "1.0",
@@ -2313,8 +2236,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "Department of Justice, Hong Kong SAR",
-        "url": "https://www.legalweek.hk/en/",
-        "contact_email": null
+        "url": "https://www.legalweek.hk/en/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2385,8 +2307,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "Dubai Arbitration Week",
-        "url": "https://www.dubaiarbitrationweek.com/",
-        "contact_email": null
+        "url": "https://www.dubaiarbitrationweek.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2441,8 +2362,7 @@
       "price_note": "Бесплатно",
       "organizer": {
         "name": "Юридический институт «М-Логос»",
-        "url": "https://m-logos.ru/",
-        "contact_email": null
+        "url": "https://m-logos.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2475,8 +2395,7 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true,
-      "notes": "Это записанная видеолекция, а не живое мероприятие: дата проведения не указана, start_at = дата публикации записи на YouTube (18.11.2026), помечено как непроверенное. Презентация доступна после бесплатной регистрации."
+      "archive_entry": true
     },
     {
       "schema_version": "1.0",
@@ -2504,8 +2423,7 @@
       "price_note": "Цена не проверена",
       "organizer": {
         "name": "Коммерсантъ",
-        "url": "https://events.kommersant.ru/",
-        "contact_email": null
+        "url": "https://events.kommersant.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2561,8 +2479,7 @@
       "price_note": "Цена не проверена",
       "organizer": {
         "name": "Ассоциация юристов России (Башкортостанское отделение)",
-        "url": "https://alrf.ru/",
-        "contact_email": null
+        "url": "https://alrf.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2614,8 +2531,7 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true,
-      "notes": "Дата окончания форума не проверена. Организатор указан по сообщениям АЮР, точный состав организаторов не проверен. source_id условный: отдельного источника этого форума в sources.json нет. Видео - короткий новостной сюжет, не запись заседаний."
+      "archive_entry": true
     },
     {
       "schema_version": "1.0",
@@ -2644,8 +2560,7 @@
       "price_note": "Цена не проверена",
       "organizer": {
         "name": "Исследовательский центр частного права имени С.С. Алексеева при Президенте РФ",
-        "url": "https://privlaw.ru/",
-        "contact_email": null
+        "url": "https://privlaw.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2742,8 +2657,7 @@
       "language": "ru/en",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true,
-      "notes": "На privlaw.ru/videos/ есть и другие записи конференции (сессии 2-6, брифинг Секретариата). У страниц «Подведение итогов» и «Круглый стол» встроен один и тот же ролик сессии 6, поэтому они не включены."
+      "archive_entry": true
     },
     {
       "schema_version": "1.0",
@@ -2772,8 +2686,7 @@
       "price_note": "Бесплатно",
       "organizer": {
         "name": "Юридический институт «М-Логос»",
-        "url": "https://m-logos.ru/",
-        "contact_email": null
+        "url": "https://m-logos.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2806,8 +2719,7 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true,
-      "notes": "Записанная видеолекция: дата проведения не указана, start_at = дата публикации записи на YouTube (по UTC 13.12.2026, по Москве 14.12.2026), помечено как непроверенное."
+      "archive_entry": true
     },
     {
       "schema_version": "1.0",
@@ -2835,8 +2747,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2882,8 +2793,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2929,8 +2839,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2976,8 +2885,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3023,8 +2931,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3070,8 +2977,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3117,8 +3023,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3164,8 +3069,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3211,8 +3115,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3258,8 +3161,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3305,8 +3207,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3352,8 +3253,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3399,8 +3299,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3446,8 +3345,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3490,11 +3388,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ To be confirmed: attendance fee is not listed on the page",
+      "price_note": "To be confirmed: attendance fee is not listed on the page",
       "organizer": {
         "name": "Law & Technology Committee, School of Law, CHRIST (Deemed to be University), with the Centre for Artificial Intelligence",
-        "url": "https://ltcslcu.com/",
-        "contact_email": "techlaw@law.christuniversity.in"
+        "url": "https://ltcslcu.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3512,8 +3409,7 @@
       "language": "en",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ цена не указана"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -3541,8 +3437,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3588,8 +3483,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3634,11 +3528,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "UBC Allard School of Law, Law Commission of Ontario",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3665,7 +3558,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 4,
       "organizer_type": "university",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -3673,8 +3565,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -3702,8 +3593,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3749,8 +3639,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3796,8 +3685,7 @@
       "price_note": "Бесплатно",
       "organizer": {
         "name": "Юридический институт \"М-Логос\"",
-        "url": "https://m-logos.ru/",
-        "contact_email": null
+        "url": "https://m-logos.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3841,8 +3729,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3888,8 +3775,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3935,8 +3821,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3982,8 +3867,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4029,8 +3913,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4076,8 +3959,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4123,8 +4005,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4170,8 +4051,7 @@
       "price_note": "Бесплатно",
       "organizer": {
         "name": "Юридический институт \"М-Логос\"",
-        "url": "https://m-logos.ru/",
-        "contact_email": null
+        "url": "https://m-logos.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4215,8 +4095,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4263,8 +4142,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4311,8 +4189,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4358,8 +4235,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4405,8 +4281,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4452,8 +4327,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4499,8 +4373,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4546,8 +4419,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4594,8 +4466,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4641,8 +4512,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4688,8 +4558,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4735,8 +4604,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4782,8 +4650,7 @@
       "price_note": "Бесплатно",
       "organizer": {
         "name": "Юридический институт \"М-Логос\"",
-        "url": "https://m-logos.ru/",
-        "contact_email": null
+        "url": "https://m-logos.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4824,11 +4691,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "CBA Manitoba",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4854,7 +4720,6 @@
       "cle_cpd": true,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 6,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -4862,8 +4727,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ city unknown, cost unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -4891,8 +4755,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4938,8 +4801,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4985,8 +4847,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5032,8 +4893,7 @@
       "price_note": "Бесплатно",
       "organizer": {
         "name": "Юридический институт \"М-Логос\"",
-        "url": "https://m-logos.ru/",
-        "contact_email": null
+        "url": "https://m-logos.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5077,8 +4937,7 @@
       "price_note": "очно 28500 руб.; онлайн 28500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5119,11 +4978,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "Osgoode Hall Law School",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5150,7 +5008,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 5,
       "organizer_type": "university",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -5158,8 +5015,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -5187,8 +5043,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5234,8 +5089,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5281,8 +5135,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5328,8 +5181,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5375,8 +5227,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5420,11 +5271,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "Silicon Flatirons Center, University of Colorado Law School",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5451,7 +5301,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 5,
       "organizer_type": "university",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -5459,8 +5308,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -5488,8 +5336,7 @@
       "price_note": "Бесплатно",
       "organizer": {
         "name": "Юридический институт \"М-Логос\"",
-        "url": "https://m-logos.ru/",
-        "contact_email": null
+        "url": "https://m-logos.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5533,8 +5380,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5580,8 +5426,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5627,8 +5472,7 @@
       "price_note": "онлайн 2900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5669,11 +5513,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "CBA British Columbia",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5699,7 +5542,6 @@
       "cle_cpd": true,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 6,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -5707,8 +5549,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ format unknown, cost unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -5736,8 +5577,7 @@
       "price_note": "Бесплатно",
       "organizer": {
         "name": "Юридический институт \"М-Логос\"",
-        "url": "https://m-logos.ru/",
-        "contact_email": null
+        "url": "https://m-logos.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5781,8 +5621,7 @@
       "price_note": null,
       "organizer": {
         "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/",
-        "contact_email": null
+        "url": "https://www.legaltechevents.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5829,8 +5668,7 @@
       "price_note": "очно 39500 руб.; онлайн 36500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5874,8 +5712,7 @@
       "price_note": "очно 49900 руб.; онлайн 44900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5919,8 +5756,7 @@
       "price_note": "онлайн 3900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5964,8 +5800,7 @@
       "price_note": "очно 79500 руб.; онлайн 74500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6009,8 +5844,7 @@
       "price_note": "Paid",
       "organizer": {
         "name": "Legal Services Corporation",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6037,7 +5871,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 6,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -6045,8 +5878,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ fee amount unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -6071,11 +5903,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "NLADA",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6102,7 +5933,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 5,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -6110,8 +5940,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -6136,11 +5965,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "Silicon Flatirons Center, University of Colorado Law School",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6166,7 +5994,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 7,
       "organizer_type": "university",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -6174,8 +6001,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -6203,8 +6029,7 @@
       "price_note": "очно 45500 руб.; онлайн 41500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6248,8 +6073,7 @@
       "price_note": "очно 52500 руб.; онлайн 47500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6293,8 +6117,7 @@
       "price_note": "очно 29900 руб.; онлайн 27900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6342,8 +6165,7 @@
       "price_note": "онлайн 119000 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6387,8 +6209,7 @@
       "price_note": "Free online, paid in person",
       "organizer": {
         "name": "University of Florida Levin College of Law",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6414,7 +6235,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 7,
       "organizer_type": "university",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -6422,8 +6242,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -6451,8 +6270,7 @@
       "price_note": "очно 42900 руб.; онлайн 39900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6494,11 +6312,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "NLADA",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6525,7 +6342,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 5,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -6533,8 +6349,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -6562,8 +6377,7 @@
       "price_note": "Условия участия на странице не указаны",
       "organizer": {
         "name": "Московский государственный юридический университет имени О.Е. Кутафина (МГЮА)",
-        "url": "https://msal.ru/",
-        "contact_email": "ipforum2027@mail.ru"
+        "url": "https://msal.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6583,8 +6397,7 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ цена и формат не указаны"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -6612,8 +6425,7 @@
       "price_note": "очно 12900 руб.; онлайн 11900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6657,8 +6469,7 @@
       "price_note": "очно 49900 руб.; онлайн 44900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6702,8 +6513,7 @@
       "price_note": "очно 29900 руб.; онлайн 27900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6745,11 +6555,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "American Society of International Law",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6776,7 +6585,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 4,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -6784,8 +6592,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -6813,8 +6620,7 @@
       "price_note": "очно 29900 руб.; онлайн 27900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6858,8 +6664,7 @@
       "price_note": "Paid",
       "organizer": {
         "name": "Law Society of Ontario",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6882,9 +6687,8 @@
       "summary_ru": "Ежегодный саммит для инхаус-юристов, 17-й выпуск, очно или онлайн.",
       "summary_en": "Annual summit for in-house counsel, 17th edition, in person or webcast.",
       "cle_cpd": true,
-      "cle_cpd_hours": 7.0,
+      "cle_cpd_hours": 7,
       "has_past_materials": true,
-      "quality_score": 7,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -6892,8 +6696,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ fee amount unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -6921,8 +6724,7 @@
       "price_note": "Деловая программа 25-26 февраля - 20 000 ₽; культурная программа и отдельные дни оплачиваются отдельно",
       "organizer": {
         "name": "Радмила Радзивил и юридическая компания «Правый берег»",
-        "url": "https://pbuf.ru/",
-        "contact_email": "info@pbuf.ru"
+        "url": "https://pbuf.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -6938,8 +6740,7 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": null
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -6967,8 +6768,7 @@
       "price_note": "очно 39900 руб.; онлайн 36900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7009,11 +6809,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "NLADA",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7040,7 +6839,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 5,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -7048,8 +6846,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -7078,8 +6875,7 @@
       "price_note": "Free for students; €250 for professional teams",
       "organizer": {
         "name": "Global Arbitration Review and London Court of International Arbitration, with Three Crowns and Stanford Law School liftlab",
-        "url": "https://events.globalarbitrationreview.com/awards2027/Hackathon",
-        "contact_email": null
+        "url": "https://events.globalarbitrationreview.com/awards2027/Hackathon"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7095,8 +6891,7 @@
       "language": "en",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": null
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -7124,8 +6919,7 @@
       "price_note": "очно 29900 руб.; онлайн 27900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7166,11 +6960,10 @@
       "price_type": "paid",
       "price_from": null,
       "currency": "USD",
-      "price_note": "⚠️ Check the exact rate on the USC Gould pricing page.",
+      "price_note": "Check the exact rate on the USC Gould pricing page.",
       "organizer": {
         "name": "USC Gould School of Law",
-        "url": "https://gould.usc.edu/",
-        "contact_email": null
+        "url": "https://gould.usc.edu/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7216,8 +7009,7 @@
       "price_note": "Expo Access $245; Keynote & Expo $395; Full Conference $2,295 (Advance rate until 29.01.2027)",
       "organizer": {
         "name": "Legalweek (ALM)",
-        "url": "https://www.event.law.com/legalweek",
-        "contact_email": null
+        "url": "https://www.event.law.com/legalweek"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7261,8 +7053,7 @@
       "price_note": "очно 44500 руб.; онлайн 40500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7306,8 +7097,7 @@
       "price_note": "очно 29900 руб.; онлайн 27900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7351,8 +7141,7 @@
       "price_note": "Expo Only Pass $50; full conference for ABA members $1,100, without membership $1,200 (until 11.01.2027)",
       "organizer": {
         "name": "American Bar Association, Law Practice Division",
-        "url": "https://www.techshow.com/",
-        "contact_email": null
+        "url": "https://www.techshow.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7393,11 +7182,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "Pro Bono Institute",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7424,7 +7212,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 5,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -7432,8 +7219,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -7461,8 +7247,7 @@
       "price_note": "очно 45500 руб.; онлайн 41500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7503,11 +7288,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Attendance by invitation or sponsor packages; check the fee on the website.",
+      "price_note": "Attendance by invitation or sponsor packages; check the fee on the website.",
       "organizer": {
         "name": "Legal Tech Summit Spain",
-        "url": "https://legaltech-summit.es/",
-        "contact_email": null
+        "url": "https://legaltech-summit.es/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7553,8 +7337,7 @@
       "price_note": "очно 29900 руб.; онлайн 27900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7595,11 +7378,10 @@
       "price_type": "paid",
       "price_from": null,
       "currency": "EUR",
-      "price_note": "⚠️ Check the exact rate on the Lexpo ticket page.",
+      "price_note": "Check the exact rate on the Lexpo ticket page.",
       "organizer": {
         "name": "Lexpo",
-        "url": "https://lexpo.com/",
-        "contact_email": null
+        "url": "https://lexpo.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7645,8 +7427,7 @@
       "price_note": "Conference 4 Days $2,172 early bird (regular $2,525); Exhibits Only from $110",
       "organizer": {
         "name": "NVIDIA",
-        "url": "https://www.nvidia.com/",
-        "contact_email": null
+        "url": "https://www.nvidia.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7687,11 +7468,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ To be confirmed: there is no single ticket; each event of the week has separate registration; some events may be paid",
+      "price_note": "To be confirmed: there is no single ticket; each event of the week has separate registration; some events may be paid",
       "organizer": {
         "name": "Paris Arbitration Week",
-        "url": "https://parisarbitrationweek.com/",
-        "contact_email": null
+        "url": "https://parisarbitrationweek.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7709,8 +7489,7 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ цена уточняется"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -7738,8 +7517,7 @@
       "price_note": "онлайн 33900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7783,8 +7561,7 @@
       "price_note": "очно 49900 руб.; онлайн 44900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7828,8 +7605,7 @@
       "price_note": "онлайн 52900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7873,8 +7649,7 @@
       "price_note": "очно 31500 руб.; онлайн 29500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7918,8 +7693,7 @@
       "price_note": "Основной тариф 50 000 ₽; специальный тариф для банков и финансовых организаций 15 000 ₽ (с НДС 5%)",
       "organizer": {
         "name": "«Банковское обозрение»",
-        "url": "https://bosfera.ru/",
-        "contact_email": null
+        "url": "https://bosfera.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7935,8 +7709,7 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": null
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -7964,8 +7737,7 @@
       "price_note": "Пакет «Стандарт» (очное участие) 26 000 ₽ при оплате до 22.01.2027, далее 30 000 и 34 000 ₽; цены с НДС 5%",
       "organizer": {
         "name": "ООО «МК Групп»",
-        "url": "https://www.mk-conference.ru/",
-        "contact_email": "reg@mk-conference.ru"
+        "url": "https://www.mk-conference.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -7981,8 +7753,7 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": null
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -8010,8 +7781,7 @@
       "price_note": "Free: the Luma page lists the ticket type as free",
       "organizer": {
         "name": "localhost:nyc",
-        "url": "https://luma.com/legal-hack-nyc",
-        "contact_email": null
+        "url": "https://luma.com/legal-hack-nyc"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8027,8 +7797,7 @@
       "language": "en",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": null
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -8057,8 +7826,7 @@
       "price_note": "Main conference 23-24 March: early bird from USD 1,545 (until 15 January)",
       "organizer": {
         "name": "IAPP, International Association of Privacy Professionals",
-        "url": "https://iapp.org/",
-        "contact_email": null
+        "url": "https://iapp.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8102,8 +7870,7 @@
       "price_note": "Бесплатно: на странице UNITAR указано Price $0.00",
       "organizer": {
         "name": "Ministry of Justice of the State of Qatar and UNITAR",
-        "url": "https://www.unitar.org/",
-        "contact_email": "justicetech@unitar.org"
+        "url": "https://www.unitar.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8119,8 +7886,7 @@
       "language": "ar",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": null
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -8145,11 +7911,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "Stanford Law School",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8177,7 +7942,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 4,
       "organizer_type": "university",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -8185,8 +7949,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ format unknown, cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -8214,8 +7977,7 @@
       "price_note": "очно 49900 руб.; онлайн 44900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8259,8 +8021,7 @@
       "price_note": "In-house counsel and government representatives £0; barristers, academic participants and independent arbitrators from £200 + VAT (super early until 14.01.2027); private practice from £500 + VAT",
       "organizer": {
         "name": "Global Arbitration Review (GAR)",
-        "url": "https://globalarbitrationreview.com/",
-        "contact_email": null
+        "url": "https://globalarbitrationreview.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8304,8 +8065,7 @@
       "price_note": "Free for 6 selected in-house legal teams",
       "organizer": {
         "name": "Your Legal Angel, Liquid Legal Institute and Legal Tech Colab · UnternehmerTUM",
-        "url": "https://www.hacking-legal.org/",
-        "contact_email": null
+        "url": "https://www.hacking-legal.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8321,8 +8081,7 @@
       "language": "en",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": null
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -8350,8 +8109,7 @@
       "price_note": "очно 39900 руб.; онлайн 36900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8398,8 +8156,7 @@
       "price_note": null,
       "organizer": {
         "name": "Коммерсантъ",
-        "url": "https://events.kommersant.ru/",
-        "contact_email": null
+        "url": "https://events.kommersant.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8446,8 +8203,7 @@
       "price_note": null,
       "organizer": {
         "name": "LexisNexis Middle East",
-        "url": "https://www.lexis.ae/",
-        "contact_email": null
+        "url": "https://www.lexis.ae/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8490,11 +8246,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
+      "price_note": "To be confirmed: 2027 attendance fee is not listed on the official page",
       "organizer": {
         "name": "CodeX, The Stanford Center for Legal Informatics",
-        "url": "https://conferences.law.stanford.edu/futurelaw2027/",
-        "contact_email": null
+        "url": "https://conferences.law.stanford.edu/futurelaw2027/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8513,8 +8268,7 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ указаны даты всей недели FutureLaw Week; день самой конференции внутри недели и цена уточняются"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -8542,8 +8296,7 @@
       "price_note": "очно 49900 руб.; онлайн 44900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8584,11 +8337,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Attendance fee to be confirmed on the organizer website.",
+      "price_note": "Attendance fee to be confirmed on the organizer website.",
       "organizer": {
         "name": "LegalTech Innovation Summit",
-        "url": "https://legaltech-summit.com/",
-        "contact_email": null
+        "url": "https://legaltech-summit.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8634,8 +8386,7 @@
       "price_note": "очно 10900 руб.; онлайн 9900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8679,8 +8430,7 @@
       "price_note": "очно 39900 руб.; онлайн 36900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8724,8 +8474,7 @@
       "price_note": "Paid",
       "organizer": {
         "name": "OsgoodePD",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8750,7 +8499,6 @@
       "cle_cpd": true,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 7,
       "organizer_type": "university",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -8758,8 +8506,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ fee amount unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -8788,8 +8535,7 @@
       "price_note": "очно 54500 руб.; онлайн 51500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8830,11 +8576,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "CBA, FLSC, CALE",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8862,7 +8607,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 6,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -8870,8 +8614,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ format unknown, city unknown, cost unknown, CLE/CPD unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -8896,11 +8639,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "Suffolk LIT Lab",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -8926,7 +8668,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 7,
       "organizer_type": "university",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -8934,8 +8675,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -8963,8 +8703,7 @@
       "price_note": "очно 49900 руб.; онлайн 44900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9005,11 +8744,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "Suffolk LIT Lab",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9038,7 +8776,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 4,
       "organizer_type": "university",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -9046,8 +8783,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ format unknown, city unknown, cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -9075,8 +8811,7 @@
       "price_note": "очно 54500 руб.; онлайн 49500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9120,8 +8855,7 @@
       "price_note": "очно 39900 руб.; онлайн 36900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9166,8 +8900,7 @@
       "price_note": "Price is not listed on the official page",
       "organizer": {
         "name": "Office of the Free State of Bavaria in the United Kingdom and Liquid Legal Institute",
-        "url": "https://www.hacking-legal.org/",
-        "contact_email": null
+        "url": "https://www.hacking-legal.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9185,13 +8918,7 @@
       "language": "en",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ цена не указана",
-      "verification": {
-        "url": "HTTP 200: https://london.hacking-legal.org/ and hub https://www.hacking-legal.org/",
-        "dates": "Official page: When 7-8 April 2027, Wednesday and Thursday; Day 1 Wednesday 7 April 2027, Day 2 Thursday 8 April 2027.",
-        "place": "Where Goethe-Institut London, 50 Princes Gate, Exhibition Road, SW7 2PH."
-      }
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -9216,11 +8943,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "Berkeley Center for Law & Technology",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9247,7 +8973,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 8,
       "organizer_type": "university",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -9255,8 +8980,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ format unknown, cost unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -9281,11 +9005,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "Federal Bar Association",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9312,7 +9035,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 5,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -9320,8 +9042,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -9349,8 +9070,7 @@
       "price_note": "Paid",
       "organizer": {
         "name": "The Sedona Conference",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9376,7 +9096,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 6,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -9384,8 +9103,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ fee amount unknown, CLE/CPD unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -9413,8 +9131,7 @@
       "price_note": "очно 52500 руб.; онлайн 47500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9458,8 +9175,7 @@
       "price_note": "Early bird $1,099 until 28.01.2027",
       "organizer": {
         "name": "Google Cloud",
-        "url": "https://cloud.google.com/",
-        "contact_email": null
+        "url": "https://cloud.google.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9503,8 +9219,7 @@
       "price_note": "Senior in-house lawyers free on application; law firms €450 + VAT; others €650 + VAT (until 01.02.2027)",
       "organizer": {
         "name": "Legal Geek",
-        "url": "https://www.legalgeek.co/",
-        "contact_email": null
+        "url": "https://www.legalgeek.co/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9545,11 +9260,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Attendance fee to be confirmed (ICC MENA 2027 announcement published via ICC Georgia on LinkedIn).",
+      "price_note": "Attendance fee to be confirmed (ICC MENA 2027 announcement published via ICC Georgia on LinkedIn).",
       "organizer": {
         "name": "ICC International Court of Arbitration",
-        "url": "https://iccwbo.org/",
-        "contact_email": null
+        "url": "https://iccwbo.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9592,11 +9306,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "American Society of International Law",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9623,7 +9336,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 5,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -9631,8 +9343,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -9660,8 +9371,7 @@
       "price_note": "очно 29900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9702,11 +9412,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "Canadian Bar Association",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9732,7 +9441,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 6,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -9740,8 +9448,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -9769,8 +9476,7 @@
       "price_note": "очно 49900 руб.; онлайн 44900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9814,8 +9520,7 @@
       "price_note": "очно 29900 руб.; онлайн 27900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9859,8 +9564,7 @@
       "price_note": "Price is not listed on the official page",
       "organizer": {
         "name": "START Munich, Liquid Legal Institute and Legal Tech Colab",
-        "url": "https://munich.hacking-legal.org/",
-        "contact_email": null
+        "url": "https://munich.hacking-legal.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9878,13 +9582,7 @@
       "language": "en",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ цена не указана",
-      "verification": {
-        "url": "HTTP 200: https://munich.hacking-legal.org/ and hub https://www.hacking-legal.org/",
-        "dates": "Official page: Join us in Munich on 24-25th April 2027; meta Save the Date April 24-25, 2027.",
-        "place": "Official page: Join us in Munich; FAQ mentions participants on site."
-      }
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -9910,11 +9608,10 @@
       "price_type": "paid",
       "price_from": null,
       "currency": "EUR",
-      "price_note": "⚠️ The rate depends on IBA membership and is available in the MyIBA account.",
+      "price_note": "The rate depends on IBA membership and is available in the MyIBA account.",
       "organizer": {
         "name": "International Bar Association (IBA)",
-        "url": "https://www.ibanet.org/",
-        "contact_email": null
+        "url": "https://www.ibanet.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -9960,8 +9657,7 @@
       "price_note": "очно 38900 руб.; онлайн 35900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10005,8 +9701,7 @@
       "price_note": "очно 29900 руб.; онлайн 27900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10047,11 +9742,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Ticket prices to be confirmed on the LegalTech in Leeds registration page.",
+      "price_note": "Ticket prices to be confirmed on the LegalTech in Leeds registration page.",
       "organizer": {
         "name": "LegalTech in Leeds",
-        "url": "https://www.legaltechinleeds.com/",
-        "contact_email": null
+        "url": "https://www.legaltechinleeds.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10094,11 +9788,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "Canadian Bar Association",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10124,7 +9817,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 6,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -10132,8 +9824,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -10161,8 +9852,7 @@
       "price_note": "Student Member $275; Associate Member $1,725 (early bird); Non-Member $3,500",
       "organizer": {
         "name": "International Trademark Association (INTA)",
-        "url": "https://www.inta.org/",
-        "contact_email": null
+        "url": "https://www.inta.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10207,8 +9897,7 @@
       "price_note": "Full conference, CLOC member, super early bird $995 (until 20.01.2027); nonmember from $1,245",
       "organizer": {
         "name": "Corporate Legal Operations Consortium (CLOC)",
-        "url": "https://cloc.org/",
-        "contact_email": null
+        "url": "https://cloc.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10253,8 +9942,7 @@
       "price_note": "From €649 (early rate until 05.01.2027).",
       "organizer": {
         "name": "Global Legal Forum",
-        "url": "https://globallegalforum.com/",
-        "contact_email": null
+        "url": "https://globallegalforum.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10298,8 +9986,7 @@
       "price_note": "очно 44500 руб.; онлайн 40500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10343,8 +10030,7 @@
       "price_note": "онлайн 57900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10388,8 +10074,7 @@
       "price_note": "очно 39900 руб.; онлайн 36900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10430,11 +10115,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "ABA, NLADA",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10462,7 +10146,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 6,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -10470,8 +10153,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ format unknown, cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -10499,8 +10181,7 @@
       "price_note": "Paid",
       "organizer": {
         "name": "The Sedona Conference",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10526,7 +10207,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 6,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -10534,8 +10214,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ fee amount unknown, CLE/CPD unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -10560,11 +10239,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "Canadian Association of Law Libraries",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10590,7 +10268,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 6,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -10598,8 +10275,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -10627,8 +10303,7 @@
       "price_note": "Paid",
       "organizer": {
         "name": "Barreau du Québec",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10654,7 +10329,6 @@
       "cle_cpd": true,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 6,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -10662,8 +10336,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ fee amount unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -10691,8 +10364,7 @@
       "price_note": "очно 39500 руб.; онлайн 36500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10736,8 +10408,7 @@
       "price_note": "очно 52900 руб.; онлайн 48900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10783,8 +10454,7 @@
       "price_note": "Цена не проверена",
       "organizer": {
         "name": "Министерство юстиции Российской Федерации и Фонд Росконгресс",
-        "url": "https://legalforum.info/",
-        "contact_email": null
+        "url": "https://legalforum.info/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10803,13 +10473,7 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": false,
-      "verification": {
-        "dates": "Подтверждено: Минюст России https://www.minjust.gov.ru/ru/events/51421/ (20-22 мая 2027) и Пепеляев Групп https://www.pgplaw.ru/events/upcoming-events/pmyuf-2027/ (20-22 мая 2027). Коммерсантъ https://events.kommersant.ru/yurisprudencziya/ указывает «Ъ» в дни ПМЮФ-2027 на 20 мая 2027.",
-        "venue": "Пепеляев Групп: г. Санкт-Петербург, Петербургское шоссе, 64/1, Конгресс-центр, КВЦ «Экспофорум»",
-        "note": "Время начала не опубликовано, поэтому start_at и end_at записаны датой без времени. Формат не проверен."
-      },
-      "unverified_note": "⚠️ цена и формат не проверены"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -10837,8 +10501,7 @@
       "price_note": null,
       "organizer": {
         "name": "Коммерсантъ",
-        "url": "https://events.kommersant.ru/",
-        "contact_email": null
+        "url": "https://events.kommersant.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10885,8 +10548,7 @@
       "price_note": "очно 31500 руб.; онлайн 29500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10932,8 +10594,7 @@
       "price_note": "очно 49900 руб.; онлайн 44900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -10976,11 +10637,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "IAPP",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11007,7 +10667,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 5,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -11015,8 +10674,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -11044,8 +10702,7 @@
       "price_note": "очно 44500 руб.; онлайн 40500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11086,11 +10743,10 @@
       "price_type": "paid",
       "price_from": 355,
       "currency": "EUR",
-      "price_note": "Fienta tickets from €355 to €455; ⚠️ the futurelaw.ee homepage lists dates 27-28 May 2027, check before travel.",
+      "price_note": "Fienta tickets from €355 to €455; the futurelaw.ee homepage lists dates 27-28 May 2027, check before travel.",
       "organizer": {
         "name": "FutureLaw Summit",
-        "url": "https://futurelaw.ee/",
-        "contact_email": null
+        "url": "https://futurelaw.ee/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11134,11 +10790,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "Canadian Bar Association",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11164,7 +10819,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 6,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -11172,8 +10826,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -11198,11 +10851,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "Canadian Bar Association",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11228,7 +10880,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 6,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -11236,8 +10887,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -11262,11 +10912,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "CBA In-House Lawyers",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11292,7 +10941,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 5,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -11300,8 +10948,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -11326,11 +10973,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "Centre for Law, Technology and Society, University of Ottawa",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11358,7 +11004,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 4,
       "organizer_type": "university",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -11366,8 +11011,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ format unknown, cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -11395,8 +11039,7 @@
       "price_note": "очно 49900 руб.; онлайн 44900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11437,11 +11080,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ To be confirmed: Apply to attend, fee is not listed on the page",
+      "price_note": "To be confirmed: Apply to attend, fee is not listed on the page",
       "organizer": {
         "name": "cosmonauts and Artificial Lawyer",
-        "url": "https://cosmonauts.tech/",
-        "contact_email": null
+        "url": "https://cosmonauts.tech/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11459,8 +11101,7 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ цена уточняется"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -11485,11 +11126,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Attendance fee to be confirmed on the organizer page.",
+      "price_note": "Attendance fee to be confirmed on the organizer page.",
       "organizer": {
         "name": "Bucharest Arbitration Days",
-        "url": "https://ro.linkedin.com/company/bucharest-arbitration-days",
-        "contact_email": null
+        "url": "https://ro.linkedin.com/company/bucharest-arbitration-days"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11532,11 +11172,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "CALI",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11563,7 +11202,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 6,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -11571,8 +11209,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ format unknown, cost unknown, CLE/CPD unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -11598,11 +11235,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "PLSC",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11629,7 +11265,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 5,
       "organizer_type": "community",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -11637,8 +11272,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -11667,8 +11301,7 @@
       "price_note": "очно 35500 руб.; онлайн 33500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11709,11 +11342,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
+      "price_note": "To be confirmed: 2027 attendance fee is not listed on the official page",
       "organizer": {
         "name": "London International Disputes Week (LIDW)",
-        "url": "https://lidw.co.uk/",
-        "contact_email": null
+        "url": "https://lidw.co.uk/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11731,8 +11363,7 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ цена уточняется"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -11760,8 +11391,7 @@
       "price_note": "очно 49900 руб.; онлайн 44900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11805,8 +11435,7 @@
       "price_note": "очно 29900 руб.; онлайн 27900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11847,11 +11476,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
+      "price_note": "To be confirmed: 2027 attendance fee is not listed on the official page",
       "organizer": {
         "name": "Microsoft",
-        "url": "https://www.microsoft.com/",
-        "contact_email": null
+        "url": "https://www.microsoft.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11869,8 +11497,7 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ цена уточняется"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -11898,8 +11525,7 @@
       "price_note": "очно 14500 руб.; онлайн 12500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11943,8 +11569,7 @@
       "price_note": "очно 29900 руб.; онлайн 27900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -11988,8 +11613,7 @@
       "price_note": "Early Bird €595 + VAT; standard ticket €940 + VAT from 01.02.2027.",
       "organizer": {
         "name": "Baltic Arbitration Days",
-        "url": "https://www.balticarbitration.legal/",
-        "contact_email": null
+        "url": "https://www.balticarbitration.legal/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12033,8 +11657,7 @@
       "price_note": "Startup Pass £295; Standard Pass £795; Law Firm Pass £895; selected in-house leaders have free passes",
       "organizer": {
         "name": "LegalTechTalk",
-        "url": "https://www.legaltech-talk.com/",
-        "contact_email": null
+        "url": "https://www.legaltech-talk.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12078,8 +11701,7 @@
       "price_note": "очно 39900 руб.; онлайн 36900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12123,8 +11745,7 @@
       "price_note": "очно 39900 руб.; онлайн 36900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12168,8 +11789,7 @@
       "price_note": "очно 49900 руб.; онлайн 44900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12213,8 +11833,7 @@
       "price_note": "очно 42900 руб.; онлайн 39900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12258,8 +11877,7 @@
       "price_note": "очно 49900 руб.; онлайн 44900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12300,11 +11918,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "College of Law Practice Management",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12333,7 +11950,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 5,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -12341,8 +11957,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ format unknown, city unknown, cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -12370,8 +11985,7 @@
       "price_note": "очно 44500 руб.; онлайн 40500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12412,11 +12026,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Attendance fee to be confirmed (Save the Date 2027 announcement on IAC LinkedIn/X).",
+      "price_note": "Attendance fee to be confirmed (Save the Date 2027 announcement on IAC LinkedIn/X).",
       "organizer": {
         "name": "International Arbitration Centre (IAC), AIFC",
-        "url": "https://iac.aifc.kz/",
-        "contact_email": null
+        "url": "https://iac.aifc.kz/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12459,11 +12072,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Registration rates will be published closer to the conference date.",
+      "price_note": "Registration rates will be published closer to the conference date.",
       "organizer": {
         "name": "International Association for Artificial Intelligence and Law (IAAIL)",
-        "url": "https://icail-vienna-2027.org/",
-        "contact_email": null
+        "url": "https://icail-vienna-2027.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12509,8 +12121,7 @@
       "price_note": "очно 52500 руб.; онлайн 47500 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12554,8 +12165,7 @@
       "price_note": "очно 49900 руб.; онлайн 44900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12599,8 +12209,7 @@
       "price_note": "очно 49900 руб.; онлайн 44900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12641,11 +12250,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "American Association of Law Libraries",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12672,7 +12280,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 5,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -12680,8 +12287,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -12706,11 +12312,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ To be confirmed: official pages publish ILTACON 2026 rates; 2027 rates were not found",
+      "price_note": "To be confirmed: official pages publish ILTACON 2026 rates; 2027 rates were not found",
       "organizer": {
         "name": "International Legal Technology Association (ILTA)",
-        "url": "https://www.iltanet.org/",
-        "contact_email": null
+        "url": "https://www.iltanet.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12728,8 +12333,7 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ цена уточняется"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -12757,8 +12361,7 @@
       "price_note": "Expo & Congress €195 + 19% VAT (early bird €136,50); students €95 (early bird €66,50)",
       "organizer": {
         "name": "Legal Revolution",
-        "url": "https://www.legal-revolution.com/",
-        "contact_email": null
+        "url": "https://www.legal-revolution.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12799,11 +12402,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "National Center for State Courts",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12829,7 +12431,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 5,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -12837,8 +12438,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -12865,11 +12465,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "IAPP",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12896,7 +12495,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 4,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -12904,8 +12502,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -12933,8 +12530,7 @@
       "price_note": "очно 35900 руб.; онлайн 32900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -12979,8 +12575,7 @@
       "price_note": "очно 29900 руб.; онлайн 27900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13024,8 +12619,7 @@
       "price_note": "очно 79900 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13069,8 +12663,7 @@
       "price_note": "Senior in-house lawyers free on application; law firms £295 + VAT; others £495 + VAT (until 01.02.2027)",
       "organizer": {
         "name": "Legal Geek",
-        "url": "https://www.legalgeek.co/",
-        "contact_email": null
+        "url": "https://www.legalgeek.co/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13111,11 +12704,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
+      "price_note": "To be confirmed: 2027 attendance fee is not listed on the official page",
       "organizer": {
         "name": "Hong Kong International Arbitration Centre (HKIAC)",
-        "url": "https://www.hkiac.org/",
-        "contact_email": null
+        "url": "https://www.hkiac.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13133,8 +12725,7 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ цена уточняется"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -13162,8 +12753,7 @@
       "price_note": "очно 136800 руб.",
       "organizer": {
         "name": "Школа права Статут",
-        "url": "https://statut.ru/",
-        "contact_email": null
+        "url": "https://statut.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13204,11 +12794,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "CBA In-House Lawyers",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13234,7 +12823,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": true,
-      "quality_score": 4,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -13242,8 +12830,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ cost unknown, CLE/CPD unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -13268,11 +12855,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ To be confirmed: Apply to attend, fee is not listed on the page",
+      "price_note": "To be confirmed: Apply to attend, fee is not listed on the page",
       "organizer": {
         "name": "cosmonauts",
-        "url": "https://cosmonauts.tech/",
-        "contact_email": null
+        "url": "https://cosmonauts.tech/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13290,8 +12876,7 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ цена уточняется"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -13319,8 +12904,7 @@
       "price_note": "Free: the page states that attendance is free",
       "organizer": {
         "name": "Law & Tech Lab, Legal Design & Code Lab and Future Society Hub, University of St. Gallen",
-        "url": "https://www.legalhackathons.org/",
-        "contact_email": "legal-hackathon@unisg.ch"
+        "url": "https://www.legalhackathons.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13336,8 +12920,7 @@
       "language": "en",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": null
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -13363,11 +12946,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
+      "price_note": "To be confirmed: 2027 attendance fee is not listed on the official page",
       "organizer": {
         "name": "International Bar Association (IBA)",
-        "url": "https://www.ibanet.org/",
-        "contact_email": null
+        "url": "https://www.ibanet.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13385,8 +12967,7 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ цена уточняется"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -13412,11 +12993,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
+      "price_note": "To be confirmed: 2027 attendance fee is not listed on the official page",
       "organizer": {
         "name": "IAPP, International Association of Privacy Professionals",
-        "url": "https://iapp.org/",
-        "contact_email": null
+        "url": "https://iapp.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13434,8 +13014,7 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ цена уточняется"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -13460,11 +13039,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ To be confirmed: Apply to attend, fee is not listed on the page",
+      "price_note": "To be confirmed: Apply to attend, fee is not listed on the page",
       "organizer": {
         "name": "cosmonauts",
-        "url": "https://cosmonauts.tech/",
-        "contact_email": null
+        "url": "https://cosmonauts.tech/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13482,8 +13060,7 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ цена уточняется"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -13508,11 +13085,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
+      "price_note": "To be confirmed: 2027 attendance fee is not listed on the official page",
       "organizer": {
         "name": "Microsoft",
-        "url": "https://www.microsoft.com/",
-        "contact_email": null
+        "url": "https://www.microsoft.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13530,8 +13106,7 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ цена уточняется"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -13556,11 +13131,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ Price not verified",
+      "price_note": "Price not verified",
       "organizer": {
         "name": "NLADA",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13588,7 +13162,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": 5,
       "organizer_type": "association",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -13596,8 +13169,7 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": [],
-      "unverified_note": "⚠️ format unknown, cost unknown, CLE/CPD unknown, past materials unknown"
+      "tags": []
     },
     {
       "schema_version": "1.0",
@@ -13625,8 +13197,7 @@
       "price_note": null,
       "organizer": {
         "name": "Коммерсантъ",
-        "url": "https://events.kommersant.ru/",
-        "contact_email": null
+        "url": "https://events.kommersant.ru/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13670,11 +13241,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
+      "price_note": "To be confirmed: 2027 attendance fee is not listed on the official page",
       "organizer": {
         "name": "Amazon Web Services (AWS)",
-        "url": "https://aws.amazon.com/",
-        "contact_email": null
+        "url": "https://aws.amazon.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13693,8 +13263,7 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ город на странице save the date не указан, цена уточняется"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -13719,11 +13288,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
+      "price_note": "To be confirmed: 2027 attendance fee is not listed on the official page",
       "organizer": {
         "name": "Dubai World Trade Centre (GITEX Global)",
-        "url": "https://www.gitex.com/",
-        "contact_email": null
+        "url": "https://www.gitex.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13741,157 +13309,7 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ цена уточняется"
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_manual_apsara_conference_2027",
-      "dedup_key": "2027-tbd|alibabacloud.com|apsara-conference-2027",
-      "source_id": "alibaba_apsara",
-      "source_url": "https://www.alibabacloud.com/apsara-conference",
-      "category": "lawyers",
-      "specializations": [
-        "ai_legaltech"
-      ],
-      "title": "Alibaba Apsara Conference 2027",
-      "summary_short": "Annual Alibaba Cloud conference: key Alibaba announcements, including Qwen models and cloud AI infrastructure.",
-      "start_at": null,
-      "end_at": null,
-      "timezone": "Asia/Shanghai",
-      "date_status": "tbd",
-      "format": "offline",
-      "country": null,
-      "city": null,
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
-      "organizer": {
-        "name": "Alibaba Cloud",
-        "url": "https://www.alibabacloud.com/apsara-conference",
-        "contact_email": null
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "start_at",
-        "price_from"
-      ],
-      "fetched_at": "2026-12-28T13:30:00+03:00",
-      "updated_at": "2026-12-28T13:30:00+03:00",
-      "series_id": "apsara_conference",
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": "conference",
-      "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ дата и цена уточняются"
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_manual_apple_wwdc_2027",
-      "dedup_key": "2027-tbd|developer.apple.com|apple-wwdc-2027",
-      "source_id": "apple_wwdc",
-      "source_url": "https://developer.apple.com/wwdc/",
-      "category": "lawyers",
-      "specializations": [
-        "ai_legaltech"
-      ],
-      "title": "Apple WWDC 2027",
-      "summary_short": "Apple annual worldwide developer conference: Apple platforms, Apple Intelligence and tools for working with AI.",
-      "start_at": null,
-      "end_at": null,
-      "timezone": "America/Los_Angeles",
-      "date_status": "tbd",
-      "format": null,
-      "country": null,
-      "city": null,
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
-      "organizer": {
-        "name": "Apple",
-        "url": "https://developer.apple.com/wwdc/",
-        "contact_email": null
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "start_at",
-        "price_from",
-        "format"
-      ],
-      "fetched_at": "2026-12-28T13:30:00+03:00",
-      "updated_at": "2026-12-28T13:30:00+03:00",
-      "series_id": "apple_wwdc",
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": "conference",
-      "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ дата и цена уточняются"
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_manual_code_with_claude_2027",
-      "dedup_key": "2027-tbd|claude.com|code-with-claude-2027",
-      "source_id": "anthropic_code_with_claude",
-      "source_url": "https://claude.com/code-with-claude",
-      "category": "lawyers",
-      "specializations": [
-        "ai_legaltech"
-      ],
-      "title": "Code with Claude 2027 (Anthropic)",
-      "summary_short": "Anthropic developer conference: workshops, demos of new Claude capabilities and meetings with teams that build models.",
-      "start_at": null,
-      "end_at": null,
-      "timezone": null,
-      "date_status": "tbd",
-      "format": null,
-      "country": null,
-      "city": null,
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
-      "organizer": {
-        "name": "Anthropic",
-        "url": "https://claude.com/code-with-claude",
-        "contact_email": null
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "start_at",
-        "price_from",
-        "format"
-      ],
-      "fetched_at": "2026-12-28T13:30:00+03:00",
-      "updated_at": "2026-12-28T13:30:00+03:00",
-      "series_id": "code_with_claude",
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": "conference",
-      "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ дата и цена уточняются"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -13909,6 +13327,8 @@
       "end_at": null,
       "timezone": "America/Los_Angeles",
       "date_status": "tbd",
+      "announcement_confirmed": true,
+      "announcement_url": "https://conferences.law.stanford.edu/futurelaw2027/sponsorship-opportunities/",
       "format": "offline",
       "country": "US",
       "city": "Stanford",
@@ -13916,11 +13336,10 @@
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
-      "price_note": "⚠️ To be confirmed: attendance fee is not listed on the page",
+      "price_note": "To be confirmed: attendance fee is not listed on the page",
       "organizer": {
         "name": "CodeX, The Stanford Center for Legal Informatics",
-        "url": "https://conferences.law.stanford.edu/futurelaw2027/",
-        "contact_email": null
+        "url": "https://conferences.law.stanford.edu/futurelaw2027/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -13939,57 +13358,7 @@
       "language": "en",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ дата и цена уточняются"
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_manual_dubai_arbitration_week_2027",
-      "dedup_key": "2027-tbd|dubaiarbitrationweek.com|dubai-arbitration-week-2027",
-      "source_id": "dubai_arbitration_week",
-      "source_url": "https://www.dubaiarbitrationweek.com/",
-      "category": "lawyers",
-      "specializations": [
-        "arbitration"
-      ],
-      "title": "Dubai Arbitration Week 2027",
-      "summary_short": "Annual arbitration week in Dubai, held since 2011: seminars, panels and meetings of the Middle East and global arbitration community.",
-      "start_at": null,
-      "end_at": null,
-      "timezone": "Asia/Dubai",
-      "date_status": "tbd",
-      "format": "offline",
-      "country": "AE",
-      "city": "Dubai",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
-      "organizer": {
-        "name": "Dubai Arbitration Week",
-        "url": "https://www.dubaiarbitrationweek.com/",
-        "contact_email": null
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "start_at",
-        "price_from"
-      ],
-      "fetched_at": "2026-12-28T13:30:00+03:00",
-      "updated_at": "2026-12-28T13:30:00+03:00",
-      "series_id": "dubai_arbitration_week",
-      "previous_edition_id": "evt_archive_2026_dubai_arbitration_week",
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": "conference",
-      "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ дата 2027 и цена уточняются: официальный сайт пока показывает только 9-13 ноября 2026"
+      "archive_entry": false
     },
     {
       "schema_version": "1.0",
@@ -14008,6 +13377,8 @@
       "end_at": null,
       "timezone": "Europe/Rome",
       "date_status": "tbd",
+      "announcement_confirmed": true,
+      "announcement_url": "https://events.elta.org/",
       "format": "offline",
       "country": "IT",
       "city": "Milan",
@@ -14018,8 +13389,7 @@
       "price_note": "Price is not listed on the official page",
       "organizer": {
         "name": "European Legal Technology Association (ELTA)",
-        "url": "https://www.elta.org/",
-        "contact_email": null
+        "url": "https://www.elta.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -14038,466 +13408,7 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ дата и цена уточняются"
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_manual_google_io_2027",
-      "dedup_key": "2027-tbd|io.google|google-i-o-2027",
-      "source_id": "google_io",
-      "source_url": "https://io.google/",
-      "category": "lawyers",
-      "specializations": [
-        "ai_legaltech"
-      ],
-      "title": "Google I/O 2027",
-      "summary_short": "Annual Google developer conference: announcements of Gemini models, Android and developer tools.",
-      "start_at": null,
-      "end_at": null,
-      "timezone": "America/Los_Angeles",
-      "date_status": "tbd",
-      "format": "offline",
-      "country": null,
-      "city": null,
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
-      "organizer": {
-        "name": "Google",
-        "url": "https://io.google/",
-        "contact_email": null
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "start_at",
-        "price_from"
-      ],
-      "fetched_at": "2026-12-28T13:30:00+03:00",
-      "updated_at": "2026-12-28T13:30:00+03:00",
-      "series_id": "google_io",
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": "conference",
-      "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ дата и цена уточняются"
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_manual_huawei_connect_2027",
-      "dedup_key": "2027-tbd|huawei.com|huawei-connect-2027",
-      "source_id": "huawei_connect",
-      "source_url": "https://www.huawei.com/en/events/huaweiconnect",
-      "category": "lawyers",
-      "specializations": [
-        "ai_legaltech"
-      ],
-      "title": "HUAWEI CONNECT 2027",
-      "summary_short": "Annual Huawei conference: AI infrastructure, Ascend accelerators and Huawei models, developer day.",
-      "start_at": null,
-      "end_at": null,
-      "timezone": "Asia/Shanghai",
-      "date_status": "tbd",
-      "format": "offline",
-      "country": null,
-      "city": null,
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
-      "organizer": {
-        "name": "Huawei",
-        "url": "https://www.huawei.com/en/events/huaweiconnect",
-        "contact_email": null
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "start_at",
-        "price_from"
-      ],
-      "fetched_at": "2026-12-28T13:30:00+03:00",
-      "updated_at": "2026-12-28T13:30:00+03:00",
-      "series_id": "huawei_connect",
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": "conference",
-      "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ дата и цена уточняются"
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_manual_meta_connect_2027",
-      "dedup_key": "2027-tbd|meta.com|meta-connect-2027",
-      "source_id": "meta_connect",
-      "source_url": "https://www.meta.com/connect/",
-      "category": "lawyers",
-      "specializations": [
-        "ai_legaltech"
-      ],
-      "title": "Meta Connect 2027",
-      "summary_short": "Annual Meta conference: announcements of Meta AI models and products, developer sessions.",
-      "start_at": null,
-      "end_at": null,
-      "timezone": "America/Los_Angeles",
-      "date_status": "tbd",
-      "format": "offline",
-      "country": null,
-      "city": null,
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
-      "organizer": {
-        "name": "Meta",
-        "url": "https://www.meta.com/connect/",
-        "contact_email": null
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "start_at",
-        "price_from"
-      ],
-      "fetched_at": "2026-12-28T13:30:00+03:00",
-      "updated_at": "2026-12-28T13:30:00+03:00",
-      "series_id": "meta_connect",
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": "conference",
-      "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ дата и цена уточняются"
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_manual_openai_devday_2027",
-      "dedup_key": "2027-tbd|devday.openai.com|openai-devday-2027",
-      "source_id": "openai_devday",
-      "source_url": "https://devday.openai.com/",
-      "category": "lawyers",
-      "specializations": [
-        "ai_legaltech"
-      ],
-      "title": "OpenAI DevDay 2027",
-      "summary_short": "Annual OpenAI developer conference: new models and tools, a talk by OpenAI leadership.",
-      "start_at": null,
-      "end_at": null,
-      "timezone": "America/Los_Angeles",
-      "date_status": "tbd",
-      "format": "offline",
-      "country": null,
-      "city": null,
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
-      "organizer": {
-        "name": "OpenAI",
-        "url": "https://devday.openai.com/",
-        "contact_email": null
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "start_at",
-        "price_from"
-      ],
-      "fetched_at": "2026-12-28T13:30:00+03:00",
-      "updated_at": "2026-12-28T13:30:00+03:00",
-      "series_id": "openai_devday",
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": "conference",
-      "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ дата и цена уточняются"
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_manual_singapore_convention_week_2027",
-      "dedup_key": "2027-tbd|singaporeconventionweek.sg|singapore-convention-week-2027",
-      "source_id": "singapore_convention_week",
-      "source_url": "https://www.singaporeconventionweek.sg/",
-      "category": "lawyers",
-      "specializations": [
-        "arbitration"
-      ],
-      "title": "Singapore Convention Week 2027",
-      "summary_short": "Annual dispute resolution week held by Singapore Ministry of Law since 2019: arbitration, mediation and court disputes.",
-      "start_at": null,
-      "end_at": null,
-      "timezone": "Asia/Singapore",
-      "date_status": "tbd",
-      "format": "offline",
-      "country": "SG",
-      "city": "Singapore",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": "⚠️ To be confirmed: 2027 attendance fee is not listed on the official page",
-      "organizer": {
-        "name": "Singapore Ministry of Law (MinLaw)",
-        "url": "https://www.singaporeconventionweek.sg/",
-        "contact_email": null
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "start_at",
-        "price_from"
-      ],
-      "fetched_at": "2026-12-28T13:30:00+03:00",
-      "updated_at": "2026-12-28T13:30:00+03:00",
-      "series_id": "singapore_convention_week",
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": "conference",
-      "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ дата 2027 и цена уточняются: на сайте заголовок Singapore Convention Week 2027, но показаны только даты 2026 года (24-28 августа 2026)"
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_manual_waic_2027",
-      "dedup_key": "2027-tbd|worldaic.com.cn|waic-2027",
-      "source_id": "waic",
-      "source_url": "https://www.worldaic.com.cn/",
-      "category": "lawyers",
-      "specializations": [
-        "ai_legaltech"
-      ],
-      "title": "WAIC 2027: World Artificial Intelligence Conference (Shanghai)",
-      "summary_short": "Ежегодная Всемирная конференция по искусственному интеллекту в Шанхае, где выступают китайские разработчики моделей и обсуждается глобальное управление ИИ.",
-      "start_at": null,
-      "end_at": null,
-      "timezone": "Asia/Shanghai",
-      "date_status": "tbd",
-      "format": "offline",
-      "country": "CN",
-      "city": "Shanghai",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": "⚠️ Уточняется: стоимость участия на официальной странице 2027 не указана",
-      "organizer": {
-        "name": "Организаторы WAIC, Шанхай",
-        "url": "https://www.worldaic.com.cn/",
-        "contact_email": null
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "start_at",
-        "price_from"
-      ],
-      "fetched_at": "2026-12-28T13:30:00+03:00",
-      "updated_at": "2026-12-28T13:30:00+03:00",
-      "series_id": "waic",
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "zh",
-      "event_type": "conference",
-      "manual_entry": true,
-      "archive_entry": false,
-      "unverified_note": "⚠️ дата и цена уточняются"
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_manual_garant_flagship_2027",
-      "dedup_key": "tbd|garant.ru|garant-flagship-2027",
-      "source_id": "garant",
-      "source_url": "https://conf.garant.ru/",
-      "category": "lawyers",
-      "specializations": [
-        "general",
-        "corporate",
-        "tax",
-        "ai_legaltech"
-      ],
-      "title": "XI Всероссийский юридический форум компании «Гарант» (Ежегодная конференция Гаранта) 2027",
-      "summary_short": "Ежегодный флагманский юридический форум компании «Гарант» (X форум прошёл 14.10.2026 в Москве, КЗ «Космос» и онлайн; дата на 2027 уточняется).",
-      "start_at": null,
-      "end_at": null,
-      "timezone": "Europe/Moscow",
-      "date_status": "tbd",
-      "format": "hybrid",
-      "country": "RU",
-      "city": "Москва",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": "Цена не проверена",
-      "organizer": {
-        "name": "Компания «Гарант»",
-        "url": "https://www.garant.ru/",
-        "contact_email": null
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "start_at",
-        "price_from"
-      ],
-      "fetched_at": "2026-12-24T11:27:00+03:00",
-      "updated_at": "2026-12-24T11:42:00+03:00",
-      "series_id": "garant_all_russian_legal_forum",
-      "previous_edition_id": "evt_archive_2026_garant_all_russian_legal_forum",
-      "independent_reviews": [],
-      "language": "ru",
-      "event_type": null,
-      "manual_entry": true,
-      "archive_entry": false,
-      "verification": {
-        "dates": "X Всероссийский юридический форум прошёл 14.10.2026 (https://conf.garant.ru/, https://www.garant.ru/news/2271419/). Точная дата XI форума в 2027 году пока не объявлена; conf.garant.ru отдаёт 403 при прямом парсинге.",
-        "note": "Уточнено по указанию Евгения 24.12.2026. Брать дату 2027 года из рассылки Гаранта, новостей или с VPS в Казахстане."
-      },
-      "unverified_note": "⚠️ дата и цена 2027 года не объявлены"
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_manual_garant_ltd_2027",
-      "dedup_key": "tbd|ltd.garant.ru|legal-tech-day-2027",
-      "source_id": "garant_ltd",
-      "source_url": "https://ltd.garant.ru/",
-      "category": "lawyers",
-      "specializations": [
-        "ai_legaltech",
-        "general"
-      ],
-      "title": "Гарант Legal Tech Day #4 (2027)",
-      "summary_short": "Конференция Гаранта об автоматизации работы юриста и применении ИИ (выпуск #3 прошёл 27.02.2026 онлайн; дата на 2027 уточняется).",
-      "start_at": null,
-      "end_at": null,
-      "timezone": "Europe/Moscow",
-      "date_status": "tbd",
-      "format": "online",
-      "country": "RU",
-      "city": null,
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": "RUB",
-      "price_note": "Цена 2027 не объявлена",
-      "organizer": {
-        "name": "Компания «Гарант»",
-        "url": "https://ltd.garant.ru/",
-        "contact_email": null
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "start_at",
-        "price_from"
-      ],
-      "fetched_at": "2026-12-24T11:42:00+03:00",
-      "updated_at": "2026-12-24T11:42:00+03:00",
-      "series_id": "garant_legal_tech_day",
-      "previous_edition_id": "evt_archive_2026_garant_legal_tech_day_3",
-      "independent_reviews": [],
-      "language": "ru",
-      "event_type": null,
-      "manual_entry": true,
-      "archive_entry": false,
-      "verification": {
-        "dates": "Legal Tech Day #3 прошёл 27.02.2026 онлайн (https://ltd.garant.ru/). Дата на 2027 год пока не объявлена; сайт отдаёт 403 при прямом запросе.",
-        "note": "Добавлено по указанию Евгения следить за LegalTech."
-      },
-      "unverified_note": "⚠️ дата и цена 2027 года не объявлены"
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_manual_pravotech_forum_2027",
-      "dedup_key": "tbd|forum.pravo.tech|pravotech-forum-2027",
-      "source_id": "pravotech_forum",
-      "source_url": "https://forum.pravo.tech/",
-      "category": "lawyers",
-      "specializations": [
-        "ai_legaltech",
-        "general"
-      ],
-      "title": "Форум ПравоТех 2027",
-      "summary_short": "Крупнейший российский ежегодный форум по LegalTech и цифровизации юридической работы (дата на 2027 уточняется).",
-      "start_at": null,
-      "end_at": null,
-      "timezone": "Europe/Moscow",
-      "date_status": "tbd",
-      "format": "hybrid",
-      "country": "RU",
-      "city": "Москва",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": "RUB",
-      "price_note": "Условия участия на 2027 не объявлены",
-      "organizer": {
-        "name": "ПравоТех",
-        "url": "https://pravo.tech/",
-        "contact_email": null
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "start_at",
-        "price_from"
-      ],
-      "fetched_at": "2026-12-24T11:42:00+03:00",
-      "updated_at": "2026-12-24T11:42:00+03:00",
-      "series_id": "pravotech_forum",
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "ru",
-      "event_type": null,
-      "manual_entry": true,
-      "archive_entry": false,
-      "verification": {
-        "dates": "Дата на 2027 год не объявлена; forum.pravo.tech не открылся с нашего сервера (ошибка TLS), перепроверить с VPS в Казахстане.",
-        "note": "Ключевой российский LegalTech-форум."
-      },
-      "unverified_note": "⚠️ дата 2027 года не объявлена, сайт проверить с VPS в Казахстане"
+      "archive_entry": false
     }
   ],
   "courses": [
@@ -14527,8 +13438,7 @@
       "price_note": null,
       "organizer": {
         "name": "Омский государственный технический университет, Stepik",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -14551,7 +13461,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -14589,8 +13498,7 @@
       "price_note": null,
       "organizer": {
         "name": "РУДН, Stepik",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -14613,7 +13521,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -14651,8 +13558,7 @@
       "price_note": null,
       "organizer": {
         "name": "МГИМО МИД России, Stepik",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -14677,7 +13583,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -14715,8 +13620,7 @@
       "price_note": null,
       "organizer": {
         "name": "НИУ ВШЭ, Открытое образование",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -14741,7 +13645,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -14779,8 +13682,7 @@
       "price_note": null,
       "organizer": {
         "name": "Stepik, Ирина Свечникова",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -14803,7 +13705,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -14841,8 +13742,7 @@
       "price_note": null,
       "organizer": {
         "name": "Яндекс Практикум и Нейроюрист",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -14867,7 +13767,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": "vendor",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -14905,8 +13804,7 @@
       "price_note": null,
       "organizer": {
         "name": "Учебник Т-Ж",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -14931,7 +13829,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -14969,8 +13866,7 @@
       "price_note": null,
       "organizer": {
         "name": "InnovateUS",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -14993,7 +13889,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -15031,8 +13926,7 @@
       "price_note": null,
       "organizer": {
         "name": "Canadian Constitution Foundation",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -15057,7 +13951,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -15095,8 +13988,7 @@
       "price_note": null,
       "organizer": {
         "name": "Управление ООН по наркотикам и преступности",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -15121,7 +14013,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -15159,8 +14050,7 @@
       "price_note": null,
       "organizer": {
         "name": "U.S. Patent and Trademark Office",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -15186,7 +14076,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -15224,8 +14113,7 @@
       "price_note": null,
       "organizer": {
         "name": "Canadian Constitution Foundation",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -15250,7 +14138,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -15288,8 +14175,7 @@
       "price_note": null,
       "organizer": {
         "name": "Университет Хельсинки",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -15312,7 +14198,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -15350,8 +14235,7 @@
       "price_note": null,
       "organizer": {
         "name": "Microsoft Learn",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -15374,7 +14258,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -15412,8 +14295,7 @@
       "price_note": null,
       "organizer": {
         "name": "Microsoft Learn",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -15436,7 +14318,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -15474,8 +14355,7 @@
       "price_note": null,
       "organizer": {
         "name": "Harvard University",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -15500,7 +14380,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -15538,8 +14417,7 @@
       "price_note": null,
       "organizer": {
         "name": "OpenAI Academy",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -15562,7 +14440,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": "vendor",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -15600,8 +14477,7 @@
       "price_note": null,
       "organizer": {
         "name": "ЮНЕСКО и Оксфордский университет",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -15626,7 +14502,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -15664,8 +14539,7 @@
       "price_note": null,
       "organizer": {
         "name": "Правительство Канады и Amii",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -15690,7 +14564,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -15728,8 +14601,7 @@
       "price_note": null,
       "organizer": {
         "name": "Anthropic, Claude Academy",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -15752,7 +14624,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -15790,8 +14661,7 @@
       "price_note": null,
       "organizer": {
         "name": "OpenAI Academy",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -15814,7 +14684,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": "vendor",
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -15852,8 +14721,7 @@
       "price_note": null,
       "organizer": {
         "name": "Anthropic, Claude Academy",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -15876,7 +14744,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -15914,8 +14781,7 @@
       "price_note": null,
       "organizer": {
         "name": "Anthropic, Claude Academy",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -15938,7 +14804,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",
@@ -15976,8 +14841,7 @@
       "price_note": null,
       "organizer": {
         "name": "Yale University",
-        "url": null,
-        "contact_email": null
+        "url": null
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -16002,7 +14866,6 @@
       "cle_cpd": null,
       "cle_cpd_hours": null,
       "has_past_materials": null,
-      "quality_score": null,
       "organizer_type": null,
       "checked_at": "2026-12-30",
       "added_at": "2026-12-30",

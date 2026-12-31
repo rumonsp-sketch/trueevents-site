@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_lexisnexis_middle_east_events_7b46595387@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART:20270325
+DTEND:20270325
+SUMMARY:2027 LexisNexis Middle East Legal Awards
+URL:https://www.lexis.ae/events/legalawards2027/
+END:VEVENT
+END:VCALENDAR

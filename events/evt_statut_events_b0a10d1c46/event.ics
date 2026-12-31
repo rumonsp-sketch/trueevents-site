@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_b0a10d1c46@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270609
+SUMMARY:ОСПАРИВАНИЕ ПРЕДПИСАНИЙ И ДРУГИХ НЕНОРМАТИВНЫХ ПРАВОВЫХ АКТОВ\, решений\, действий (бездействия) публично-властных субъектов в порядке главы 22 КАС РФ\, главы 24 АПК РФ
+URL:https://statut.ru/events/10100-osparivanie-predpisaniy-i-drugikh-nenormativnykh-pravovykh-aktov-resheniy-deystviy-bezdeystviya-publ/
+END:VEVENT
+END:VCALENDAR

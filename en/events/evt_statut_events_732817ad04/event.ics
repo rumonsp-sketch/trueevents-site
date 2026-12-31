@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_732817ad04@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Особенности регулирования земельных и градостроительных отношений в Московском регионе
+URL:https://statut.ru/events/9649-osobennosti-regulirovaniya-zemelnykh-i-gradostroitelnykh-otnosheniy-v-moskovskom-regione/
+END:VEVENT
+END:VCALENDAR

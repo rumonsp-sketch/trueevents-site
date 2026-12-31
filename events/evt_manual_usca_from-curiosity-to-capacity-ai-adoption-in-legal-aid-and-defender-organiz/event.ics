@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_usca_from-curiosity-to-capacity-ai-adoption-in-legal-aid-and-defender-organiz@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:From Curiosity to Capacity: AI Adoption in Legal Aid and Defender Organizations
+URL:https://www.nlada.org/event/curiosity-capacity-ai-adoption-legal-aid-and-defender-organizations-96071
+END:VEVENT
+END:VCALENDAR

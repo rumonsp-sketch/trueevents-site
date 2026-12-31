@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_a6ec142560@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
+SUMMARY:ИСПОЛНИТЕЛЬНОЕ ПРОИЗВОДСТВО: практические решения
+URL:https://statut.ru/events/9577-ispolnitelnoe-proizvodstvo-prakticheskie-resheniya/
+END:VEVENT
+END:VCALENDAR

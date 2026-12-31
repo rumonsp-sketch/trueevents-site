@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_8f74bc50cc@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270515
+SUMMARY:ЦИФРОВЫЕ СДЕЛКИ И ЦИФРОВЫЕ ПРАВА: договоры в электронной форме\, цифровые активы\, риски и судебная практика
+URL:https://statut.ru/events/9509-tsifrovye-sdelki-i-tsifrovye-prava-dogovory-v-elektronnoy-forme-tsifrovye-aktivy-riski-i-sudebnaya-p/
+END:VEVENT
+END:VCALENDAR

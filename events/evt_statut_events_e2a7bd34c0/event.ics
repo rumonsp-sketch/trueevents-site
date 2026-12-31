@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_e2a7bd34c0@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270417
+SUMMARY:СУДЕБНАЯ РИТОРИКА. Эффективные публичные выступления для юристов
+URL:https://statut.ru/events/9287-sudebnaya-ritorika-effektivnye-publichnye-vystupleniya-dlya-yuristov/
+END:VEVENT
+END:VCALENDAR

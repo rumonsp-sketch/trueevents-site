@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_1040a116e1@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:ХОЛДИНГИ: новое в правовом регулировании. Особенности корпоративного управления в группах компаний
+URL:https://statut.ru/events/9547-kholdingi-novoe-v-pravovom-regulirovanii-osobennosti-korporativnogo-upravleniya-v-gruppakh-kompaniy/
+END:VEVENT
+END:VCALENDAR

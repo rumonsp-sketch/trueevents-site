@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_m_logos_892a5b270b@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Авторская онлайн-лекция Василия Ралько «Нотариальное депонирование (эскроу) в сделках с долями в уставном капитале ООО»
+URL:https://m-logos.ru/online_lectures/avtorskaya-onlajn-lekcziya-vasiliya-ralko-notarialnoe-deponirovanie-eskrou-v-sdelkah-s-dolyami-v-ustavnom-kapitale-ooo/206890_15012027/
+END:VEVENT
+END:VCALENDAR

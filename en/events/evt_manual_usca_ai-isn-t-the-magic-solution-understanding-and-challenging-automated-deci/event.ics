@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_usca_ai-isn-t-the-magic-solution-understanding-and-challenging-automated-deci@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:AI Isn't the Magic Solution: Understanding and Challenging Automated Decision-Making
+URL:https://www.nlada.org/event/ai-isnt-magic-solution-understanding-and-challenging-automated-decision-making-96086
+END:VEVENT
+END:VCALENDAR

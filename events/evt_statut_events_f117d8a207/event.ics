@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_f117d8a207@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Основные проблемы правового регулирования строительства (вечерняя форма обучения)
+URL:https://statut.ru/events/11891-osnovnye-problemy-pravovogo-regulirovaniya-stroitelstva-vechernyaya-forma-obucheniya/
+END:VEVENT
+END:VCALENDAR

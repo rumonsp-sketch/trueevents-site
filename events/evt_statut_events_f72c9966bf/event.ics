@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_f72c9966bf@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270626
+SUMMARY:ЭЛЕКТРОННЫЕ ДОКУМЕНТООБОРОТ И ПЕРЕПИСКА: особенности цифровых документов\, сообщений\, специфика доказывания. Новеллы и риски использования ЭЦП\, МЧД
+URL:https://statut.ru/events/10086-elektronnye-dokumentooborot-i-perepiska-osobennosti-tsifrovykh-dokumentov-soobshcheniy-spetsifika-do/
+END:VEVENT
+END:VCALENDAR

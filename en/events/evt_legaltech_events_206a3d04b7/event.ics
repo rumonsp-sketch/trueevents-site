@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_legaltech_events_206a3d04b7@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270117
+SUMMARY:State Bar of Georgia Midyear Meeting 2027
+URL:https://www.legaltechevents.com/events/2027/state-bar-of-georgia-midyear-meeting-atlanta
+END:VEVENT
+END:VCALENDAR

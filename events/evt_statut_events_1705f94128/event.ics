@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_1705f94128@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270219
+SUMMARY:Авторский курс Солохина А.Е. «Изменения ГПК РФ\, АПК РФ\, КАС РФ - 2027: как не пропустить главное и победить»
+URL:https://statut.ru/events/11061-avtorskiy-kurs-solokhina-a-e-izmeneniya-gpk-rf-apk-rf-kas-rf-2027-kak-ne-propustit-glavnoe-i-pobedit/
+END:VEVENT
+END:VCALENDAR

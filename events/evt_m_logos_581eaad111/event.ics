@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_m_logos_581eaad111@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Авторская онлайн-лекция Евгения Глухова «Информационные права участников хозяйственных обществ в корпоративных договорах: модели договорного регулирования\, рыночная и судебная практика»
+URL:https://m-logos.ru/online_lectures/avtorskaya-onlajn-lekcziya-evgeniya-gluhova-informaczionnye-prava-uchastnikov-hozyajstvennyh-obshhestv-v-korporativnyh-dogovorah-modeli-dogovornogo-regulirovaniya-rynochnaya-i-sudebnaya-prakti/206895_26012027/
+END:VEVENT
+END:VCALENDAR

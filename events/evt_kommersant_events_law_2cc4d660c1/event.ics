@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_kommersant_events_law_2cc4d660c1@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Юридический форум «Ъ». Итоги года
+URL:https://events.kommersant.ru/yurisprudencziya/yuridicheskij-forum-itogi-goda-27/
+END:VEVENT
+END:VCALENDAR

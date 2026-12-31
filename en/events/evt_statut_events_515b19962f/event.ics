@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_515b19962f@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270922
+SUMMARY:ЛОКАЛЬНЫЕ И КОРПОРАТИВНЫЕ НОРМАТИВНЫЕ АКТЫ: правовой режим и судебная практика
+URL:https://statut.ru/events/10103-lokalnye-i-korporativnye-normativnye-akty-pravovoy-rezhim-i-sudebnaya-praktika/
+END:VEVENT
+END:VCALENDAR

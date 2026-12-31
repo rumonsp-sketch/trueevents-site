@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_kommersant_events_law_67260beb5b@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:«Ъ» в дни ПМЮФ-2027
+URL:https://events.kommersant.ru/yurisprudencziya/v-dni-pmyuf-2027/
+END:VEVENT
+END:VCALENDAR

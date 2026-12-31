@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_legaltech_innovation_summit_dubai_2027@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270401
+SUMMARY:LegalTech Innovation Summit 2027 (Dubai)
+URL:https://legaltech-summit.com/
+END:VEVENT
+END:VCALENDAR

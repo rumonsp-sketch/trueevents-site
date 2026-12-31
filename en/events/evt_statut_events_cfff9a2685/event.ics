@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_cfff9a2685@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20271007
+SUMMARY:ДОГОВОР АРЕНДЫ: проблемные вопросы (вечерняя форма обучения)
+URL:https://statut.ru/events/11879-dogovor-arendy-problemnye-voprosy-vechernyaya-forma-obucheniya/
+END:VEVENT
+END:VCALENDAR

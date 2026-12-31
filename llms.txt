@@ -1,0 +1,12 @@
+# TrueEvents
+
+> Legal events calendar for lawyers and legal tech.
+
+Updated: 2026-12-30T13:39:04+03:00
+
+## Pages
+- [Home](https://trueevents.app/): upcoming events
+- [Events](https://trueevents.app/events/): full upcoming list
+- [Learn](https://trueevents.app/learn/): free courses
+- [Archive](https://trueevents.app/archive/): past events with materials
+- [Data](https://trueevents.app/data/events.json): public JSON

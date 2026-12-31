@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_usc_gould_law_ai_summit_2027@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:USC Gould 2027 Law and AI Summit
+URL:https://gould.usc.edu/academics/cle/law-and-ai-summit/
+END:VEVENT
+END:VCALENDAR

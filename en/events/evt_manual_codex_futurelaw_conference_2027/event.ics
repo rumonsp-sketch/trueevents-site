@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_codex_futurelaw_conference_2027@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270403
+SUMMARY:CodeX FutureLaw Conference 2027 (CodeX FutureLaw Week)
+URL:https://conferences.law.stanford.edu/futurelaw2027/
+END:VEVENT
+END:VCALENDAR

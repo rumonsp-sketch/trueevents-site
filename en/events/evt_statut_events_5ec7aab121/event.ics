@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_5ec7aab121@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270529
+SUMMARY:Комплексная программа повышения квалификации корпоративных юристов
+URL:https://statut.ru/events/9580-kompleksnaya-programma-povysheniya-kvalifikatsii-korporativnykh-yuristov/
+END:VEVENT
+END:VCALENDAR

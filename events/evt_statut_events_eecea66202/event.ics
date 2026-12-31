@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_eecea66202@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270717
+SUMMARY:БАНКРОТСТВО ОРГАНИЗАЦИЙ и ГРАЖДАН: комментарий новелл законодательства и анализ судебной практики
+URL:https://statut.ru/events/10106-bankrotstvo-organizatsiy-i-grazhdan-kommentariy-novell-zakonodatelstva-i-analiz-sudebnoy-praktiki/
+END:VEVENT
+END:VCALENDAR

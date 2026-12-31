@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_5eb2ab16d2@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270605
+SUMMARY:ЛИЧНЫЕ ФОНДЫ - русские трасты. Создание\, управление\, налогообложение
+URL:https://statut.ru/events/9642-lichnye-fondy-russkie-trasty-sozdanie-upravlenie-nalogooblozhenie/
+END:VEVENT
+END:VCALENDAR
