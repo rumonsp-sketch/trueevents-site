@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_efcb9a4ea1@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270424
+SUMMARY:СТРОИТЕЛЬНОЕ ПРАВО: сложные вопросы применения законодательства и судебной практики
+URL:https://statut.ru/events/9304-stroitelnoe-pravo-slozhnye-voprosy-primeneniya-zakonodatelstva-i-sudebnoy-praktiki/
+END:VEVENT
+END:VCALENDAR

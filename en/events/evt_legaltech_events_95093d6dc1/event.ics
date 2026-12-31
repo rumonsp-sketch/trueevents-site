@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_legaltech_events_95093d6dc1@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Drawing the Line: Setting Client Boundaries in Our Hyperconnected World – Live Online CLE Webcast
+URL:https://www.legaltechevents.com/events/2026/drawing-the-line-setting-client-boundaries-in-our-hyperconnected-world-live-online-cle-webcast-chattanooga-tn
+END:VEVENT
+END:VCALENDAR

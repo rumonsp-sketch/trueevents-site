@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_qatar_justice_tech_hackathon_2027@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270329
+SUMMARY:Justice\, Tech & Youth Innovation Challenge 2027 (хакатон Минюста Катара и UNITAR)
+URL:https://event.unitar.org/full-catalog/justice-tech-youth-innovation-challenge-bridging-gap-between-ai-and-modern-rule-law
+END:VEVENT
+END:VCALENDAR

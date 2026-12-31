@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_9ced90f6f3@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270529
+SUMMARY:ИНФОРМАЦИОННЫЕ ТЕХНОЛОГИИ: правовое регулирование\, Интернет\, программное обеспечение\, ИИ\, распоряжение правами
+URL:https://statut.ru/events/9544-informatsionnye-tekhnologii-pravovoe-regulirovanie-internet-programmnoe-obespechenie-ii-rasporyazhen/
+END:VEVENT
+END:VCALENDAR

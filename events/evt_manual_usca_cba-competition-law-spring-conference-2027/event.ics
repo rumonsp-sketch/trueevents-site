@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_usca_cba-competition-law-spring-conference-2027@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:CBA Competition Law Spring Conference 2027
+URL:https://cba.org/professional-development/national-conferences/
+END:VEVENT
+END:VCALENDAR

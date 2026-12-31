@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_trademarks_mk_2027@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Товарные знаки: V практическая конференция (19 марта 2027)
+URL:https://www.mk-conference.ru/trademark
+END:VEVENT
+END:VCALENDAR

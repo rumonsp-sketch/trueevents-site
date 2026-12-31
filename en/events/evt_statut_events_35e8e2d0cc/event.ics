@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_35e8e2d0cc@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270424
+SUMMARY:ЗАКУПКИ ТОВАРОВ\, РАБОТ И УСЛУГ ОТДЕЛЬНЫМИ ВИДАМИ ЮРИДИЧЕСКИХ ЛИЦ по 223-ФЗ: рекомендации по применению и анализ судебной практики
+URL:https://statut.ru/events/9512-zakupki-tovarov-rabot-i-uslug-otdelnymi-vidami-yuridicheskikh-lits-po-223-fz-rekomendatsii-po-primen/
+END:VEVENT
+END:VCALENDAR

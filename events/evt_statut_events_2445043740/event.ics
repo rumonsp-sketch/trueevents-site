@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_2445043740@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270403
+SUMMARY:СДЕЛКИ С НЕДВИЖИМОСТЬЮ и особенности РЕГУЛИРОВАНИЯ ЗЕМЕЛЬНЫХ ОТНОШЕНИЙ: реформа земельного законодательства и обзор практики рассмотрения споров
+URL:https://statut.ru/events/9260-sdelki-s-nedvizhimostyu-i-osobennosti-regulirovaniya-zemelnykh-otnosheniy-reforma-zemelnogo-zakonoda/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_51697d917a@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270327
+SUMMARY:ФИНАНСОВЫЕ СДЕЛКИ и способы обеспечения исполнения обязательств
+URL:https://statut.ru/events/9203-finansovye-sdelki-i-sposoby-obespecheniya-ispolneniya-obyazatelstv/
+END:VEVENT
+END:VCALENDAR

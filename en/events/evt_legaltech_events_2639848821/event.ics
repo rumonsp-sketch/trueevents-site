@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_legaltech_events_2639848821@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Breaking Implicit Bias: Stronger Legal Cases With Powerful Storytelling – Live Online CLE Webcast
+URL:https://www.legaltechevents.com/events/2026/breaking-implicit-bias-stronger-legal-cases-with-powerful-storytelling-live-online-cle-webcast-chattanooga-tn
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_legaltech_events_e77424e92d@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:South Carolina Bar Convention 2027
+URL:https://www.legaltechevents.com/events/2027/south-carolina-bar-convention-greenville
+END:VEVENT
+END:VCALENDAR

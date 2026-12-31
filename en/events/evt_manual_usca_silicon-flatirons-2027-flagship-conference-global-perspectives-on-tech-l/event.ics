@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_usca_silicon-flatirons-2027-flagship-conference-global-perspectives-on-tech-l@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270209
+SUMMARY:Silicon Flatirons 2027 Flagship Conference: Global Perspectives on Tech Law and Policy
+URL:https://siliconflatirons.org/events/annual-flagship-conference-2027-02-07/
+END:VEVENT
+END:VCALENDAR

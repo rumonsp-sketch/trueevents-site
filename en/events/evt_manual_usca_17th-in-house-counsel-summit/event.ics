@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_usca_17th-in-house-counsel-summit@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:17th In-House Counsel Summit
+URL:https://store.lso.ca/17th-in-house-counsel-summit
+END:VEVENT
+END:VCALENDAR

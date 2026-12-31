@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_89f8bb7952@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:МЕЖДУНАРОДНЫЕ САНКЦИИ. Работа с санкционными рисками и контрсанкционное регулирование в России
+URL:https://statut.ru/events/9257-mezhdunarodnye-sanktsii-rabota-s-sanktsionnymi-riskami-i-kontrsanktsionnoe-regulirovanie-v-rossii/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_usca_30th-annual-jd-mba-conference-data-and-the-price-of-privacy@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:30th Annual JD/MBA Conference: Data and the Price of Privacy
+URL:https://www.osgoode.yorku.ca/events/30th-annual-jd-mba-conference-data-and-the-price-of-privacy/
+END:VEVENT
+END:VCALENDAR

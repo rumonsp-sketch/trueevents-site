@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_bdb8089c3c@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270220
+SUMMARY:КОРПОРАТИВНЫЕ СДЕЛКИ И СУДЕБНАЯ ПРАКТИКА: соглашения акционеров\, сделки MnA\, реорганизация
+URL:https://statut.ru/events/9314-korporativnye-sdelki-i-sudebnaya-praktika-soglasheniya-aktsionerov-sdelki-mna-reorganizatsiya/
+END:VEVENT
+END:VCALENDAR

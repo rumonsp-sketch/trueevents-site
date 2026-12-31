@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_legaltech_events_7d7367053f@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270125
+SUMMARY:Swiss Arbitration Summit 2027
+URL:https://www.legaltechevents.com/events/2027/swiss-arbitration-summit-zurich-b05ce211-6970-45ad-b3ea-d97d66a15edd
+END:VEVENT
+END:VCALENDAR

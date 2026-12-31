@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_legaltech_in_leeds_2027@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:LegalTech in Leeds Conference 2027
+URL:https://www.linkedin.com/pulse/legaltech-leeds-conference-back-2027-legaltech-in-leeds-8rsae
+END:VEVENT
+END:VCALENDAR

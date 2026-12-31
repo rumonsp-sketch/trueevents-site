@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_legaltech_events_455470741c@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Future Contracts Miami
+URL:https://www.legaltechevents.com/events/2027/future-contracts-miami-miami
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_48c7b2b832@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:КОРПОРАТИВНОЕ ПРАВО: реформа Гражданского кодекса РФ и анализ судебной практики
+URL:https://statut.ru/events/8597-korporativnoe-pravo-reforma-grazhdanskogo-kodeksa-rf-i-analiz-sudebnoy-praktiki/
+END:VEVENT
+END:VCALENDAR

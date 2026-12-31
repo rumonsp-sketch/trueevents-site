@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_183aba4502@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270429
+SUMMARY:БЕЗОПАСНОЕ ВЗАИМОДЕЙСТВИЕ ЮРИДИЧЕСКИХ ЛИЦ С ПРОВЕРЯЮЩИМИ по ФЗ № 248-ФЗ: комментарий законодательства и обзор судебной практики
+URL:https://statut.ru/events/9342-bezopasnoe-vzaimodeystvie-yuridicheskikh-lits-s-proveryayushchimi-po-fz-248-fz-kommentariy-zakonodat/
+END:VEVENT
+END:VCALENDAR

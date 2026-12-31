@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_usca_canadian-technology-law-conference-2027@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Canadian Technology Law Conference 2027
+URL:https://www.uottawa.ca/research-innovation/events-all/ctlc-2027
+END:VEVENT
+END:VCALENDAR

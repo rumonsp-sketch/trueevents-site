@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_manual_usca_the-23rd-national-annual-class-actions-symposium@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270403
+SUMMARY:The 23rd National Annual Class Actions Symposium
+URL:https://osgoodepd.ca/professional-development/short-courses-and-conferences/class-actions-symposium-2027/
+END:VEVENT
+END:VCALENDAR

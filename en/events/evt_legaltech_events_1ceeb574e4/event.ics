@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_legaltech_events_1ceeb574e4@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:Real Estate Future Forum 2027
+URL:https://www.legaltechevents.com/events/2027/real-estate-future-forum-riyadh
+END:VEVENT
+END:VCALENDAR

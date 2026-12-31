@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_legaltech_events_b58fe210e2@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270102
+SUMMARY:RegTech and SupTech: Compliance Automation and Digital Supervision
+URL:https://www.legaltechevents.com/events/2026/regtech-and-suptech-compliance-automation-and-digital-supervision-paris
+END:VEVENT
+END:VCALENDAR

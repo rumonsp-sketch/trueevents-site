@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_legaltech_events_fb25d4301c@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:IP Excellence Awards 2027 Dubai
+URL:https://www.legaltechevents.com/events/2027/ip-excellence-awards-dubai-dubai
+END:VEVENT
+END:VCALENDAR

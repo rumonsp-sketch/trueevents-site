@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_m_logos_66dc99a790@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Авторская онлайн-лекция Артема Карапетова «Защита доверия к видимости сделочного волеизъявления в российском праве»
+URL:https://m-logos.ru/online_lectures/avtorskaya-onlajn-lekcziya-artema-karapetova-zashhita-doveriya-k-vidimosti-sdelochnogo-voleizyavleniya-v-rossijskom-prave/207325_28012027/
+END:VEVENT
+END:VCALENDAR

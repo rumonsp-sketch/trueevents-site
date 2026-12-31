@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrueEvents//SITE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:evt_statut_events_7c9ffe3dfe@trueevents.app
+DTSTAMP:20261230T103904Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270212
+SUMMARY:Англо-американское договорное право: новая правовая реальность
+URL:https://statut.ru/events/8531-anglo-amerikanskoe-dogovornoe-pravo-novaya-pravovaya-realnost/
+END:VEVENT
+END:VCALENDAR
