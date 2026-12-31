@@ -55,62 +55,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": true
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_archive_2026_ip_forum_mgua",
-      "dedup_key": "2026-02-13|rutube.ru|ip_forum_mgua",
-      "source_id": "ip_forum_mgua",
-      "source_url": "https://rutube.ru/video/479b14b7453c3be6a4ef18c20c9b289e/",
-      "category": "lawyers",
-      "specializations": [
-        "ip"
-      ],
-      "title": "XIV Международный юридический форум «Правовая защита интеллектуальной собственности» (IP Форум, 2026)",
-      "summary_short": "XIV Международный юридический форум «Правовая защита интеллектуальной собственности» (IP Форум, 2026). 2026-02-13 - 2026-02-14, Москва.",
-      "start_at": "2026-02-13",
-      "end_at": "2026-02-14",
-      "timezone": "Europe/Moscow",
-      "date_status": "confirmed",
-      "format": null,
-      "country": "RU",
-      "city": "Москва",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": "Цена не проверена",
-      "organizer": {
-        "name": "Московский государственный юридический университет имени О.Е. Кутафина (МГЮА)",
-        "url": "https://msal.ru/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [
-        {
-          "type": "video",
-          "title": "Открытие XIV Международного юридического форума (IP ФОРУМ) (Университет имени О.Е. Кутафина (МГЮА), организатор)",
-          "url": "https://rutube.ru/video/479b14b7453c3be6a4ef18c20c9b289e/",
-          "added_at": "2026-12-29T12:00:00+03:00",
-          "language": "ru"
-        }
-      ],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from",
-        "format"
-      ],
-      "fetched_at": "2026-12-29T12:00:00+03:00",
-      "updated_at": "2026-12-29T12:00:00+03:00",
-      "series_id": "ip_forum_mgua",
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "ru",
-      "event_type": "forum",
-      "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -172,14 +118,15 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_archive_2026_legalweek_new_york",
       "dedup_key": "2026-03-09|legaltechevents.com|legalweek-new-york-2026",
       "source_id": "legaltech_events",
-      "source_url": "https://www.event.law.com/legalweek/2026-agenda",
+      "source_url": "https://www.event.law.com/legalweek",
       "category": "lawyers",
       "specializations": [
         "ai_legaltech"
@@ -190,17 +137,17 @@
       "end_at": "2026-03-12",
       "timezone": "America/New_York",
       "date_status": "confirmed",
-      "format": null,
+      "format": "offline",
       "country": "US",
       "city": "New York",
       "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
+      "price_type": "paid",
+      "price_from": 1895,
+      "currency": "USD",
       "price_note": "Price not verified",
       "organizer": {
-        "name": "ALM",
-        "url": "https://www.event.law.com/legalweek"
+        "name": "ALM Global, LLC",
+        "url": "https://www.event.law.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -251,7 +198,8 @@
       "language": "en",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -443,7 +391,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -575,7 +524,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -630,14 +580,15 @@
       "language": "en",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_archive_2026_legal_geek_amsterdam",
       "dedup_key": "2026-04-14|www.youtube.com|legal_geek_amsterdam",
       "source_id": "legal_geek",
-      "source_url": "https://www.youtube.com/watch?v=bC97ce2KHhs",
+      "source_url": "https://www.legalgeek.co/",
       "category": "lawyers",
       "specializations": [
         "ai_legaltech"
@@ -703,7 +654,8 @@
       "materials_request_status": "not_needed",
       "unverified_fields": [
         "price_from",
-        "format"
+        "format",
+        "start_at"
       ],
       "fetched_at": "2026-12-29T12:00:00+03:00",
       "updated_at": "2026-12-29T12:00:00+03:00",
@@ -713,14 +665,15 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_archive_2026_codex_futurelaw",
       "dedup_key": "2026-04-16|www.youtube.com|codex_futurelaw",
       "source_id": "codex_futurelaw",
-      "source_url": "https://www.youtube.com/watch?v=EhfKKdov5ck",
+      "source_url": "https://conferences.law.stanford.edu/futurelaw2027/",
       "category": "lawyers",
       "specializations": [
         "ai_legaltech"
@@ -740,8 +693,8 @@
       "currency": null,
       "price_note": "Price not verified",
       "organizer": {
-        "name": "CodeX, The Stanford Center for Legal Informatics",
-        "url": "https://conferences.law.stanford.edu/futurelaw2027/"
+        "name": "CodeX FutureLaw Week 2027",
+        "url": "https://conferences.law.stanford.edu/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -835,7 +788,8 @@
       "materials_request_status": "not_needed",
       "unverified_fields": [
         "price_from",
-        "format"
+        "format",
+        "start_at"
       ],
       "fetched_at": "2026-12-29T12:00:00+03:00",
       "updated_at": "2026-12-29T12:00:00+03:00",
@@ -845,14 +799,15 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_archive_2026_cloc_global_institute",
       "dedup_key": "2026-05-11|www.lexpert.ca|cloc_global_institute",
       "source_id": "cloc_global_institute",
-      "source_url": "https://www.lexpert.ca/news/in-house-lawyer/legal-operations-evolving-role-the-central-theme-of-2026-cloc-global-institute/394253",
+      "source_url": "https://cloc.org/",
       "category": "lawyers",
       "specializations": [
         "ai_legaltech",
@@ -873,7 +828,7 @@
       "currency": null,
       "price_note": "Price not verified",
       "organizer": {
-        "name": "Corporate Legal Operations Consortium (CLOC)",
+        "name": "CLOC",
         "url": "https://cloc.org/"
       },
       "partner_url": null,
@@ -891,7 +846,8 @@
       "materials_request_status": "not_needed",
       "unverified_fields": [
         "price_from",
-        "format"
+        "format",
+        "start_at"
       ],
       "fetched_at": "2026-12-29T12:00:00+03:00",
       "updated_at": "2026-12-29T12:00:00+03:00",
@@ -901,7 +857,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -977,14 +934,15 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_archive_2026_bucharest_arbitration_days",
       "dedup_key": "2026-06-04|vimeo.com|bucharest_arbitration_days",
       "source_id": "bucharest_arbitration_days",
-      "source_url": "https://vimeo.com/1199761349",
+      "source_url": "https://ro.linkedin.com/company/bucharest-arbitration-days",
       "category": "lawyers",
       "specializations": [
         "arbitration"
@@ -1005,7 +963,7 @@
       "price_note": "Price not verified",
       "organizer": {
         "name": "Bucharest Arbitration Days",
-        "url": "https://ro.linkedin.com/company/bucharest-arbitration-days"
+        "url": "https://ro.linkedin.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -1092,7 +1050,8 @@
       "materials_request_status": "not_needed",
       "unverified_fields": [
         "price_from",
-        "format"
+        "format",
+        "start_at"
       ],
       "fetched_at": "2026-12-29T12:00:00+03:00",
       "updated_at": "2026-12-29T12:00:00+03:00",
@@ -1102,7 +1061,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -1157,14 +1117,15 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_archive_2026_legaltechtalk",
       "dedup_key": "2026-06-17|www.youtube.com|legaltechtalk",
       "source_id": "legaltechtalk",
-      "source_url": "https://www.youtube.com/watch?v=o9s-6xjF0I8",
+      "source_url": "https://www.legaltech-talk.com/",
       "category": "lawyers",
       "specializations": [
         "ai_legaltech"
@@ -1209,7 +1170,8 @@
       "materials_request_status": "not_needed",
       "unverified_fields": [
         "price_from",
-        "format"
+        "format",
+        "start_at"
       ],
       "fetched_at": "2026-12-29T12:00:00+03:00",
       "updated_at": "2026-12-29T12:00:00+03:00",
@@ -1219,7 +1181,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -1420,69 +1383,15 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_archive_2026_kommersant_pmyuf",
-      "dedup_key": "2026-06-24|vk.com|kommersant_pmyuf",
-      "source_id": "kommersant_events_law",
-      "source_url": "https://vk.com/video-195347590_456240138",
-      "category": "lawyers",
-      "specializations": [
-        "general"
-      ],
-      "title": "«Ъ» в дни ПМЮФ-2026 (юридический форум «Коммерсанта»)",
-      "summary_short": "«Ъ» в дни ПМЮФ-2026 (юридический форум «Коммерсанта»). 2026-06-24, Санкт-Петербург.",
-      "start_at": "2026-06-24",
-      "end_at": "2026-06-24",
-      "timezone": "Europe/Moscow",
-      "date_status": "confirmed",
-      "format": null,
-      "country": "RU",
-      "city": "Санкт-Петербург",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": "Цена не проверена",
-      "organizer": {
-        "name": "Коммерсантъ",
-        "url": "https://events.kommersant.ru/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [
-        {
-          "type": "video",
-          "title": "Ъ в дни ПМЮФ-2026 («Коммерсантъ» (организатор), видео VK)",
-          "url": "https://vk.com/video-195347590_456240138",
-          "added_at": "2026-12-29T12:00:00+03:00",
-          "language": "ru"
-        }
-      ],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from",
-        "format"
-      ],
-      "fetched_at": "2026-12-29T12:00:00+03:00",
-      "updated_at": "2026-12-29T12:00:00+03:00",
-      "series_id": "kommersant_pmyuf_days",
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "ru",
-      "event_type": "forum",
-      "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_archive_2026_iltacon",
       "dedup_key": "2026-08-23|www.youtube.com|iltacon",
       "source_id": "iltacon",
-      "source_url": "https://www.youtube.com/watch?v=q8Hq0t3kgjk",
+      "source_url": "https://www.iltanet.org/home",
       "category": "lawyers",
       "specializations": [
         "ai_legaltech"
@@ -1569,7 +1478,8 @@
       "materials_request_status": "not_needed",
       "unverified_fields": [
         "price_from",
-        "format"
+        "format",
+        "start_at"
       ],
       "fetched_at": "2026-12-29T12:00:00+03:00",
       "updated_at": "2026-12-29T12:00:00+03:00",
@@ -1579,7 +1489,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -1641,7 +1552,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -1867,14 +1779,15 @@
       "language": "en",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_archive_2026_legal_geek_conference",
       "dedup_key": "2026-10-14|www.youtube.com|legal_geek_conference",
       "source_id": "legal_geek",
-      "source_url": "https://www.youtube.com/watch?v=I0Y0D0kvbh4",
+      "source_url": "https://www.legalgeek.co/",
       "category": "lawyers",
       "specializations": [
         "ai_legaltech"
@@ -1933,7 +1846,8 @@
       "materials_request_status": "not_needed",
       "unverified_fields": [
         "price_from",
-        "format"
+        "format",
+        "start_at"
       ],
       "fetched_at": "2026-12-29T12:00:00+03:00",
       "updated_at": "2026-12-29T12:00:00+03:00",
@@ -1943,7 +1857,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -2050,7 +1965,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -2126,7 +2042,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -2206,7 +2123,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -2279,14 +2197,15 @@
       "language": "en",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_archive_2026_dubai_arbitration_week",
       "dedup_key": "2026-11-09|www.scconline.com|dubai_arbitration_week",
       "source_id": "dubai_arbitration_week",
-      "source_url": "https://www.scconline.com/blog/post/2026/11/10/dubai-arbitration-week-2026-diac-annual-conference/",
+      "source_url": "https://www.dubaiarbitrationweek.com/",
       "category": "lawyers",
       "specializations": [
         "arbitration"
@@ -2324,7 +2243,8 @@
       "materials_request_status": "not_needed",
       "unverified_fields": [
         "price_from",
-        "format"
+        "format",
+        "start_at"
       ],
       "fetched_at": "2026-12-29T12:00:00+03:00",
       "updated_at": "2026-12-29T12:00:00+03:00",
@@ -2334,7 +2254,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -2395,69 +2316,15 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_archive_2026_kommersant_year_results",
-      "dedup_key": "2026-11-20|vk.com|kommersant_year_results",
-      "source_id": "kommersant_events_law",
-      "source_url": "https://vk.com/video-195347590_456240198",
-      "category": "lawyers",
-      "specializations": [
-        "general"
-      ],
-      "title": "Юридический форум «Ъ». Итоги года (2026)",
-      "summary_short": "Юридический форум «Ъ». Итоги года (2026). 2026-11-20.",
-      "start_at": "2026-11-20",
-      "end_at": "2026-11-20",
-      "timezone": "Europe/Moscow",
-      "date_status": "confirmed",
-      "format": null,
-      "country": "RU",
-      "city": null,
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": "Цена не проверена",
-      "organizer": {
-        "name": "Коммерсантъ",
-        "url": "https://events.kommersant.ru/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [
-        {
-          "type": "video",
-          "title": "Юридический форум Ъ. Итоги года («Коммерсантъ» (организатор), видео VK)",
-          "url": "https://vk.com/video-195347590_456240198",
-          "added_at": "2026-12-29T12:00:00+03:00",
-          "language": "ru"
-        }
-      ],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from",
-        "format"
-      ],
-      "fetched_at": "2026-12-29T12:00:00+03:00",
-      "updated_at": "2026-12-29T12:00:00+03:00",
-      "series_id": "kommersant_legal_forum_year_results",
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "ru",
-      "event_type": "forum",
-      "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_archive_2026_all_russian_legal_forum_ufa",
       "dedup_key": "2026-12-01|alrf.ru|all-russian-legal-forum-ufa-2026",
       "source_id": "zakon_ru_conference",
-      "source_url": "https://alrf.ru/news/v-ufe-startoval-xii-obshcherossiyskiy-yuridicheskiy-forum/",
+      "source_url": "https://alrf.ru/",
       "category": "lawyers",
       "specializations": [
         "general",
@@ -2478,7 +2345,7 @@
       "currency": null,
       "price_note": "Цена не проверена",
       "organizer": {
-        "name": "Ассоциация юристов России (Башкортостанское отделение)",
+        "name": "Ассоциация юристов России",
         "url": "https://alrf.ru/"
       },
       "partner_url": null,
@@ -2512,7 +2379,8 @@
         "end_at",
         "source_id",
         "price_from",
-        "format"
+        "format",
+        "start_at"
       ],
       "fetched_at": "2026-12-24T14:45:00+03:00",
       "updated_at": "2026-12-29T12:00:00+03:00",
@@ -2531,7 +2399,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -2657,7 +2526,8 @@
       "language": "ru/en",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -2719,14 +2589,15 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": true
+      "archive_entry": true,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_bf3dcf6d08",
       "dedup_key": "2026-12-28|legaltechevents.com|cross-examination-made-simple-part-1-the-fundame",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2026/cross-examination-made-simple-part-1-the-fundamentals-live-online-cle-webcast-online",
+      "source_url": "https://www.attorneycredits.com/course/cross-examination-made-simple-part-1-the-fundamentals/",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -2737,17 +2608,17 @@
       "end_at": "2026-12-28",
       "timezone": "UTC",
       "date_status": "confirmed",
-      "format": "offline",
-      "country": null,
-      "city": "United States",
+      "format": "online",
+      "country": "US",
+      "city": null,
       "stream_url": null,
-      "price_type": "unknown",
+      "price_type": "paid",
       "price_from": null,
-      "currency": null,
-      "price_note": null,
+      "currency": "USD",
+      "price_note": "69.98 USD",
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "Attorney Credits",
+        "url": "https://www.attorneycredits.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2755,7 +2626,7 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -2765,14 +2636,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": true,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_bce80ed448",
       "dedup_key": "2026-12-28|legaltechevents.com|legal-ethics-and-liability-of-generative-ai-cybe",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2026/legal-ethics-and-liability-of-generative-ai-cyber-fraud-and-social-engineering-live-online-cle-webcast-chattanooga",
+      "source_url": "https://www.attorneycredits.com/course/legal-ethics-and-liability-of-generative-ai-cyber-fraud-and-social-engineering/",
       "category": "lawyers",
       "specializations": [
         "ai_legaltech"
@@ -2783,17 +2657,17 @@
       "end_at": "2026-12-28",
       "timezone": "UTC",
       "date_status": "confirmed",
-      "format": "offline",
+      "format": "online",
       "country": "US",
-      "city": "Chattanooga",
+      "city": null,
       "stream_url": null,
-      "price_type": "unknown",
+      "price_type": "paid",
       "price_from": null,
-      "currency": null,
-      "price_note": null,
+      "currency": "USD",
+      "price_note": "69.98 USD",
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "Attorney Credits",
+        "url": "https://www.attorneycredits.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2801,7 +2675,7 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -2811,14 +2685,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": true,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_b58fe210e2",
       "dedup_key": "2026-12-28|legaltechevents.com|regtech-and-suptech-compliance-automation-and-di",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2026/regtech-and-suptech-compliance-automation-and-digital-supervision-paris",
+      "source_url": "https://en.coreconcept.sa/course/regtech-and-suptech-training-compliance-and-supervision",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -2838,8 +2715,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "CoreConcept Training Center",
+        "url": "https://en.coreconcept.sa/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2847,7 +2724,8 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "price_from",
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -2857,14 +2735,15 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_5b53e46099",
       "dedup_key": "2026-12-29|legaltechevents.com|advanced-negotiation-strategies-for-lawyers-live",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2026/advanced-negotiation-strategies-for-lawyers-live-online-cle-webcast-online",
+      "source_url": "https://www.attorneycredits.com/course/advanced-negotiation-strategies-for-lawyers/",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -2875,17 +2754,17 @@
       "end_at": "2026-12-29",
       "timezone": "UTC",
       "date_status": "confirmed",
-      "format": "offline",
-      "country": null,
-      "city": "United States",
+      "format": "online",
+      "country": "US",
+      "city": null,
       "stream_url": null,
-      "price_type": "unknown",
+      "price_type": "paid",
       "price_from": null,
-      "currency": null,
-      "price_note": null,
+      "currency": "USD",
+      "price_note": "34.99 USD",
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "Attorney Credits",
+        "url": "https://www.attorneycredits.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2893,7 +2772,7 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -2903,14 +2782,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": true,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_9dbbd38206",
       "dedup_key": "2026-12-29|legaltechevents.com|the-responsible-use-of-ai-protecting-clients-att",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2026/the-responsible-use-of-ai-protecting-clients-attorneys-and-the-firm-live-online-cle-webcast-chattanooga-tn",
+      "source_url": "https://www.attorneycredits.com/course/the-responsible-use-of-ai-protecting-clients-attorneys-and-the-firm/",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -2921,26 +2803,24 @@
       "end_at": "2026-12-29",
       "timezone": "UTC",
       "date_status": "confirmed",
-      "format": "offline",
+      "format": "online",
       "country": "US",
-      "city": "Chattanooga",
+      "city": null,
       "stream_url": null,
-      "price_type": "unknown",
+      "price_type": "paid",
       "price_from": null,
-      "currency": null,
-      "price_note": null,
+      "currency": "USD",
+      "price_note": "34.99 USD",
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "Attorney Credits",
+        "url": "https://www.attorneycredits.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
       "sponsor_label": null,
       "post_materials": [],
       "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from"
-      ],
+      "unverified_fields": [],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
       "series_id": null,
@@ -2949,14 +2829,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": null,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_d32d340314",
       "dedup_key": "2026-12-30|legaltechevents.com|cross-exam-made-simple-part-2-impeachment-by-inc",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2026/cross-exam-made-simple-part-2-impeachment-by-inconsistent-statement-live-online-cle-webcast-online",
+      "source_url": "https://www.attorneycredits.com/course/cross-examination-made-simple-part-2-impeachment-by-inconsistent-statement/",
       "category": "lawyers",
       "specializations": [
         "ip"
@@ -2967,17 +2850,17 @@
       "end_at": "2026-12-30",
       "timezone": "UTC",
       "date_status": "confirmed",
-      "format": "offline",
-      "country": null,
-      "city": "United States",
+      "format": "online",
+      "country": "US",
+      "city": null,
       "stream_url": null,
-      "price_type": "unknown",
+      "price_type": "paid",
       "price_from": null,
-      "currency": null,
-      "price_note": null,
+      "currency": "USD",
+      "price_note": "69.98 USD",
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "Attorney Credits",
+        "url": "https://www.attorneycredits.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -2985,7 +2868,7 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -2995,14 +2878,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": true,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_95093d6dc1",
       "dedup_key": "2026-12-30|legaltechevents.com|drawing-the-line-setting-client-boundaries-in-ou",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2026/drawing-the-line-setting-client-boundaries-in-our-hyperconnected-world-live-online-cle-webcast-chattanooga-tn",
+      "source_url": "https://www.attorneycredits.com/course/drawing-the-line-setting-client-boundaries-in-our-hyperconnected-world/",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -3013,26 +2899,24 @@
       "end_at": "2026-12-30",
       "timezone": "UTC",
       "date_status": "confirmed",
-      "format": "offline",
+      "format": "online",
       "country": "US",
-      "city": "Chattanooga",
+      "city": null,
       "stream_url": null,
-      "price_type": "unknown",
+      "price_type": "paid",
       "price_from": null,
-      "currency": null,
-      "price_note": null,
+      "currency": "USD",
+      "price_note": "34.99 USD",
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "Attorney Credits",
+        "url": "https://www.attorneycredits.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
       "sponsor_label": null,
       "post_materials": [],
       "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from"
-      ],
+      "unverified_fields": [],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
       "series_id": null,
@@ -3041,14 +2925,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": true,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_a89cb875c7",
       "dedup_key": "2026-12-30|legaltechevents.com|when-ai-waives-privilege-attorney-client-confide",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2026/when-ai-waives-privilege-attorney-client-confidentiality-and-work-product-after-the-federal-decisions",
+      "source_url": "https://federalbarcle.org/product/when-ai-waives-privilege-attorney-client-confidentiality-and-work-product-after-the-2026-federal-decisions/",
       "category": "lawyers",
       "specializations": [
         "ai_legaltech"
@@ -3060,16 +2947,16 @@
       "timezone": "UTC",
       "date_status": "confirmed",
       "format": "offline",
-      "country": null,
-      "city": "United States",
+      "country": "US",
+      "city": null,
       "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
+      "price_type": "paid",
+      "price_from": 195,
+      "currency": "USD",
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "Federal Bar Association",
+        "url": "https://federalbarcle.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3077,7 +2964,7 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -3087,14 +2974,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": true,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_ae3f2399b1",
       "dedup_key": "2026-12-31|legaltechevents.com|breaking-implicit-bias-leveraging-narratives-to-",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2026/breaking-implicit-bias-leveraging-narratives-in-the-judicial-system-live-online-cle-webcast-chattanooga-tn",
+      "source_url": "https://www.attorneycredits.com/course/breaking-implicit-bias-leveraging-narratives-to-counteract-bias-in-the-judicial-system/",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -3105,17 +2995,17 @@
       "end_at": "2026-12-31",
       "timezone": "UTC",
       "date_status": "confirmed",
-      "format": "offline",
+      "format": "online",
       "country": "US",
-      "city": "Chattanooga",
+      "city": null,
       "stream_url": null,
-      "price_type": "unknown",
+      "price_type": "paid",
       "price_from": null,
-      "currency": null,
-      "price_note": null,
+      "currency": "USD",
+      "price_note": "34.99 USD",
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "Attorney Credits",
+        "url": "https://www.attorneycredits.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3123,7 +3013,7 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -3133,14 +3023,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": true,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_2639848821",
       "dedup_key": "2026-12-31|legaltechevents.com|breaking-implicit-bias-stronger-legal-cases-with",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2026/breaking-implicit-bias-stronger-legal-cases-with-powerful-storytelling-live-online-cle-webcast-chattanooga-tn",
+      "source_url": "https://www.attorneycredits.com/course/breaking-implicit-bias-building-stronger-legal-cases-with-powerful-storytelling/",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -3151,17 +3044,17 @@
       "end_at": "2026-12-31",
       "timezone": "UTC",
       "date_status": "confirmed",
-      "format": "offline",
+      "format": "online",
       "country": "US",
-      "city": "Chattanooga",
+      "city": null,
       "stream_url": null,
-      "price_type": "unknown",
+      "price_type": "paid",
       "price_from": null,
-      "currency": null,
-      "price_note": null,
+      "currency": "USD",
+      "price_note": "34.99 USD",
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "Attorney Credits",
+        "url": "https://www.attorneycredits.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3169,7 +3062,7 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -3179,14 +3072,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": true,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_455470741c",
       "dedup_key": "2027-01-01|legaltechevents.com|future-contracts-miami",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/future-contracts-miami-miami",
+      "source_url": "https://cosmonauts.tech/events/future-contracts-florida-2027/overview",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -3206,8 +3102,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "cosmonauts",
+        "url": "https://cosmonauts.tech/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3215,7 +3111,8 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "price_from",
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -3225,22 +3122,23 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_b4c857c8d6",
       "dedup_key": "2027-01-01|legaltechevents.com|generative-legal-davos-2027",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/generative-legal-davos-davos",
+      "source_url": "https://www.generative-legal.com/",
       "category": "lawyers",
       "specializations": [
         "ai_legaltech"
       ],
       "title": "Generative Legal Davos 2027",
       "summary_short": "January 1, 2027 - Davos, Switzerland - Generative Legal Davos 2027 is an exclusive, invite-only gathering of legal professionals, technologists, investors, and academics, scheduled to take place in January 2027 during the World Economic For",
-      "start_at": "2027-01-01",
-      "end_at": "2027-01-01",
+      "start_at": "2027-01-20",
+      "end_at": "2027-01-20",
       "timezone": "UTC",
       "date_status": "confirmed",
       "format": "offline",
@@ -3252,8 +3150,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "Generative Legal",
+        "url": "https://www.generative-legal.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3271,60 +3169,15 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_legaltech_events_3149327686",
-      "dedup_key": "2027-01-05|legaltechevents.com|international-conference-on-ai-law-digital-gover",
-      "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/international-conference-on-ai-law-digital-governance-icaildg-stockholm",
-      "category": "lawyers",
-      "specializations": [
-        "general"
-      ],
-      "title": "International Conference on AI, Law & Digital Governance (ICAILDG 2027)",
-      "summary_short": "January 5-6, 2027 - Stockholm, Sweden - The International Conference on AI, Law & Digital Governance (ICAILDG 2027) is an international forum organized by the International Academy of Science, Technology, Engineering and Management (IASTEM)",
-      "start_at": "2027-01-05",
-      "end_at": "2027-01-06",
-      "timezone": "UTC",
-      "date_status": "confirmed",
-      "format": "offline",
-      "country": "Sweden",
-      "city": "Stockholm",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": null,
-      "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from"
-      ],
-      "fetched_at": "2026-12-24T17:25:54+03:00",
-      "updated_at": "2026-12-24T17:25:54+03:00",
-      "series_id": null,
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": null,
-      "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_61454e59b6",
       "dedup_key": "2027-01-06|legaltechevents.com|how-to-win-tech-vendor-disputes",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/how-to-win-tech-vendor-disputes-live-online-cle-webcast-chattanooga-tn",
+      "source_url": "https://www.attorneycredits.com/course/how-to-win-tech-vendor-disputes/",
       "category": "lawyers",
       "specializations": [
         "arbitration"
@@ -3339,13 +3192,13 @@
       "country": "US",
       "city": "Chattanooga",
       "stream_url": null,
-      "price_type": "unknown",
+      "price_type": "paid",
       "price_from": null,
-      "currency": null,
-      "price_note": null,
+      "currency": "USD",
+      "price_note": "52.49 USD",
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "Attorney Credits",
+        "url": "https://www.attorneycredits.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3353,7 +3206,7 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -3363,60 +3216,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_manual_synapse27_legal_ai_2027",
-      "dedup_key": "2027-01-06|lawctopus.com|synapse27-legal-ai-hackathon",
-      "source_id": "lawctopus_synapse27",
-      "source_url": "https://www.lawctopus.com/synapse27-the-legal-ai-red-teaming-hackathon-at-christ-university-bengaluru/",
-      "category": "lawyers",
-      "specializations": [
-        "ai_legaltech"
-      ],
-      "title": "SYNAPSE’27: The Legal AI & Red-Teaming Hackathon",
-      "summary_short": "Hackathon of CHRIST School of Law (Bengaluru) for students: teams test a simulated corporate AI rollout, look for vulnerabilities and prepare an AI governance policy, then defend it before a simulated corporate governance board.",
-      "start_at": "2027-01-06",
-      "end_at": "2027-01-08",
-      "timezone": "Asia/Kolkata",
-      "date_status": "confirmed",
-      "format": "offline",
-      "country": "IN",
-      "city": "Bengaluru",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": "To be confirmed: attendance fee is not listed on the page",
-      "organizer": {
-        "name": "Law & Technology Committee, School of Law, CHRIST (Deemed to be University), with the Centre for Artificial Intelligence",
-        "url": "https://ltcslcu.com/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from"
-      ],
-      "fetched_at": "2026-12-28T12:10:00+03:00",
-      "updated_at": "2026-12-28T12:10:00+03:00",
-      "series_id": "synapse_christ_legal_ai",
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": "hackathon",
-      "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": null,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_949f27f743",
       "dedup_key": "2027-01-07|legaltechevents.com|criminal-procedure-for-immigration-lawyers",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/criminal-procedure-for-immigration-lawyers-online",
+      "source_url": "https://thepen-and-swordkc.org/events/criminal-procedure-for-immigration-lawyers/",
       "category": "lawyers",
       "specializations": [
         "criminal"
@@ -3427,17 +3237,17 @@
       "end_at": "2027-01-07",
       "timezone": "UTC",
       "date_status": "confirmed",
-      "format": "offline",
-      "country": null,
-      "city": "United States",
+      "format": "online",
+      "country": "US",
+      "city": null,
       "stream_url": null,
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "The Pen & Sword",
+        "url": "https://thepen-and-swordkc.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3455,53 +3265,8 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_legaltech_events_d2a1aaf5b5",
-      "dedup_key": "2027-01-07|legaltechevents.com|international-conference-on-law-regulations-and-",
-      "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/international-conference-on-law-regulations-and-public-policy-iclrpp-tokyo",
-      "category": "lawyers",
-      "specializations": [
-        "general"
-      ],
-      "title": "International Conference on Law, Regulations and Public Policy (ICLRPP) 2027",
-      "summary_short": "January 7-8, 2027 - Tokyo, Japan - The International Conference on Law, Regulations and Public Policy (ICLRPP) is scheduled to take place on January 7-8, 2027, in Tokyo, Japan. Organized by the World Academy of Science, Engineering and Tech",
-      "start_at": "2027-01-07",
-      "end_at": "2027-01-08",
-      "timezone": "UTC",
-      "date_status": "confirmed",
-      "format": "offline",
-      "country": "Japan",
-      "city": "Tokyo",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": null,
-      "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from"
-      ],
-      "fetched_at": "2026-12-24T17:25:54+03:00",
-      "updated_at": "2026-12-24T17:25:54+03:00",
-      "series_id": null,
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": null,
-      "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -3565,14 +3330,15 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_eb79db94da",
       "dedup_key": "2027-01-11|legaltechevents.com|would-you-take-this-case-ethical-client-intake-f",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/would-you-take-this-case-ethical-client-intake-for-attorneys-live-online-cle-webcast-chattanooga",
+      "source_url": "https://www.attorneycredits.com/course/would-you-take-this-case-ethical-client-intake-for-attorneys/",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -3583,17 +3349,17 @@
       "end_at": "2027-01-11",
       "timezone": "UTC",
       "date_status": "confirmed",
-      "format": "offline",
+      "format": "online",
       "country": "US",
-      "city": "Chattanooga",
+      "city": null,
       "stream_url": null,
-      "price_type": "unknown",
+      "price_type": "paid",
       "price_from": null,
-      "currency": null,
-      "price_note": null,
+      "currency": "USD",
+      "price_note": "34.99 USD",
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "Attorney Credits",
+        "url": "https://www.attorneycredits.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3601,7 +3367,7 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -3611,14 +3377,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": true,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_ebbf7f296d",
       "dedup_key": "2027-01-13|legaltechevents.com|oxfirst-15th-ip-and-competition-forum",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/oxfirst-15th-ip-and-competition-forum-oxford",
+      "source_url": "https://oxfirst.club/15th-forum/",
       "category": "lawyers",
       "specializations": [
         "ip"
@@ -3638,8 +3407,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "OxFirst Club",
+        "url": "https://oxfirst.club/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3647,7 +3416,8 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "price_from",
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -3657,7 +3427,8 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -3701,106 +3472,15 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_legaltech_events_0e06c2f3e5",
-      "dedup_key": "2027-01-14|legaltechevents.com|board-of-governors-meeting-jan-15-16",
-      "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/wsba-board-of-governors-meeting-seattle",
-      "category": "lawyers",
-      "specializations": [
-        "general"
-      ],
-      "title": "Board of Governors Meeting Jan. 15-16",
-      "summary_short": "January 14-15, 2027 - Richland, United States - The Washington State Bar Association (WSBA) Board of Governors Meeting is a biannual gathering where the Board convenes to discuss and make decisions on matters affecting the legal profession",
-      "start_at": "2027-01-14",
-      "end_at": "2027-01-15",
-      "timezone": "UTC",
-      "date_status": "confirmed",
-      "format": "offline",
-      "country": "US",
-      "city": "Richland",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": null,
-      "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from"
-      ],
-      "fetched_at": "2026-12-24T17:25:54+03:00",
-      "updated_at": "2026-12-24T17:25:54+03:00",
-      "series_id": null,
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": null,
-      "manual_entry": false,
-      "archive_entry": false
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_legaltech_events_e1f56a2361",
-      "dedup_key": "2027-01-14|legaltechevents.com|international-conference-on-ai-law-digital-gover",
-      "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/icaildg-tallinn-tallinn",
-      "category": "lawyers",
-      "specializations": [
-        "general"
-      ],
-      "title": "International Conference on AI, Law & Digital Governance (ICAILDG 2027)",
-      "summary_short": "January 14-15, 2027 - Tallinn, Estonia - The International Conference on AI, Law & Digital Governance (ICAILDG 2027) is scheduled for January 14–15, 2027, in Tallinn, Estonia. Organized by the International Academy of Science, Technology, E",
-      "start_at": "2027-01-14",
-      "end_at": "2027-01-15",
-      "timezone": "UTC",
-      "date_status": "confirmed",
-      "format": "offline",
-      "country": "Estonia",
-      "city": "Tallinn",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": null,
-      "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from"
-      ],
-      "fetched_at": "2026-12-24T17:25:54+03:00",
-      "updated_at": "2026-12-24T17:25:54+03:00",
-      "series_id": null,
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": null,
-      "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_d227d43968",
       "dedup_key": "2027-01-14|legaltechevents.com|skills-showcase-2027",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/skills-showcase-02b0a110-a13e-4dac-8c7a-3179e6ed636a",
+      "source_url": "https://steerlegal.com/events/skills-showcase",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -3812,16 +3492,16 @@
       "timezone": "UTC",
       "date_status": "confirmed",
       "format": "offline",
-      "country": null,
-      "city": "United States",
+      "country": "US",
+      "city": null,
       "stream_url": null,
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "SteerLegal",
+        "url": "https://steerlegal.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3839,14 +3519,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": null,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_206a3d04b7",
       "dedup_key": "2027-01-14|legaltechevents.com|state-bar-of-georgia-midyear-meeting-2027",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/state-bar-of-georgia-midyear-meeting-atlanta",
+      "source_url": "https://www.gabar.org/bar-communities/young-lawyers-division/events/all-yld-events/view/2027/01/14/default-calendar/2027-midyear-meeting",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -3866,8 +3549,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "www.gabar.org",
+        "url": "https://www.gabar.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3885,14 +3568,15 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_e7e42fc49c",
       "dedup_key": "2027-01-14|legaltechevents.com|virtual-community-presents-writing-ai-out-of-the",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/virtual-community-presents-writing-ai-out-of-the-picture-what-an-ai-project-that-phi-stopped-taught-me",
+      "source_url": "https://www.legalops.com/upcoming-events",
       "category": "lawyers",
       "specializations": [
         "ai_legaltech"
@@ -3904,16 +3588,16 @@
       "timezone": "UTC",
       "date_status": "confirmed",
       "format": "offline",
-      "country": null,
-      "city": "United States",
+      "country": "US",
+      "city": null,
       "stream_url": null,
       "price_type": "unknown",
       "price_from": null,
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "legalops.com",
+        "url": "https://www.legalops.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3921,7 +3605,9 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "price_from",
+        "start_at",
+        "organizer"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -3931,14 +3617,15 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_ef00b31187",
       "dedup_key": "2027-01-15|legaltechevents.com|2027-ediscovery-negotiation-training-practical-c",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/ediscovery-negotiation-training-practical-cooperative-strategies-61487dd3-ad58-49e4-8634-9470d492df1c",
+      "source_url": "https://www.thesedonaconference.org/eDNT_2027",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -3958,8 +3645,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "The Sedona Conference",
+        "url": "https://www.thesedonaconference.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -3977,14 +3664,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": null,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_e788d7a53d",
       "dedup_key": "2027-01-15|legaltechevents.com|advanced-depositions-college",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/advanced-depositions-college-new-orleans",
+      "source_url": "https://www.justice.org/resources/events/2027-advanced-depositions-college",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -4004,8 +3694,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "AAJ",
+        "url": "https://www.justice.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4013,7 +3703,8 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "price_from",
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -4023,7 +3714,8 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -4067,60 +3759,15 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_legaltech_events_0044fc0f1f",
-      "dedup_key": "2027-01-17|legaltechevents.com|international-conference-on-ai-law-digital-gover",
-      "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/icaildg-denver-denver",
-      "category": "lawyers",
-      "specializations": [
-        "general"
-      ],
-      "title": "International Conference on AI, Law & Digital Governance (ICAILDG 2027)",
-      "summary_short": "January 17-18, 2027 - Denver, United States - The International Conference on AI, Law & Digital Governance (ICAILDG 2027) is scheduled for January 17–18, 2027, in Denver, USA. Organized by the International Academy of Science, Technology, E",
-      "start_at": "2027-01-17",
-      "end_at": "2027-01-18",
-      "timezone": "UTC",
-      "date_status": "confirmed",
-      "format": "offline",
-      "country": "US",
-      "city": "Denver",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": null,
-      "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from"
-      ],
-      "fetched_at": "2026-12-24T17:25:54+03:00",
-      "updated_at": "2026-12-24T17:25:54+03:00",
-      "series_id": null,
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": null,
-      "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_9ab1075a4a",
       "dedup_key": "2027-01-18|legaltechevents.com|iipla-2027-dubai",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/iipla-dubai-dubai-8649716e-f9b0-446f-86dd-401f6c38aaed",
+      "source_url": "https://iipla.org/events/iipla-2027-dubai",
       "category": "lawyers",
       "specializations": [
         "ip",
@@ -4141,8 +3788,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "IIPLA",
+        "url": "https://iipla.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4160,14 +3807,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": false,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_fb25d4301c",
       "dedup_key": "2027-01-18|legaltechevents.com|ip-excellence-awards-2027-dubai",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/ip-excellence-awards-dubai-dubai",
+      "source_url": "https://iipla.org/events/ip-excellence-awards-2027-dubai",
       "category": "lawyers",
       "specializations": [
         "ip",
@@ -4188,8 +3838,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "IIPLA",
+        "url": "https://iipla.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4207,14 +3857,15 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_d4b313be57",
       "dedup_key": "2027-01-18|legaltechevents.com|world-lawyers-forum-2027-dubai",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/world-lawyers-forum-dubai-dubai-5291d957-8fbc-4ed8-a30e-107319cff5bb",
+      "source_url": "https://worldlawyersforum.org/",
       "category": "lawyers",
       "specializations": [
         "ai_legaltech"
@@ -4234,8 +3885,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "World Lawyers Forum",
+        "url": "https://worldlawyersforum.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4253,60 +3904,15 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_legaltech_events_00de15d84f",
-      "dedup_key": "2027-01-19|legaltechevents.com|international-conference-on-law-policy-and-gover",
-      "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/international-conference-on-law-policy-and-governance-iclpg-oxford",
-      "category": "lawyers",
-      "specializations": [
-        "general"
-      ],
-      "title": "International Conference on Law, Policy and Governance (ICLPG)",
-      "summary_short": "January 19-20, 2027 - Oxford, United Kingdom - The International Conference on Law, Policy and Governance (ICLPG) is an annual event organized by the International Academy of Science, Technology, Engineering and Management (IASTEM). It serv",
-      "start_at": "2027-01-19",
-      "end_at": "2027-01-20",
-      "timezone": "UTC",
-      "date_status": "confirmed",
-      "format": "offline",
-      "country": "GB",
-      "city": "Oxford",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": null,
-      "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from"
-      ],
-      "fetched_at": "2026-12-24T17:25:54+03:00",
-      "updated_at": "2026-12-24T17:25:54+03:00",
-      "series_id": null,
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": null,
-      "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_80aea30073",
       "dedup_key": "2027-01-19|legaltechevents.com|nysba-annual-conference-2027-tech-summit",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/nysba-annual-conference-tech-summit-new-york",
+      "source_url": "https://nysba.org/am2027/",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -4326,8 +3932,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "New York State Bar Association - NYSBA",
+        "url": "https://nysba.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4345,14 +3951,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": true,
+      "cle_cpd_hours": 17,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_958ef5cde1",
       "dedup_key": "2027-01-19|legaltechevents.com|nysba-annual-meeting-2027",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/nysba-annual-meeting-new-york-1940ccf8-56b7-4c84-b909-5bc25aceb183",
+      "source_url": "https://nysba.org/am2027/",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -4372,8 +3981,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "New York State Bar Association - NYSBA",
+        "url": "https://nysba.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4391,14 +4000,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": true,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_5c639ec492",
       "dedup_key": "2027-01-19|legaltechevents.com|new-york-state-bar-association-annual-meeting-20",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/new-york-state-bar-association-annual-meeting-new-york",
+      "source_url": "https://nysba.org/am2027/",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -4418,8 +4030,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "New York State Bar Association - NYSBA",
+        "url": "https://nysba.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4437,61 +4049,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_legaltech_events_d220b448ff",
-      "dedup_key": "2027-01-19|legaltechevents.com|tech-innovation-patent-litigation-europe-2027",
-      "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/tech-innovation-patent-litigation-europe-amsterdam",
-      "category": "lawyers",
-      "specializations": [
-        "arbitration",
-        "ip"
-      ],
-      "title": "Tech & Innovation Patent Litigation Europe 2027",
-      "summary_short": "January 19-20, 2027 - Amsterdam, Netherlands - The Tech & Innovation Patent Litigation Europe 2027 is a two-day event scheduled for January 19-20, 2027, at the Beurs van Berlage in Amsterdam. This summit is part of the broader Patent Litiga",
-      "start_at": "2027-01-19",
-      "end_at": "2027-01-20",
-      "timezone": "UTC",
-      "date_status": "confirmed",
-      "format": "offline",
-      "country": "NL",
-      "city": "Amsterdam",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": null,
-      "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from"
-      ],
-      "fetched_at": "2026-12-24T17:25:54+03:00",
-      "updated_at": "2026-12-24T17:25:54+03:00",
-      "series_id": null,
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": null,
-      "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": true,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_a3d3edba4e",
       "dedup_key": "2027-01-20|legaltechevents.com|2027-virtual-summit",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/virtual-summit",
+      "source_url": "https://dadesq.com/summit.html",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -4502,17 +4070,17 @@
       "end_at": "2027-01-21",
       "timezone": "UTC",
       "date_status": "confirmed",
-      "format": "offline",
-      "country": null,
-      "city": "United States",
+      "format": "online",
+      "country": "US",
+      "city": null,
       "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
+      "price_type": "paid",
+      "price_from": 199,
+      "currency": "USD",
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "Dad, Esq.",
+        "url": "https://dadesq.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4530,14 +4098,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": true,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_10a4b1b4e0",
       "dedup_key": "2027-01-20|legaltechevents.com|dad-esq-virtual-summit-2027",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/dad-esq-virtual-summit-12b36c92-f2fa-4e29-ba00-fb47b64ff72f",
+      "source_url": "https://dadesq.com/",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -4549,25 +4120,23 @@
       "timezone": "UTC",
       "date_status": "confirmed",
       "format": "offline",
-      "country": null,
-      "city": "United States",
+      "country": "US",
+      "city": null,
       "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
+      "price_type": "paid",
+      "price_from": 199,
+      "currency": "USD",
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "Dad, Esq.",
+        "url": "https://dadesq.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
       "sponsor_label": null,
       "post_materials": [],
       "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from"
-      ],
+      "unverified_fields": [],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
       "series_id": null,
@@ -4576,14 +4145,17 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "cle_cpd": true,
+      "cle_cpd_hours": null,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_7d7367053f",
       "dedup_key": "2027-01-20|legaltechevents.com|swiss-arbitration-summit-2027",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/swiss-arbitration-summit-zurich-b05ce211-6970-45ad-b3ea-d97d66a15edd",
+      "source_url": "https://www.swissarbitration.org/events/swiss-arbitration-summit-2027/",
       "category": "lawyers",
       "specializations": [
         "arbitration"
@@ -4603,8 +4175,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "Swiss Arbitration Association",
+        "url": "https://www.swissarbitration.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4612,7 +4184,8 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "price_from",
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -4622,7 +4195,8 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -4666,7 +4240,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -4727,14 +4302,15 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_813f7ecfd7",
       "dedup_key": "2027-01-21|legaltechevents.com|dispute-resolution-section-annual-meeting",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/dispute-resolution-section-annual-meeting-new-york-1395f63f-9e96-465d-94c7-d57cbf7cfb34",
+      "source_url": "https://nysba.org/am2027-dispute-resolution-section/",
       "category": "lawyers",
       "specializations": [
         "arbitration"
@@ -4754,8 +4330,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "New York State Bar Association - NYSBA",
+        "url": "https://nysba.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4773,60 +4349,15 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_legaltech_events_25ceb826f9",
-      "dedup_key": "2027-01-21|legaltechevents.com|international-conference-on-law-and-society-icls",
-      "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/international-conference-on-law-and-society-icls-oxford",
-      "category": "lawyers",
-      "specializations": [
-        "general"
-      ],
-      "title": "International Conference on Law and Society (ICLS)",
-      "summary_short": "January 21-22, 2027 - Oxford, United Kingdom - The International Conference on Law and Society (ICLS) is an annual event organized by Research Fora, aiming to provide a platform for researchers and practitioners from academia and industry t",
-      "start_at": "2027-01-21",
-      "end_at": "2027-01-22",
-      "timezone": "UTC",
-      "date_status": "confirmed",
-      "format": "offline",
-      "country": "GB",
-      "city": "Oxford",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": null,
-      "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from"
-      ],
-      "fetched_at": "2026-12-24T17:25:54+03:00",
-      "updated_at": "2026-12-24T17:25:54+03:00",
-      "series_id": null,
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": null,
-      "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_e77424e92d",
       "dedup_key": "2027-01-21|legaltechevents.com|south-carolina-bar-convention-2027",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/south-carolina-bar-convention-greenville",
+      "source_url": "https://www.scbar.org/news-events/events/sc-bar-convention/",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -4846,8 +4377,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "South Carolina Bar",
+        "url": "https://www.scbar.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -4855,7 +4386,8 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "price_from",
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -4865,7 +4397,8 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -4909,7 +4442,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -4953,7 +4487,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -5015,60 +4550,15 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_legaltech_events_e02af73a70",
-      "dedup_key": "2027-01-23|legaltechevents.com|international-conference-on-ai-law-digital-gover",
-      "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/icaildg-houston-houston",
-      "category": "lawyers",
-      "specializations": [
-        "general"
-      ],
-      "title": "International Conference on AI, Law & Digital Governance (ICAILDG 2027)",
-      "summary_short": "January 23-24, 2027 - Houston, United States - The International Conference on AI, Law & Digital Governance (ICAILDG 2027) is scheduled for January 23–24, 2027, in Houston, USA.",
-      "start_at": "2027-01-23",
-      "end_at": "2027-01-24",
-      "timezone": "UTC",
-      "date_status": "confirmed",
-      "format": "offline",
-      "country": "US",
-      "city": "Houston",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": null,
-      "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from"
-      ],
-      "fetched_at": "2026-12-24T17:25:54+03:00",
-      "updated_at": "2026-12-24T17:25:54+03:00",
-      "series_id": null,
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": null,
-      "manual_entry": false,
-      "archive_entry": false
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_0a0e0889d7",
       "dedup_key": "2027-01-24|legaltechevents.com|corporate-counsel-retreat",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/corporate-counsel-retreat-new-orleans",
+      "source_url": "https://www.sabanorthamerica.com/copy-of-corporate-counsel-retreat-2027",
       "category": "lawyers",
       "specializations": [
         "corporate"
@@ -5088,8 +4578,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "South Asian Bar Association of North America",
+        "url": "https://www.sabanorthamerica.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5097,7 +4587,8 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "price_from",
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -5107,14 +4598,15 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_0ae84ca038",
       "dedup_key": "2027-01-25|legaltechevents.com|8th-conference-of-the-association-of-environment",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/8th-conference-of-the-association-of-environmental-law-lecturers-in-middle-east-and-north-african-universities-assellmu-doha",
+      "source_url": "https://assellmu.org/",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -5134,8 +4626,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "Association of Environmental Law Lecturers in Middle East and North African Universities",
+        "url": "https://assellmu.org/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5143,7 +4635,8 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "price_from",
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -5153,60 +4646,15 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_legaltech_events_777beb161f",
-      "dedup_key": "2027-01-25|legaltechevents.com|etltc-icaih2027-international-conference-on-ai-h",
-      "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/etltc-icaih2027-international-conference-on-ai-horizons-bangkok",
-      "category": "lawyers",
-      "specializations": [
-        "ai_legaltech"
-      ],
-      "title": "ETLTC-ICAIH2027: International Conference on AI Horizons",
-      "summary_short": "January 25-30, 2027 - Bangkok, Japan - The International Conference on AI Horizons (ICAIH2027) is scheduled to take place from January 25 to 30, 2027, at the University of Aizu in Japan.",
-      "start_at": "2027-01-25",
-      "end_at": "2027-01-30",
-      "timezone": "UTC",
-      "date_status": "confirmed",
-      "format": "offline",
-      "country": "Japan",
-      "city": "Bangkok",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": null,
-      "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from"
-      ],
-      "fetched_at": "2026-12-24T17:25:54+03:00",
-      "updated_at": "2026-12-24T17:25:54+03:00",
-      "series_id": null,
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": null,
-      "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
       "id": "evt_legaltech_events_1ceeb574e4",
       "dedup_key": "2027-01-25|legaltechevents.com|real-estate-future-forum-2027",
       "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/real-estate-future-forum-riyadh",
+      "source_url": "https://www.therff.com/",
       "category": "lawyers",
       "specializations": [
         "general"
@@ -5226,8 +4674,8 @@
       "currency": null,
       "price_note": null,
       "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
+        "name": "RFF",
+        "url": "https://www.therff.com/"
       },
       "partner_url": null,
       "is_sponsored": false,
@@ -5235,7 +4683,8 @@
       "post_materials": [],
       "materials_request_status": "not_needed",
       "unverified_fields": [
-        "price_from"
+        "price_from",
+        "start_at"
       ],
       "fetched_at": "2026-12-24T17:25:54+03:00",
       "updated_at": "2026-12-24T17:25:54+03:00",
@@ -5245,7 +4694,8 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -5308,7 +4758,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -5352,99 +4803,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_legaltech_events_7cc9e49049",
-      "dedup_key": "2027-01-27|legaltechevents.com|bristows-tech-summit-2027",
-      "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/bristows-tech-summit-london-643c006d-9e1f-416d-95cd-c7c354eee7f1",
-      "category": "lawyers",
-      "specializations": [
-        "general"
-      ],
-      "title": "Bristows Tech Summit 2027",
-      "summary_short": "January 27, 2027 - London, United Kingdom - The Bristows Tech Summit 2027 is an upcoming event organized by Bristows LLP, a leading technology law firm based in London. Scheduled for 27 January 2027, the summit aims to bring together techno",
-      "start_at": "2027-01-27",
-      "end_at": "2027-01-27",
-      "timezone": "UTC",
-      "date_status": "confirmed",
-      "format": "offline",
-      "country": "GB",
-      "city": "London",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": null,
-      "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from"
-      ],
-      "fetched_at": "2026-12-24T17:25:54+03:00",
-      "updated_at": "2026-12-24T17:25:54+03:00",
-      "series_id": null,
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": null,
-      "manual_entry": false,
-      "archive_entry": false
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_legaltech_events_bd2c7b468e",
-      "dedup_key": "2027-01-27|legaltechevents.com|international-conference-on-intellectual-propert",
-      "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/international-conference-on-intellectual-property-law-innovation-stuttgart",
-      "category": "lawyers",
-      "specializations": [
-        "ip"
-      ],
-      "title": "International Conference on Intellectual Property Law & Innovation",
-      "summary_short": "January 27-28, 2027 - Stuttgart, Germany - The International Conference on Intellectual Property Law & Innovation (ICIPLI) is a two-day event scheduled for January 27–28, 2027, in Stuttgart, Germany. Organized by the World Research Associat",
-      "start_at": "2027-01-27",
-      "end_at": "2027-01-28",
-      "timezone": "UTC",
-      "date_status": "confirmed",
-      "format": "offline",
-      "country": "DE",
-      "city": "Stuttgart",
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": null,
-      "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from"
-      ],
-      "fetched_at": "2026-12-24T17:25:54+03:00",
-      "updated_at": "2026-12-24T17:25:54+03:00",
-      "series_id": null,
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": null,
-      "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -5488,7 +4848,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -5549,7 +4910,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -5593,54 +4955,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
-    },
-    {
-      "schema_version": "1.0",
-      "id": "evt_legaltech_events_6c452484a0",
-      "dedup_key": "2027-02-01|legaltechevents.com|aba-midyear-meeting-2027",
-      "source_id": "legaltech_events",
-      "source_url": "https://www.legaltechevents.com/events/2027/aba-midyear-meeting-chicago",
-      "category": "lawyers",
-      "specializations": [
-        "general"
-      ],
-      "title": "ABA Midyear Meeting 2027",
-      "summary_short": "January 27 - February 1, 2027 - Chicago, United States - The ABA Midyear Meeting is an annual event organized by the American Bar Association (ABA), bringing together legal professionals from across the nation to discuss and address key iss",
-      "start_at": "2027-02-01",
-      "end_at": "2027-02-01",
-      "timezone": "UTC",
-      "date_status": "confirmed",
-      "format": null,
-      "country": null,
-      "city": null,
-      "stream_url": null,
-      "price_type": "unknown",
-      "price_from": null,
-      "currency": null,
-      "price_note": null,
-      "organizer": {
-        "name": "LegalTech Events",
-        "url": "https://www.legaltechevents.com/"
-      },
-      "partner_url": null,
-      "is_sponsored": false,
-      "sponsor_label": null,
-      "post_materials": [],
-      "materials_request_status": "not_needed",
-      "unverified_fields": [
-        "price_from",
-        "format"
-      ],
-      "fetched_at": "2026-12-24T17:25:54+03:00",
-      "updated_at": "2026-12-24T17:25:54+03:00",
-      "series_id": null,
-      "previous_edition_id": null,
-      "independent_reviews": [],
-      "language": "en",
-      "event_type": null,
-      "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -5684,7 +5000,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -5728,7 +5045,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -5772,7 +5090,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -5816,7 +5135,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -5878,7 +5198,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -5940,7 +5261,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6001,7 +5323,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6045,7 +5368,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6089,7 +5413,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6133,7 +5458,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6181,7 +5507,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6242,7 +5569,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6286,7 +5614,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6349,7 +5678,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6397,7 +5727,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6441,7 +5772,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6485,7 +5817,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6529,7 +5862,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6592,7 +5926,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6636,7 +5971,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6696,7 +6032,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6740,7 +6077,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6784,7 +6122,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6846,7 +6185,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6891,7 +6231,8 @@
       "language": "en",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6935,7 +6276,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -6981,7 +6323,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7025,7 +6368,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7069,7 +6413,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7113,7 +6458,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7157,7 +6503,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7219,7 +6566,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7263,7 +6611,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7309,7 +6658,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7353,7 +6703,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7399,7 +6750,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7443,7 +6795,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7489,7 +6842,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7533,7 +6887,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7577,7 +6932,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7621,7 +6977,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7665,7 +7022,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7709,7 +7067,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7753,7 +7112,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7797,7 +7157,8 @@
       "language": "en",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7842,7 +7203,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7886,7 +7248,8 @@
       "language": "ar",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7949,7 +7312,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -7993,7 +7357,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8037,7 +7402,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8081,7 +7447,8 @@
       "language": "en",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8125,7 +7492,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8175,7 +7543,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8221,7 +7590,8 @@
       "language": "en",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8268,7 +7638,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8312,7 +7683,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8358,7 +7730,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8402,7 +7775,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8446,7 +7820,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8506,7 +7881,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8551,7 +7927,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8614,7 +7991,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8675,7 +8053,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8719,7 +8098,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8783,7 +8163,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8827,7 +8208,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8871,7 +8253,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8918,7 +8301,8 @@
       "language": "en",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -8980,7 +8364,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9042,7 +8427,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9103,7 +8489,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9147,7 +8534,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9191,7 +8579,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9235,7 +8624,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9281,7 +8671,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9343,7 +8734,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9387,7 +8779,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9448,7 +8841,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9492,7 +8886,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9536,7 +8931,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9582,7 +8978,8 @@
       "language": "en",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9629,7 +9026,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9673,7 +9071,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9717,7 +9116,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9763,7 +9163,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9824,7 +9225,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9868,7 +9270,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9913,7 +9316,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -9958,7 +9362,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10002,7 +9407,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10046,7 +9452,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10090,7 +9497,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10153,7 +9561,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10214,7 +9623,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10275,7 +9685,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10336,7 +9747,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10380,7 +9792,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10424,7 +9837,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10473,7 +9887,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10520,7 +9935,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10564,7 +9980,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10610,7 +10027,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10674,7 +10092,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10718,7 +10137,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10765,7 +10185,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10826,7 +10247,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10887,7 +10309,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -10948,7 +10371,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11011,7 +10435,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11055,7 +10480,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11101,7 +10527,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11147,7 +10574,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11209,7 +10637,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11272,7 +10701,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11317,7 +10747,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11363,7 +10794,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11407,7 +10839,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11451,7 +10884,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11497,7 +10931,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11541,7 +10976,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11585,7 +11021,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11629,7 +11066,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11673,7 +11111,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11717,7 +11156,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11761,7 +11201,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11805,7 +11246,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11849,7 +11291,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11893,7 +11336,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -11957,7 +11401,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12001,7 +11446,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12047,7 +11493,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12093,7 +11540,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12137,7 +11585,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12181,7 +11630,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12225,7 +11675,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12287,7 +11738,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12333,7 +11785,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12377,7 +11830,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12438,7 +11892,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12502,7 +11957,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12546,7 +12002,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12591,7 +12048,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12635,7 +12093,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12679,7 +12138,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12725,7 +12185,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12769,7 +12230,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12830,7 +12292,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12876,7 +12339,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12920,7 +12384,8 @@
       "language": "en",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -12967,7 +12432,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -13014,7 +12480,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -13060,7 +12527,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -13106,7 +12574,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -13169,7 +12638,8 @@
       "certificate": null,
       "cost_type": null,
       "duration_text": null,
-      "tags": []
+      "tags": [],
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -13216,7 +12686,8 @@
       "language": "ru",
       "event_type": null,
       "manual_entry": false,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -13263,7 +12734,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -13309,7 +12781,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     },
     {
       "schema_version": "1.0",
@@ -13358,7 +12831,8 @@
       "language": "en",
       "event_type": "hackathon",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": "2027-04"
     },
     {
       "schema_version": "1.0",
@@ -13408,7 +12882,8 @@
       "language": "en",
       "event_type": "conference",
       "manual_entry": true,
-      "archive_entry": false
+      "archive_entry": false,
+      "estimated_month": ""
     }
   ],
   "courses": [

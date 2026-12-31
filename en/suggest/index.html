@@ -6,9 +6,7 @@
 <title>Suggest an event | TrueEvents</title>
 <meta name="description" content="Suggest an event" />
 <link rel="canonical" href="https://trueevents.app/en/suggest/" />
-<link rel="alternate" hreflang="ru" href="https://trueevents.app/suggest/" />
-<link rel="alternate" hreflang="en" href="https://trueevents.app/en/suggest/" />
-<link rel="alternate" hreflang="x-default" href="https://trueevents.app/en/suggest/" />
+<link rel="alternate" hreflang="ru" href="https://trueevents.app/suggest/" /><link rel="alternate" hreflang="en" href="https://trueevents.app/en/suggest/" /><link rel="alternate" hreflang="x-default" href="https://trueevents.app/en/suggest/" />
 <meta property="og:title" content="Suggest an event | TrueEvents" />
 <meta property="og:description" content="Suggest an event" />
 <meta property="og:url" content="https://trueevents.app/en/suggest/" />
@@ -20,14 +18,19 @@
 
 </head>
 <body>
-<header class="site"><div class="wrap">
-  <a href="/en"><strong>TrueEvents</strong></a>
-  <nav class="menu"><a href="/en/events/">Events</a><a href="/en/archive/">Archive</a><a href="/en/learn/">Learn</a><a href="/en/about/">About</a><a href="/en/suggest/">Suggest an event</a></nav>
-  <div class="lang"><a href="/suggest/">RU</a> / <a href="/en/suggest/">EN</a></div>
+<header class="site"><div class="wrap header-row">
+  <a class="brand" href="/en/">TrueEvents</a>
+  <div class="header-actions">
+    <a class="header-cta" href="https://chromewebstore.google.com/detail/iipdibcoabihcibkkfljmkhfaajblbif?utm_source=trueevents_site&amp;utm_medium=header&amp;utm_campaign=install" rel="noopener noreferrer" aria-label="Chrome extension"><span class="cta-full">Chrome extension</span><span class="cta-short">Extension</span></a>
+    <a class="header-link" href="/en/suggest/">Suggest an event</a>
+    <a class="header-link" href="/en/about/">About</a>
+    <details class="te-lang"><summary><span class="te-sr">Site language: </span>EN</summary><ul><li><a href="/suggest/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/en/suggest/" hreflang="en" lang="en" aria-current="true">English</a></li></ul></details>
+  </div>
 </div></header>
+<nav class="section-tabs" aria-label="Sections"><div class="wrap"><a href="/en/events/">Upcoming</a><a href="/en/learn/">Learn</a><a href="/en/events/?tab=saved">Saved</a><a href="/en/archive/">Archive</a></div></nav>
 <main class="wrap">
 <h1>Suggest an event</h1>
-<p><a href="/suggest/">Русская форма</a></p><p>The form is not accepting submissions on the site yet.</p><form class="suggest" id="suggest-en" method="post" action="" data-min-fill-ms="3000" data-enabled="false">
+<div class="suggest-intro"><p>We accept legal and LegalTech events that have an official organizer page. We do not accept aggregators or intermediary links.</p><p>After you submit, we review the event and publish it, usually within a week. There will be no reply unless you wrote to the email address.</p></div><p><a href="/suggest/">Русская форма</a></p><p>This form does not collect your name or email. Please do not enter personal data in the form. Want a reply? Write to trueevents.app@gmail.com. The form is protected by Cloudflare Turnstile.</p><p>The form is not accepting submissions on the site yet.</p><form class="suggest" id="suggest-en" method="post" action="" data-min-fill-ms="3000" data-enabled="false">
 <input type="hidden" name="started_at" id="started_at" value="" />
 <label class="hp">Leave empty<input name="website" tabindex="-1" autocomplete="off" /></label>
 <label>Official page<input name="page" required disabled /></label>
@@ -40,14 +43,24 @@
 <label>CLE/CPD and organizer statement URL<input name="cle" disabled /></label>
 <button class="primary" type="submit" disabled>Suggest an event</button>
 <p class="hint" data-suggest-status hidden></p>
-</form><p><a class="btn" href="mailto:trueevents.app@gmail.com?subject=TrueEvents%20suggest">Email the product address</a></p><script src="/assets/suggest-en.js"></script><p>This form does not collect your name or email. Please do not enter personal data in the form. Want a reply? Write to trueevents.app@gmail.com. The form is protected by Cloudflare Turnstile.</p><p><a href="/privacy.html">Privacy policy</a></p>
+</form><p><a class="btn" href="mailto:trueevents.app@gmail.com?subject=TrueEvents%20suggest">Email the product address</a></p><script src="/assets/suggest-en.js"></script>
 </main>
 <footer class="site"><div class="wrap">
-  <span>Data: CC BY 4.0, attribution to TrueEvents required</span>
-  <a href="/terms.html">Terms</a>
-  <a href="/privacy.html">Privacy</a>
-  <a href="mailto:trueevents.app@gmail.com">trueevents.app@gmail.com</a>
-  <p><a class="btn primary" href="https://chromewebstore.google.com/detail/iipdibcoabihcibkkfljmkhfaajblbif" rel="noopener noreferrer">Add to Chrome</a></p>
+  <nav class="footer-nav" aria-label="Sections">
+    <a href="/en/events/">Events</a>
+    <a href="/en/archive/">Archive</a>
+    <a href="/en/learn/">Learn</a>
+    <a href="/en/about/">About</a>
+    <a href="/en/suggest/">Suggest an event</a>
+    <a href="https://chromewebstore.google.com/detail/iipdibcoabihcibkkfljmkhfaajblbif" rel="noopener noreferrer">Chrome extension</a>
+    <a href="https://x.com/trueeventsapp" rel="me noopener">TrueEvents on X</a>
+  </nav>
+  <p class="footer-meta">
+    <span>Data: CC BY 4.0, attribution to TrueEvents required</span>
+    <a href="/terms.html">Terms</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="mailto:trueevents.app@gmail.com">trueevents.app@gmail.com</a>
+  </p>
 </div></footer>
 
 </body>
