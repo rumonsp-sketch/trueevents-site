@@ -115,19 +115,16 @@
     <p>Расширение не использует удалённый код: весь код входит в пакет расширения, а <code>events.json</code> - это только данные.</p>
 
     <h3>Форма «Предложить событие»</h3>
-    <p>Пока форма не включена, страница предлагает отправить событие по почте.</p>
-    <p>Форма принимает только сведения о мероприятии: ссылку, название, даты, формат, место, страну, язык, цену и сведения о CLE/CPD. Имя и адрес почты она не собирает. Не указывайте в форме свои персональные данные.</p>
-    <p>Когда форма включена, русская версия работает на сервисе Яндекс Формы. Заявки хранятся у Яндекса, сервис и его защита от спама обрабатывают технические данные (в том числе IP-адрес) по политике Яндекса <a href="https://yandex.ru/legal/confidential/">https://yandex.ru/legal/confidential/</a>.</p>
-    <p>Когда форма включена, английская версия передаёт заявку на наш обработчик у Cloudflare, заявки хранятся в хранилище Cloudflare. Мы не читаем и не храним IP-адрес. Для защиты от спама используется Cloudflare Turnstile, он может обрабатывать IP-адрес и технические данные браузера по политике Cloudflare <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a>.</p>
-    <p>Заявки видим только мы. Принятые мероприятия публикуются после проверки. Заявки, не принятые к публикации, удаляются в течение 30 дней после получения.</p>
-    <p>Если вы написали нам письмо, мы используем ваш адрес только для ответа и удаляем переписку в течение 30 дней после её завершения.</p>
-    <p>Хотите получить ответ? Напишите на <a href="mailto:trueevents.app@yandex.ru">trueevents.app@yandex.ru</a>.</p>
+    <p>На странице /suggest/ встроена форма сервиса Яндекс Формы. В ней указываются только сведения о мероприятии. Имя, адрес почты и другие персональные данные форма не запрашивает, пожалуйста, не указывайте их.</p>
+    <p>Форма загружается только после нажатия кнопки «Открыть форму Яндекса». Когда вы открываете форму, Яндекс получает ваш IP-адрес и технические данные браузера, может устанавливать свои cookies и проверяет запрос капчей. Эти данные Яндекс обрабатывает как самостоятельный оператор по своей политике: <a href="https://yandex.ru/legal/confidential/">https://yandex.ru/legal/confidential/</a>. Мы эти данные не получаем. Сервис аналитики в форме отключён.</p>
+    <p>Ответы на форму хранятся в аккаунте Яндекса <a href="mailto:trueevents.app@yandex.ru">trueevents.app@yandex.ru</a>, доступ к ним есть только у нас. Принятые мероприятия публикуются после проверки, отклонённые заявки удаляются в течение 30 дней после решения.</p>
+    <p>Английская версия страницы предлагает присылать мероприятия письмом на <a href="mailto:trueevents.app@gmail.com">trueevents.app@gmail.com</a>. Ваш адрес и имя из письма мы используем только для ответа и удаляем переписку в течение 30 дней после её завершения.</p>
 
     <h3>Сайт trueevents.app</h3>
     <p>Сайт хранит отметки «интересно», скрытые события и настройки фильтров только в localStorage браузера. Эти данные нам не отправляются. Их можно удалить, очистив данные сайта. Сайт не использует cookies и аналитику: аналитика выключена.</p>
 
     <h3>Изменения политики</h3>
-    <p>При изменении работы расширения эта политика будет обновлена, дата обновления указана в начале страницы.</p>
+    <p>При изменении работы расширения эта политика будет обновлена, дата обновления указана в начале страницы. 31.12.2026 политика обновлена и относится также к сайту trueevents.app.</p>
 
     <h3>Контакты</h3>
     <p>Расширение TrueEvents предоставляет Евгений Иванищев, физическое лицо. По вопросам конфиденциальности: trueevents.app@gmail.com. Использование расширения и данных регулируют Условия использования: <a href="terms.html">terms.html</a>.</p>
@@ -177,19 +174,16 @@
     <p>The extension does not use remote code: all code is included in the extension package, and <code>events.json</code> is data only.</p>
 
     <h3>Suggest an event form</h3>
-    <p>Until a form is switched on, the page offers sending the event by email instead.</p>
-    <p>The form accepts only information about the event: link, title, dates, format, location, country, language, price and CLE/CPD details. It does not collect your name or email. Please do not enter personal data in the form.</p>
-    <p>Once enabled, the Russian version of the form runs on Yandex Forms. Submissions are stored by Yandex; the service and its anti-spam check process technical data, including your IP address, under Yandex's policy <a href="https://yandex.ru/legal/confidential/">https://yandex.ru/legal/confidential/</a>.</p>
-    <p>Once enabled, the English version sends your submission to our handler at Cloudflare, and submissions are stored in Cloudflare storage. We do not read or store your IP address. To prevent spam we use Cloudflare Turnstile, which may process your IP address and technical browser data under Cloudflare's policy <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a>.</p>
-    <p>Only we can see submissions. Accepted events are published after review. Submissions not accepted for publication are deleted within 30 days of receipt.</p>
-    <p>If you email us, we use your address only to reply and delete the correspondence within 30 days after it ends.</p>
-    <p>Want a reply? Write to <a href="mailto:trueevents.app@gmail.com">trueevents.app@gmail.com</a>.</p>
+    <p>The /suggest/ page embeds a form provided by Yandex Forms. It asks only for information about the event. The form does not ask for your name, email or other personal data, so please do not enter any.</p>
+    <p>The form loads only after you click "Open the Yandex form". When you open the form, Yandex receives your IP address and technical browser data, may set its own cookies and checks the request with a captcha. Yandex processes this data as an independent controller under its own policy: <a href="https://yandex.com/legal/confidential/en/">https://yandex.com/legal/confidential/en/</a>. We do not receive this data. Analytics in the form is turned off.</p>
+    <p>Form responses are stored in the Yandex account <a href="mailto:trueevents.app@yandex.ru">trueevents.app@yandex.ru</a>, and only we have access to them. Accepted events are published after review; rejected submissions are deleted within 30 days of the decision.</p>
+    <p>On the English page you can suggest an event by email to <a href="mailto:trueevents.app@gmail.com">trueevents.app@gmail.com</a>. We use your email address and name only to reply and delete the correspondence within 30 days after it ends.</p>
 
     <h3>Website trueevents.app</h3>
     <p>The site stores your "Saved" marks, hidden events and filter settings only in your browser's localStorage. Nothing is sent to us. You can clear it by clearing site data. The site uses no cookies and no analytics: analytics is off.</p>
 
     <h3>Changes to this policy</h3>
-    <p>If the extension's behavior changes, this policy will be updated. The date of the last update is shown at the top of the page.</p>
+    <p>If the extension's behavior changes, this policy will be updated. The date of the last update is shown at the top of the page. On December 31, 2026 the policy was updated and it also applies to the website trueevents.app.</p>
 
     <h3>Contact</h3>
     <p>The TrueEvents extension is provided by Evgenii Ivanishchev, an individual. Privacy questions: trueevents.app@gmail.com. Use of the extension and its data is governed by the Terms of Use: <a href="terms.html">terms.html</a>.</p>

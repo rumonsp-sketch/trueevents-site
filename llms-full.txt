@@ -12,250 +12,233 @@ Updated: 2026-12-30T13:39:04+03:00
 - [Data](https://trueevents.app/data/events.json): public JSON
 
 ## Events
-- RegTech and SupTech: Compliance Automation and Digital Supervision | December 28, 2026 - January 1, 2027 | Paris | FR | https://trueevents.app/en/events/evt_legaltech_events_b58fe210e2/
-- Cross-Exam Made Simple (Part 2): Impeachment by Inconsistent Statement – Live Online CLE Webcast | December 30, 2026 |  |  | https://trueevents.app/en/events/evt_legaltech_events_d32d340314/
-- Drawing the Line: Setting Client Boundaries in Our Hyperconnected World – Live Online CLE Webcast | December 30, 2026 | Chattanooga | US | https://trueevents.app/en/events/evt_legaltech_events_95093d6dc1/
-- When AI Waives Privilege: Attorney-Client Confidentiality and Work Product After the 2026 Federal Decisions | December 30, 2026 |  |  | https://trueevents.app/en/events/evt_legaltech_events_a89cb875c7/
-- Breaking Implicit Bias: Leveraging Narratives to Counteract Bias in the Judicial System | December 31, 2026 | Chattanooga | US | https://trueevents.app/en/events/evt_legaltech_events_ae3f2399b1/
-- Breaking Implicit Bias: Stronger Legal Cases With Powerful Storytelling – Live Online CLE Webcast | December 31, 2026 | Chattanooga | US | https://trueevents.app/en/events/evt_legaltech_events_2639848821/
+- RegTech and SupTech: Compliance Automation and Digital Supervision | Dec 28, 2026 – Jan 1, 2027 | Paris | FR | https://trueevents.app/en/events/evt_legaltech_events_b58fe210e2/
+- Cross-Exam Made Simple (Part 2): Impeachment by Inconsistent Statement – Live Online CLE Webcast | December 30, 2026 |  | US | https://trueevents.app/en/events/evt_legaltech_events_d32d340314/
+- Drawing the Line: Setting Client Boundaries in Our Hyperconnected World – Live Online CLE Webcast | December 30, 2026 |  | US | https://trueevents.app/en/events/evt_legaltech_events_95093d6dc1/
+- When AI Waives Privilege: Attorney-Client Confidentiality and Work Product After the 2026 Federal Decisions | December 30, 2026 |  | US | https://trueevents.app/en/events/evt_legaltech_events_a89cb875c7/
+- Breaking Implicit Bias: Leveraging Narratives to Counteract Bias in the Judicial System | December 31, 2026 |  | US | https://trueevents.app/en/events/evt_legaltech_events_ae3f2399b1/
+- Breaking Implicit Bias: Stronger Legal Cases With Powerful Storytelling – Live Online CLE Webcast | December 31, 2026 |  | US | https://trueevents.app/en/events/evt_legaltech_events_2639848821/
 - Future Contracts Miami | January 1, 2027 | Miami | US | https://trueevents.app/en/events/evt_legaltech_events_455470741c/
-- Generative Legal Davos 2027 | January 1, 2027 | Davos | CH | https://trueevents.app/en/events/evt_legaltech_events_b4c857c8d6/
-- International Conference on AI, Law & Digital Governance (ICAILDG 2027) | January 5-6, 2027 | Stockholm | SE | https://trueevents.app/en/events/evt_legaltech_events_3149327686/
 - How to Win Tech Vendor Disputes | January 6, 2027 | Chattanooga | US | https://trueevents.app/en/events/evt_legaltech_events_61454e59b6/
-- SYNAPSE’27: The Legal AI & Red-Teaming Hackathon | January 6-8, 2027 | Bengaluru | IN | https://trueevents.app/en/events/evt_manual_synapse27_legal_ai_2027/
-- Criminal Procedure for Immigration Lawyers | January 7, 2027 |  |  | https://trueevents.app/en/events/evt_legaltech_events_949f27f743/
-- International Conference on Law, Regulations and Public Policy (ICLRPP) 2027 | January 7-8, 2027 | Tokyo | JP | https://trueevents.app/en/events/evt_legaltech_events_d2a1aaf5b5/
+- Criminal Procedure for Immigration Lawyers | January 7, 2027 |  | US | https://trueevents.app/en/events/evt_legaltech_events_949f27f743/
 - Principles on the Governance and Use of AI by Police in Canada | January 8, 2027 | Vancouver | CA | https://trueevents.app/en/events/evt_manual_usca_principles-on-the-governance-and-use-of-ai-by-police-in-canada/
-- Would You Take This Case: Ethical Client Intake for Attorneys – Live Online CLE Webcast | January 11, 2027 | Chattanooga | US | https://trueevents.app/en/events/evt_legaltech_events_eb79db94da/
-- OxFirst 15th IP and Competition Forum | January 13-14, 2027 | Oxford | GB | https://trueevents.app/en/events/evt_legaltech_events_ebbf7f296d/
+- Would You Take This Case: Ethical Client Intake for Attorneys – Live Online CLE Webcast | January 11, 2027 |  | US | https://trueevents.app/en/events/evt_legaltech_events_eb79db94da/
+- OxFirst 15th IP and Competition Forum | Jan 13–14, 2027 | Oxford | GB | https://trueevents.app/en/events/evt_legaltech_events_ebbf7f296d/
 - Авторская онлайн-лекция Николая Андрианова «Строительные споры в практике Верховного Суда РФ: итоги 2026 года» | January 13, 2027 |  | RU | https://trueevents.app/en/events/evt_m_logos_33e2ee2dfa/
-- Board of Governors Meeting Jan. 15-16 | January 14-15, 2027 | Richland | US | https://trueevents.app/en/events/evt_legaltech_events_0e06c2f3e5/
-- International Conference on AI, Law & Digital Governance (ICAILDG 2027) | January 14-15, 2027 | Tallinn | EE | https://trueevents.app/en/events/evt_legaltech_events_e1f56a2361/
-- SKILLS Showcase 2027 | January 14, 2027 |  |  | https://trueevents.app/en/events/evt_legaltech_events_d227d43968/
-- State Bar of Georgia Midyear Meeting 2027 | January 14-16, 2027 | Atlanta | US | https://trueevents.app/en/events/evt_legaltech_events_206a3d04b7/
-- Virtual Community Presents: Writing AI Out of the Picture: What an AI Project that PHI Stopped Taught Me | January 14, 2027 |  |  | https://trueevents.app/en/events/evt_legaltech_events_e7e42fc49c/
+- SKILLS Showcase 2027 | January 14, 2027 |  | US | https://trueevents.app/en/events/evt_legaltech_events_d227d43968/
+- State Bar of Georgia Midyear Meeting 2027 | Jan 14–16, 2027 | Atlanta | US | https://trueevents.app/en/events/evt_legaltech_events_206a3d04b7/
+- Virtual Community Presents: Writing AI Out of the Picture: What an AI Project that PHI Stopped Taught Me | January 14, 2027 |  | US | https://trueevents.app/en/events/evt_legaltech_events_e7e42fc49c/
 - 2027 eDiscovery Negotiation Training: Practical Cooperative Strategies | January 15, 2027 | New York | US | https://trueevents.app/en/events/evt_legaltech_events_ef00b31187/
-- Advanced Depositions College | January 15-17, 2027 | New Orleans | US | https://trueevents.app/en/events/evt_legaltech_events_e788d7a53d/
+- Advanced Depositions College | Jan 15–17, 2027 | New Orleans | US | https://trueevents.app/en/events/evt_legaltech_events_e788d7a53d/
 - Авторская онлайн-лекция Василия Ралько «Нотариальное депонирование (эскроу) в сделках с долями в уставном капитале ООО» | January 15, 2027 |  | RU | https://trueevents.app/en/events/evt_m_logos_892a5b270b/
-- International Conference on AI, Law & Digital Governance (ICAILDG 2027) | January 17-18, 2027 | Denver | US | https://trueevents.app/en/events/evt_legaltech_events_0044fc0f1f/
-- IIPLA 2027 Dubai | January 18-19, 2027 | Dubai | AE | https://trueevents.app/en/events/evt_legaltech_events_9ab1075a4a/
+- IIPLA 2027 Dubai | Jan 18–19, 2027 | Dubai | AE | https://trueevents.app/en/events/evt_legaltech_events_9ab1075a4a/
 - IP Excellence Awards 2027 Dubai | January 18, 2027 | Dubai | AE | https://trueevents.app/en/events/evt_legaltech_events_fb25d4301c/
-- World Lawyers Forum 2027 Dubai | January 18-19, 2027 | Dubai | AE | https://trueevents.app/en/events/evt_legaltech_events_d4b313be57/
-- International Conference on Law, Policy and Governance (ICLPG) | January 19-20, 2027 | Oxford | GB | https://trueevents.app/en/events/evt_legaltech_events_00de15d84f/
-- NYSBA Annual Conference 2027, Tech Summit | January 19-22, 2027 | New York | US | https://trueevents.app/en/events/evt_legaltech_events_80aea30073/
-- NYSBA Annual Meeting 2027 | January 19-23, 2027 | New York | US | https://trueevents.app/en/events/evt_legaltech_events_958ef5cde1/
-- New York State Bar Association Annual Meeting 2027 | January 19-23, 2027 | New York | US | https://trueevents.app/en/events/evt_legaltech_events_5c639ec492/
-- Tech & Innovation Patent Litigation Europe 2027 | January 19-20, 2027 | Amsterdam | NL | https://trueevents.app/en/events/evt_legaltech_events_d220b448ff/
-- 2027 Virtual Summit | January 20-21, 2027 |  |  | https://trueevents.app/en/events/evt_legaltech_events_a3d3edba4e/
-- Dad, Esq. Virtual Summit 2027 | January 20-21, 2027 |  |  | https://trueevents.app/en/events/evt_legaltech_events_10a4b1b4e0/
-- Swiss Arbitration Summit 2027 | January 20-24, 2027 | Zurich | CH | https://trueevents.app/en/events/evt_legaltech_events_7d7367053f/
+- World Lawyers Forum 2027 Dubai | Jan 18–19, 2027 | Dubai | AE | https://trueevents.app/en/events/evt_legaltech_events_d4b313be57/
+- NYSBA Annual Conference 2027, Tech Summit | Jan 19–22, 2027 | New York | US | https://trueevents.app/en/events/evt_legaltech_events_80aea30073/
+- NYSBA Annual Meeting 2027 | Jan 19–23, 2027 | New York | US | https://trueevents.app/en/events/evt_legaltech_events_958ef5cde1/
+- New York State Bar Association Annual Meeting 2027 | Jan 19–23, 2027 | New York | US | https://trueevents.app/en/events/evt_legaltech_events_5c639ec492/
+- Generative Legal Davos 2027 | January 20, 2027 | Davos | CH | https://trueevents.app/en/events/evt_legaltech_events_b4c857c8d6/
+- 2027 Virtual Summit | Jan 20–21, 2027 |  | US | https://trueevents.app/en/events/evt_legaltech_events_a3d3edba4e/
+- Dad, Esq. Virtual Summit 2027 | Jan 20–21, 2027 |  | US | https://trueevents.app/en/events/evt_legaltech_events_10a4b1b4e0/
+- Swiss Arbitration Summit 2027 | Jan 20–24, 2027 | Zurich | CH | https://trueevents.app/en/events/evt_legaltech_events_7d7367053f/
 - Авторская онлайн-лекция Виталия Кастальского «Правовые проблемы возникновения, распоряжения и прекращения различных видов интеллектуальных прав: судебная практика и доктрина» | January 20, 2027 |  | RU | https://trueevents.app/en/events/evt_m_logos_428c238163/
-- CBA Manitoba Mid-Winter Conference 2027 | January 21-22, 2027 |  | CA | https://trueevents.app/en/events/evt_manual_usca_cba-manitoba-mid-winter-conference-2027/
+- CBA Manitoba Mid-Winter Conference 2027 | Jan 21–22, 2027 |  | CA | https://trueevents.app/en/events/evt_manual_usca_cba-manitoba-mid-winter-conference-2027/
 - Dispute Resolution Section Annual Meeting | January 21, 2027 | New York | US | https://trueevents.app/en/events/evt_legaltech_events_813f7ecfd7/
-- International Conference on Law and Society (ICLS) | January 21-22, 2027 | Oxford | GB | https://trueevents.app/en/events/evt_legaltech_events_25ceb826f9/
-- South Carolina Bar Convention 2027 | January 21-24, 2027 | Greenville | US | https://trueevents.app/en/events/evt_legaltech_events_e77424e92d/
+- South Carolina Bar Convention 2027 | Jan 21–24, 2027 | Greenville | US | https://trueevents.app/en/events/evt_legaltech_events_e77424e92d/
 - Авторская онлайн-лекция Евгения Глухова «Определение цены акций и долей участия в рамках опционов «пут» и «колл»: просто о сложном» | January 21, 2027 |  | RU | https://trueevents.app/en/events/evt_m_logos_2f9fe75cf6/
-- Юридическая фирма: партнеры и партнерское соглашение | January 21-28, 2027 | Москва | RU | https://trueevents.app/en/events/evt_statut_events_32e2334f37/
+- Юридическая фирма: партнеры и партнерское соглашение | Jan 21–28, 2027 | Москва | RU | https://trueevents.app/en/events/evt_statut_events_32e2334f37/
 - 30th Annual JD/MBA Conference: Data and the Price of Privacy | January 22, 2027 | Toronto | CA | https://trueevents.app/en/events/evt_manual_usca_30th-annual-jd-mba-conference-data-and-the-price-of-privacy/
-- International Conference on AI, Law & Digital Governance (ICAILDG 2027) | January 23-24, 2027 | Houston | US | https://trueevents.app/en/events/evt_legaltech_events_e02af73a70/
-- Corporate Counsel Retreat | January 24-26, 2027 | New Orleans | US | https://trueevents.app/en/events/evt_legaltech_events_0a0e0889d7/
-- 8th Conference of the Association of Environmental Law Lecturers in Middle East and North African Universities (ASSELLMU) | January 25-26, 2027 | Doha | QA | https://trueevents.app/en/events/evt_legaltech_events_0ae84ca038/
-- ETLTC-ICAIH2027: International Conference on AI Horizons | January 25-30, 2027 | Bangkok | JP | https://trueevents.app/en/events/evt_legaltech_events_777beb161f/
-- Real Estate Future Forum 2027 | January 25-27, 2027 | Riyadh | SA | https://trueevents.app/en/events/evt_legaltech_events_1ceeb574e4/
+- Corporate Counsel Retreat | Jan 24–26, 2027 | New Orleans | US | https://trueevents.app/en/events/evt_legaltech_events_0a0e0889d7/
+- 8th Conference of the Association of Environmental Law Lecturers in Middle East and North African Universities (ASSELLMU) | Jan 25–26, 2027 | Doha | QA | https://trueevents.app/en/events/evt_legaltech_events_0ae84ca038/
+- Real Estate Future Forum 2027 | Jan 25–27, 2027 | Riyadh | SA | https://trueevents.app/en/events/evt_legaltech_events_1ceeb574e4/
 - State Attorneys General and the Fight for Privacy | January 25, 2027 | Boulder | US | https://trueevents.app/en/events/evt_manual_usca_state-attorneys-general-and-the-fight-for-privacy/
 - Авторская онлайн-лекция Евгения Глухова «Информационные права участников хозяйственных обществ в корпоративных договорах: модели договорного регулирования, рыночная и судебная практика» | January 26, 2027 |  | RU | https://trueevents.app/en/events/evt_m_logos_581eaad111/
-- Bristows Tech Summit 2027 | January 27, 2027 | London | GB | https://trueevents.app/en/events/evt_legaltech_events_7cc9e49049/
-- International Conference on Intellectual Property Law & Innovation | January 27-28, 2027 | Stuttgart | DE | https://trueevents.app/en/events/evt_legaltech_events_bd2c7b468e/
 - Вебинар Глушецкого А.А. «Распределение прибыли в АО и ООО. Объявление и выплата дивидендов: финансовые и организационно-юридические аспекты» | January 27, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_01a1e8648e/
 - Privacy Law 2027 (CBA British Columbia) | January 28, 2027 | Vancouver | CA | https://trueevents.app/en/events/evt_manual_usca_privacy-law-2027-cba-british-columbia/
 - Авторская онлайн-лекция Артема Карапетова «Защита доверия к видимости сделочного волеизъявления в российском праве» | January 28, 2027 |  | RU | https://trueevents.app/en/events/evt_m_logos_66dc99a790/
-- ABA Midyear Meeting 2027 | February 1, 2027 |  |  | https://trueevents.app/en/events/evt_legaltech_events_6c452484a0/
-- Административная ответственность юридических лиц: судебная практика применения КоАП РФ | February 1-3, 2027 | Москва | RU | https://trueevents.app/en/events/evt_statut_events_936312e45d/
-- Комплексная программа повышения квалификации корпоративных юристов | February 1-5, 2027 | Москва | RU | https://trueevents.app/en/events/evt_statut_events_ad0d929971/
-- Онлайн-курс Белова В.А. «Платформенная экономика: договорные отношения, пределы ответственности и защита интересов маркетплейсов, продавцов и потребителей» | February 2-4, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_1318803e6a/
-- Ценные бумаги 2027: новое регулирование и судебная практика | February 2-18, 2027 | Москва | RU | https://trueevents.app/en/events/evt_statut_events_c3622b7042/
-- LSC Innovations in Technology Conference 2027 | February 3-5, 2027 | New Orleans | US | https://trueevents.app/en/events/evt_manual_usca_lsc-innovations-in-technology-conference-2027/
+- Административная ответственность юридических лиц: судебная практика применения КоАП РФ | Feb 1–3, 2027 | Москва | RU | https://trueevents.app/en/events/evt_statut_events_936312e45d/
+- Комплексная программа повышения квалификации корпоративных юристов | Feb 1–5, 2027 | Москва | RU | https://trueevents.app/en/events/evt_statut_events_ad0d929971/
+- Онлайн-курс Белова В.А. «Платформенная экономика: договорные отношения, пределы ответственности и защита интересов маркетплейсов, продавцов и потребителей» | Feb 2–4, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_1318803e6a/
+- Ценные бумаги 2027: новое регулирование и судебная практика | Feb 2–18, 2027 | Москва | RU | https://trueevents.app/en/events/evt_statut_events_c3622b7042/
+- LSC Innovations in Technology Conference 2027 | Feb 3–5, 2027 | New Orleans | US | https://trueevents.app/en/events/evt_manual_usca_lsc-innovations-in-technology-conference-2027/
 - From Curiosity to Capacity: AI Adoption in Legal Aid and Defender Organizations | February 4, 2027 |  | US | https://trueevents.app/en/events/evt_manual_usca_from-curiosity-to-capacity-ai-adoption-in-legal-aid-and-defender-organiz/
-- Silicon Flatirons 2027 Flagship Conference: Global Perspectives on Tech Law and Policy | February 7-8, 2027 | Boulder | US | https://trueevents.app/en/events/evt_manual_usca_silicon-flatirons-2027-flagship-conference-global-perspectives-on-tech-l/
-- Англо-американское договорное право: новая правовая реальность | February 8-11, 2027 | Москва | RU | https://trueevents.app/en/events/evt_statut_events_7c9ffe3dfe/
-- Специалист по сделкам с недвижимостью (вечерняя форма обучения) | February 8, 2027 - March 24, 2027 | Москва | RU | https://trueevents.app/en/events/evt_statut_events_ac1f8873be/
-- Авторский курс Солохина А.Е. «Изменения ГПК РФ, АПК РФ, КАС РФ - 2027: как не пропустить главное и победить» | February 9-18, 2027 | Москва | RU | https://trueevents.app/en/events/evt_statut_events_1705f94128/
-- КОРПОРАТИВНЫЙ ЮРИСТ: ключевые компетенции для правовой поддержки бизнеса (дистанционная форма обучения) | February 9, 2027 - May 31, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_0f5d32c104/
-- UF Law E-Discovery Conference 2027 | February 10-11, 2027 | Gainesville | US | https://trueevents.app/en/events/evt_manual_usca_uf-law-e-discovery-conference-2027/
-- ЭЛЕКТРОННЫЕ ДОКУМЕНТООБОРОТ И ПЕРЕПИСКА: особенности цифровых документов, сообщений, специфика доказывания. Новеллы и риски использования ЭЦП, МЧД | February 10-12, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_7d35013241/
+- Silicon Flatirons 2027 Flagship Conference: Global Perspectives on Tech Law and Policy | Feb 7–8, 2027 | Boulder | US | https://trueevents.app/en/events/evt_manual_usca_silicon-flatirons-2027-flagship-conference-global-perspectives-on-tech-l/
+- Англо-американское договорное право: новая правовая реальность | Feb 8–11, 2027 | Москва | RU | https://trueevents.app/en/events/evt_statut_events_7c9ffe3dfe/
+- Специалист по сделкам с недвижимостью (вечерняя форма обучения) | Feb 8, 2027 – Mar 24, 2027 | Москва | RU | https://trueevents.app/en/events/evt_statut_events_ac1f8873be/
+- Авторский курс Солохина А.Е. «Изменения ГПК РФ, АПК РФ, КАС РФ - 2027: как не пропустить главное и победить» | Feb 9–18, 2027 | Москва | RU | https://trueevents.app/en/events/evt_statut_events_1705f94128/
+- КОРПОРАТИВНЫЙ ЮРИСТ: ключевые компетенции для правовой поддержки бизнеса (дистанционная форма обучения) | Feb 9, 2027 – May 31, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_0f5d32c104/
+- UF Law E-Discovery Conference 2027 | Feb 10–11, 2027 | Gainesville | US | https://trueevents.app/en/events/evt_manual_usca_uf-law-e-discovery-conference-2027/
+- ЭЛЕКТРОННЫЕ ДОКУМЕНТООБОРОТ И ПЕРЕПИСКА: особенности цифровых документов, сообщений, специфика доказывания. Новеллы и риски использования ЭЦП, МЧД | Feb 10–12, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_7d35013241/
 - AI for Litigators: From First Steps to Advanced Strategies | February 11, 2027 |  | US | https://trueevents.app/en/events/evt_manual_usca_ai-for-litigators-from-first-steps-to-advanced-strategies/
-- XV Международный юридический форум «Правовая защита интеллектуальной собственности: проблемы теории и практики» (IP Форум) | February 12-13, 2027 | Москва | RU | https://trueevents.app/en/events/evt_manual_ip_forum_mgua_2027/
+- XV Международный юридический форум «Правовая защита интеллектуальной собственности: проблемы теории и практики» (IP Форум) | Feb 12–13, 2027 | Москва | RU | https://trueevents.app/en/events/evt_manual_ip_forum_mgua_2027/
 - ИСКУССТВЕННЫЙ ИНТЕЛЛЕКТ: право интеллектуальной собственности и ответственность за причиненный вред | February 15, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_7aee35b89f/
-- КОРПОРАТИВНОЕ ПРАВО: реформа Гражданского кодекса РФ и анализ судебной практики | February 15-19, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_48c7b2b832/
-- РЕКЛАМА, РЕКЛАМА В ИНТЕРНЕТЕ, МАРКИРОВКА РЕКЛАМЫ: ответственность, административная и судебная практика | February 17-18, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_1d028acbbe/
+- КОРПОРАТИВНОЕ ПРАВО: реформа Гражданского кодекса РФ и анализ судебной практики | Feb 15–19, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_48c7b2b832/
+- РЕКЛАМА, РЕКЛАМА В ИНТЕРНЕТЕ, МАРКИРОВКА РЕКЛАМЫ: ответственность, административная и судебная практика | Feb 17–18, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_1d028acbbe/
 - Invisible Architects: How Technical Standards Shape Personal Data Protection and Cybersecurity in the Digital Age | February 18, 2027 |  | US | https://trueevents.app/en/events/evt_manual_usca_invisible-architects-how-technical-standards-shape-personal-data-protect/
-- КОРПОРАТИВНЫЕ СДЕЛКИ И СУДЕБНАЯ ПРАКТИКА: соглашения акционеров, сделки MnA, реорганизация | February 18-19, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_bdb8089c3c/
+- КОРПОРАТИВНЫЕ СДЕЛКИ И СУДЕБНАЯ ПРАКТИКА: соглашения акционеров, сделки MnA, реорганизация | Feb 18–19, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_bdb8089c3c/
 - 17th In-House Counsel Summit | February 23, 2027 | Toronto | CA | https://trueevents.app/en/events/evt_manual_usca_17th-in-house-counsel-summit/
-- III Прибайкальский юридический форум (ПБЮФ-2027) | February 24-28, 2027 | Иркутск | RU | https://trueevents.app/en/events/evt_manual_pbuf_2027/
-- ДОГОВОРНАЯ РАБОТА НА ПРЕДПРИЯТИИ: разбор типичных ошибок, совершаемых при заключении договоров | February 24-26, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_b48a77678f/
+- III Прибайкальский юридический форум (ПБЮФ-2027) | Feb 24–28, 2027 | Иркутск | RU | https://trueevents.app/en/events/evt_manual_pbuf_2027/
+- ДОГОВОРНАЯ РАБОТА НА ПРЕДПРИЯТИИ: разбор типичных ошибок, совершаемых при заключении договоров | Feb 24–26, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_b48a77678f/
 - AI Isn't the Magic Solution: Understanding and Challenging Automated Decision-Making | February 25, 2027 |  | US | https://trueevents.app/en/events/evt_manual_usca_ai-isn-t-the-magic-solution-understanding-and-challenging-automated-deci/
-- GAR-LCIA Hackathon 2027 | February 25-26, 2027 |  |  | https://trueevents.app/en/events/evt_manual_gar_lcia_hackathon_2027/
-- РАСПОРЯЖЕНИЕ ИСКЛЮЧИТЕЛЬНЫМИ ПРАВАМИ: договоры отчуждения исключительного права, лицензионный договор, служебные произведения | February 25-26, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_62adaef533/
+- GAR-LCIA Hackathon 2027 | Feb 25–26, 2027 |  |  | https://trueevents.app/en/events/evt_manual_gar_lcia_hackathon_2027/
+- РАСПОРЯЖЕНИЕ ИСКЛЮЧИТЕЛЬНЫМИ ПРАВАМИ: договоры отчуждения исключительного права, лицензионный договор, служебные произведения | Feb 25–26, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_62adaef533/
 - USC Gould 2027 Law and AI Summit | February 26, 2027 | Los Angeles | US | https://trueevents.app/en/events/evt_manual_usc_gould_law_ai_summit_2027/
-- Legalweek New York 2027 | March 1-3, 2027 | New York | US | https://trueevents.app/en/events/evt_manual_legalweek_new_york_2027/
-- НОВОЕ В ТРУДОВОМ ЗАКОНОДАТЕЛЬСТВЕ: сложные вопросы, пробелы, коллизии | March 1-4, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_4394b1e084/
-- ОСНОВЫ СУДЕБНОЙ АНАЛИТИКИ: работа с документами судебной практики для практикующих юристов | March 1-2, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_50345aa052/
-- ABA TECHSHOW 2027 | March 3-6, 2027 | Chicago | US | https://trueevents.app/en/events/evt_manual_aba_techshow_2027/
-- PBI 2027 Annual Conference | March 3-5, 2027 | Washington, DC | US | https://trueevents.app/en/events/evt_manual_usca_pbi-2027-annual-conference/
-- INTERNET и ONLINE BUSINESS: управление Интернетом, особенности в нем рекламы и обработки персональных данных, цифровые доказательства, сайты, домены, Digital IP и "цифровое имущество" | March 9-12, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_7816b7a4cc/
-- LEGAL TECH SUMMIT 2027 (4th Edition) | March 10-11, 2027 | Cordoba | ES | https://trueevents.app/en/events/evt_manual_legal_tech_summit_cordoba_2027/
-- РЕФОРМА ЗЕМЕЛЬНОГО И ГРАДОСТРОИТЕЛЬНОГО ЗАКОНОДАТЕЛЬСТВА: приобретение публичных земель, оборот земельных участков и комментарий изменений законодательства | March 11-12, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_ffbd18478b/
-- Lexpo'27 | March 15-16, 2027 | Haarlem | NL | https://trueevents.app/en/events/evt_manual_lexpo_2027/
-- NVIDIA GTC 2027 | March 15-18, 2027 | San Jose | US | https://trueevents.app/en/events/evt_manual_nvidia_gtc_2027/
-- Paris Arbitration Week 2027 | March 15-19, 2027 | Paris | FR | https://trueevents.app/en/events/evt_manual_paris_arbitration_week_2027/
-- ДОГОВОРЫ: налоговые последствия и первичные документы (дистанционная форма обучения) | March 15, 2027 - April 7, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_1591d23e4b/
-- ПОДГОТОВКА И ВЕДЕНИЕ ДЕЛ В СУДЕ. Исполнение судебных решений | March 15-19, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_e9851c20ff/
-- СПЕЦИАЛИСТ В ОБЛАСТИ КОРПОРАТИВНОГО ПРАВА (дистанционная форма обучения) | March 16, 2027 - April 29, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_f6657e9418/
-- УПРАВЛЕНИЕ АНТИМОНОПОЛЬНЫМИ РИСКАМИ. Все, что нужно знать корпоративному юристу для эффективного контроля антимонопольных рисков | March 18-19, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_427603459c/
+- Legalweek New York 2027 | Mar 1–3, 2027 | New York | US | https://trueevents.app/en/events/evt_manual_legalweek_new_york_2027/
+- НОВОЕ В ТРУДОВОМ ЗАКОНОДАТЕЛЬСТВЕ: сложные вопросы, пробелы, коллизии | Mar 1–4, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_4394b1e084/
+- ОСНОВЫ СУДЕБНОЙ АНАЛИТИКИ: работа с документами судебной практики для практикующих юристов | Mar 1–2, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_50345aa052/
+- ABA TECHSHOW 2027 | Mar 3–6, 2027 | Chicago | US | https://trueevents.app/en/events/evt_manual_aba_techshow_2027/
+- PBI 2027 Annual Conference | Mar 3–5, 2027 | Washington, DC | US | https://trueevents.app/en/events/evt_manual_usca_pbi-2027-annual-conference/
+- INTERNET и ONLINE BUSINESS: управление Интернетом, особенности в нем рекламы и обработки персональных данных, цифровые доказательства, сайты, домены, Digital IP и "цифровое имущество" | Mar 9–12, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_7816b7a4cc/
+- LEGAL TECH SUMMIT 2027 (4th Edition) | Mar 10–11, 2027 | Cordoba | ES | https://trueevents.app/en/events/evt_manual_legal_tech_summit_cordoba_2027/
+- РЕФОРМА ЗЕМЕЛЬНОГО И ГРАДОСТРОИТЕЛЬНОГО ЗАКОНОДАТЕЛЬСТВА: приобретение публичных земель, оборот земельных участков и комментарий изменений законодательства | Mar 11–12, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_ffbd18478b/
+- Lexpo'27 | Mar 15–16, 2027 | Haarlem | NL | https://trueevents.app/en/events/evt_manual_lexpo_2027/
+- NVIDIA GTC 2027 | Mar 15–18, 2027 | San Jose | US | https://trueevents.app/en/events/evt_manual_nvidia_gtc_2027/
+- Paris Arbitration Week 2027 | Mar 15–19, 2027 | Paris | FR | https://trueevents.app/en/events/evt_manual_paris_arbitration_week_2027/
+- ДОГОВОРЫ: налоговые последствия и первичные документы (дистанционная форма обучения) | Mar 15, 2027 – Apr 7, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_1591d23e4b/
+- ПОДГОТОВКА И ВЕДЕНИЕ ДЕЛ В СУДЕ. Исполнение судебных решений | Mar 15–19, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_e9851c20ff/
+- СПЕЦИАЛИСТ В ОБЛАСТИ КОРПОРАТИВНОГО ПРАВА (дистанционная форма обучения) | Mar 16, 2027 – Apr 29, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_f6657e9418/
+- УПРАВЛЕНИЕ АНТИМОНОПОЛЬНЫМИ РИСКАМИ. Все, что нужно знать корпоративному юристу для эффективного контроля антимонопольных рисков | Mar 18–19, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_427603459c/
 - ФинЛигал_27: Банкротство по новым правилам (9-я практическая конференция) | March 18, 2027 | Москва | RU | https://trueevents.app/en/events/evt_manual_finlegal_2027/
 - Товарные знаки: V практическая конференция (19 марта 2027) | March 19, 2027 | Москва | RU | https://trueevents.app/en/events/evt_manual_trademarks_mk_2027/
 - Suits: The Legal AI Hackathon | March 19, 2027 | New York | US | https://trueevents.app/en/events/evt_manual_suits_legal_ai_hackathon_nyc_2027/
-- IAPP Global Summit 2027: Privacy, AI Governance, Cybersecurity Law | March 21-24, 2027 | Washington, DC | US | https://trueevents.app/en/events/evt_manual_iapp_global_summit_2027/
-- Justice, Tech & Youth Innovation Challenge 2027 (хакатон Минюста Катара и UNITAR) | March 21-28, 2027 | Doha | QA | https://trueevents.app/en/events/evt_manual_qatar_justice_tech_hackathon_2027/
-- AI and Access to Justice Summit 2027 | March 22-23, 2027 | Stanford | US | https://trueevents.app/en/events/evt_manual_usca_ai-and-access-to-justice-summit-2027/
-- ФИНАНСОВЫЕ СДЕЛКИ и способы обеспечения исполнения обязательств | March 22-26, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_51697d917a/
+- IAPP Global Summit 2027: Privacy, AI Governance, Cybersecurity Law | Mar 21–24, 2027 | Washington, DC | US | https://trueevents.app/en/events/evt_manual_iapp_global_summit_2027/
+- Justice, Tech & Youth Innovation Challenge 2027 (хакатон Минюста Катара и UNITAR) | Mar 21–28, 2027 | Doha | QA | https://trueevents.app/en/events/evt_manual_qatar_justice_tech_hackathon_2027/
+- AI and Access to Justice Summit 2027 | Mar 22–23, 2027 | Stanford | US | https://trueevents.app/en/events/evt_manual_usca_ai-and-access-to-justice-summit-2027/
+- ФИНАНСОВЫЕ СДЕЛКИ и способы обеспечения исполнения обязательств | Mar 22–26, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_51697d917a/
 - GAR Live: Energy Disputes 2027 | March 24, 2027 | London | GB | https://trueevents.app/en/events/evt_manual_gar_live_energy_disputes_2027/
-- Paris Hacking Legal 2027 | March 24-25, 2027 | Paris | FR | https://trueevents.app/en/events/evt_manual_paris_hacking_legal_2027/
-- МЕЖДУНАРОДНЫЕ САНКЦИИ. Работа с санкционными рисками и контрсанкционное регулирование в России | March 24-26, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_89f8bb7952/
+- Paris Hacking Legal 2027 | Mar 24–25, 2027 | Paris | FR | https://trueevents.app/en/events/evt_manual_paris_hacking_legal_2027/
+- МЕЖДУНАРОДНЫЕ САНКЦИИ. Работа с санкционными рисками и контрсанкционное регулирование в России | Mar 24–26, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_89f8bb7952/
 - Юридический форум «Ъ»: бизнес сквозь призму права | March 25, 2027 | Москва | RU | https://trueevents.app/en/events/evt_kommersant_events_law_0e0b62029c/
 - 2027 LexisNexis Middle East Legal Awards | March 25, 2027 | Dubai | AE | https://trueevents.app/en/events/evt_lexisnexis_middle_east_events_7b46595387/
-- CodeX FutureLaw Conference 2027 (CodeX FutureLaw Week) | March 29, 2027 - April 2, 2027 | Stanford | US | https://trueevents.app/en/events/evt_manual_codex_futurelaw_conference_2027/
-- СДЕЛКИ С НЕДВИЖИМОСТЬЮ и особенности РЕГУЛИРОВАНИЯ ЗЕМЕЛЬНЫХ ОТНОШЕНИЙ: реформа земельного законодательства и обзор практики рассмотрения споров | March 29, 2027 - April 2, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_2445043740/
-- LegalTech Innovation Summit 2027 (Dubai) | March 30-31, 2027 | Dubai | AE | https://trueevents.app/en/events/evt_manual_legaltech_innovation_summit_dubai_2027/
-- ОБЩЕЕ СОБРАНИЕ АКЦИОНЕРОВ: подготовка, созыв и проведение. Распределение прибыли. Новации в законодательстве | March 30, 2027 - April 1, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_1c7c2f3b28/
-- КОМПЛАЕНС В СФЕРЕ ПЕРСОНАЛЬНЫХ ДАННЫХ | March 31, 2027 - April 2, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_f723be6e01/
-- The 23rd National Annual Class Actions Symposium | April 1-2, 2027 | Toronto | CA | https://trueevents.app/en/events/evt_manual_usca_the-23rd-national-annual-class-actions-symposium/
-- ИНСАЙД И МАНИПУЛИРОВАНИЕ: регулирование, риски, комплаенс практики | April 1-14, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_892e241966/
+- CodeX FutureLaw Conference 2027 (CodeX FutureLaw Week) | Mar 29, 2027 – Apr 2, 2027 | Stanford | US | https://trueevents.app/en/events/evt_manual_codex_futurelaw_conference_2027/
+- СДЕЛКИ С НЕДВИЖИМОСТЬЮ и особенности РЕГУЛИРОВАНИЯ ЗЕМЕЛЬНЫХ ОТНОШЕНИЙ: реформа земельного законодательства и обзор практики рассмотрения споров | Mar 29, 2027 – Apr 2, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_2445043740/
+- LegalTech Innovation Summit 2027 (Dubai) | Mar 30–31, 2027 | Dubai | AE | https://trueevents.app/en/events/evt_manual_legaltech_innovation_summit_dubai_2027/
+- ОБЩЕЕ СОБРАНИЕ АКЦИОНЕРОВ: подготовка, созыв и проведение. Распределение прибыли. Новации в законодательстве | Mar 30, 2027 – Apr 1, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_1c7c2f3b28/
+- КОМПЛАЕНС В СФЕРЕ ПЕРСОНАЛЬНЫХ ДАННЫХ | Mar 31, 2027 – Apr 2, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_f723be6e01/
+- The 23rd National Annual Class Actions Symposium | Apr 1–2, 2027 | Toronto | CA | https://trueevents.app/en/events/evt_manual_usca_the-23rd-national-annual-class-actions-symposium/
+- ИНСАЙД И МАНИПУЛИРОВАНИЕ: регулирование, риски, комплаенс практики | Apr 1–14, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_892e241966/
 - Legal Ethics Forum 2027 | April 2, 2027 |  | CA | https://trueevents.app/en/events/evt_manual_usca_legal-ethics-forum-2027/
 - LIT Con 2027 | April 5, 2027 | Boston | US | https://trueevents.app/en/events/evt_manual_usca_lit-con-2027/
-- БАНКРОТСТВО ОРГАНИЗАЦИЙ и ГРАЖДАН: комментарий новелл законодательства и анализ судебной практики | April 5-9, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_02ab6928d1/
+- БАНКРОТСТВО ОРГАНИЗАЦИЙ и ГРАЖДАН: комментарий новелл законодательства и анализ судебной практики | Apr 5–9, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_02ab6928d1/
 - Document Assembly Line Build-a-Thon | April 6, 2027 |  | US | https://trueevents.app/en/events/evt_manual_usca_document-assembly-line-build-a-thon/
-- ДЕРИВАТИВЫ 2027: регулирование и судебная практика (вечерня форма обучения) | April 6-15, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_01e1235ab3/
-- ЦИФРОВОЕ ПРАВО: цифровые активы, оборот криптовалют, смарт-контракты, распоряжение цифровыми правами | April 6-8, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_66093f2b01/
-- London Hacking Legal 2027: GovTech Edition | April 7-8, 2027 | London | GB | https://trueevents.app/en/events/evt_manual_london_hacking_legal_2027/
-- 30th Annual BTLJ-BCLT Spring Symposium | April 8-9, 2027 | Berkeley | US | https://trueevents.app/en/events/evt_manual_usca_30th-annual-btlj-bclt-spring-symposium/
-- FBA 2027 Indian Law Conference | April 8-9, 2027 | Scottsdale | US | https://trueevents.app/en/events/evt_manual_usca_fba-2027-indian-law-conference/
-- The Sedona Conference Working Group 13 Annual Meeting 2027 (AI and the Law) | April 8-9, 2027 | Orlando | US | https://trueevents.app/en/events/evt_manual_usca_the-sedona-conference-working-group-13-annual-meeting-2027-ai-and-the-la/
-- ДОГОВОРНОЕ ПРАВО: реформа Гражданского кодекса РФ и актуальные вопросы судебной практики | April 12-16, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_dc35786b1b/
-- Google Cloud Next 2027 | April 13-15, 2027 | Las Vegas | US | https://trueevents.app/en/events/evt_manual_google_cloud_next_2027/
+- ДЕРИВАТИВЫ 2027: регулирование и судебная практика (вечерня форма обучения) | Apr 6–15, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_01e1235ab3/
+- ЦИФРОВОЕ ПРАВО: цифровые активы, оборот криптовалют, смарт-контракты, распоряжение цифровыми правами | Apr 6–8, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_66093f2b01/
+- London Hacking Legal 2027: GovTech Edition | Apr 7–8, 2027 | London | GB | https://trueevents.app/en/events/evt_manual_london_hacking_legal_2027/
+- 30th Annual BTLJ-BCLT Spring Symposium | Apr 8–9, 2027 | Berkeley | US | https://trueevents.app/en/events/evt_manual_usca_30th-annual-btlj-bclt-spring-symposium/
+- FBA 2027 Indian Law Conference | Apr 8–9, 2027 | Scottsdale | US | https://trueevents.app/en/events/evt_manual_usca_fba-2027-indian-law-conference/
+- The Sedona Conference Working Group 13 Annual Meeting 2027 (AI and the Law) | Apr 8–9, 2027 | Orlando | US | https://trueevents.app/en/events/evt_manual_usca_the-sedona-conference-working-group-13-annual-meeting-2027-ai-and-the-la/
+- ДОГОВОРНОЕ ПРАВО: реформа Гражданского кодекса РФ и актуальные вопросы судебной практики | Apr 12–16, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_dc35786b1b/
+- Google Cloud Next 2027 | Apr 13–15, 2027 | Las Vegas | US | https://trueevents.app/en/events/evt_manual_google_cloud_next_2027/
 - Legal Geek Amsterdam 2027 (Legal Geek Europe) | April 13, 2027 | Amsterdam | NL | https://trueevents.app/en/events/evt_manual_legal_geek_amsterdam_2027/
-- 15th ICC MENA Conference on International Arbitration | April 14-15, 2027 | Abu Dhabi | AE | https://trueevents.app/en/events/evt_manual_icc_mena_arbitration_2027/
-- ASIL 2027 Annual Meeting | April 14-16, 2027 | Washington, DC | US | https://trueevents.app/en/events/evt_manual_usca_asil-2027-annual-meeting/
-- СУДЕБНАЯ РИТОРИКА. Эффективные публичные выступления для юристов | April 15-16, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_e2a7bd34c0/
+- 15th ICC MENA Conference on International Arbitration | Apr 14–15, 2027 | Abu Dhabi | AE | https://trueevents.app/en/events/evt_manual_icc_mena_arbitration_2027/
+- ASIL 2027 Annual Meeting | Apr 14–16, 2027 | Washington, DC | US | https://trueevents.app/en/events/evt_manual_usca_asil-2027-annual-meeting/
+- СУДЕБНАЯ РИТОРИКА. Эффективные публичные выступления для юристов | Apr 15–16, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_e2a7bd34c0/
 - CBA Charity Law Conference 2027 | April 16, 2027 | Toronto | CA | https://trueevents.app/en/events/evt_manual_usca_cba-charity-law-conference-2027/
-- СТРОИТЕЛЬНОЕ ПРАВО: сложные вопросы применения законодательства и судебной практики | April 19-23, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_efcb9a4ea1/
-- ЗАКУПКИ ТОВАРОВ, РАБОТ И УСЛУГ ОТДЕЛЬНЫМИ ВИДАМИ ЮРИДИЧЕСКИХ ЛИЦ по 223-ФЗ: рекомендации по применению и анализ судебной практики | April 22-23, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_35e8e2d0cc/
-- Munich Hacking Legal 2027 | April 24-25, 2027 | Munich | DE | https://trueevents.app/en/events/evt_manual_munich_hacking_legal_2027/
-- 36th Annual IBA Communications and Competition Law Conference | April 26-27, 2027 | Milan | IT | https://trueevents.app/en/events/evt_manual_iba_comms_competition_milan_2027/
-- БЕЗОПАСНОЕ ВЗАИМОДЕЙСТВИЕ ЮРИДИЧЕСКИХ ЛИЦ С ПРОВЕРЯЮЩИМИ по ФЗ № 248-ФЗ: комментарий законодательства и обзор судебной практики | April 26-28, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_183aba4502/
-- ЭЛЕКТРОННЫЕ ДОКАЗАТЕЛЬСТВА И НЕТРАДИЦИОННЫЕ МЕТОДЫ ДОКАЗЫВАНИЯ: современный подход | April 28-29, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_9b1fe6dde0/
+- СТРОИТЕЛЬНОЕ ПРАВО: сложные вопросы применения законодательства и судебной практики | Apr 19–23, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_efcb9a4ea1/
+- ЗАКУПКИ ТОВАРОВ, РАБОТ И УСЛУГ ОТДЕЛЬНЫМИ ВИДАМИ ЮРИДИЧЕСКИХ ЛИЦ по 223-ФЗ: рекомендации по применению и анализ судебной практики | Apr 22–23, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_35e8e2d0cc/
+- Munich Hacking Legal 2027 | Apr 24–25, 2027 | Munich | DE | https://trueevents.app/en/events/evt_manual_munich_hacking_legal_2027/
+- 36th Annual IBA Communications and Competition Law Conference | Apr 26–27, 2027 | Milan | IT | https://trueevents.app/en/events/evt_manual_iba_comms_competition_milan_2027/
+- БЕЗОПАСНОЕ ВЗАИМОДЕЙСТВИЕ ЮРИДИЧЕСКИХ ЛИЦ С ПРОВЕРЯЮЩИМИ по ФЗ № 248-ФЗ: комментарий законодательства и обзор судебной практики | Apr 26–28, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_183aba4502/
+- ЭЛЕКТРОННЫЕ ДОКАЗАТЕЛЬСТВА И НЕТРАДИЦИОННЫЕ МЕТОДЫ ДОКАЗЫВАНИЯ: современный подход | Apr 28–29, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_9b1fe6dde0/
 - LegalTech in Leeds Conference 2027 | April 29, 2027 | Leeds | GB | https://trueevents.app/en/events/evt_manual_legaltech_in_leeds_2027/
 - CBA Competition Law Spring Conference 2027 | May 6, 2027 | Toronto | CA | https://trueevents.app/en/events/evt_manual_usca_cba-competition-law-spring-conference-2027/
-- INTA 2027 Annual Meeting | May 8-12, 2027 | San Diego | US | https://trueevents.app/en/events/evt_manual_inta_annual_meeting_2027/
-- CLOC Global Institute 2027 | May 10-13, 2027 | Las Vegas | US | https://trueevents.app/en/events/evt_manual_cloc_global_institute_2027/
-- Global Legal Forum 2027 (#HagueLawWeek) | May 11-12, 2027 | The Hague | NL | https://trueevents.app/en/events/evt_manual_global_legal_forum_hague_2027/
-- ЦИФРОВЫЕ СДЕЛКИ И ЦИФРОВЫЕ ПРАВА: договоры в электронной форме, цифровые активы, риски и судебная практика | May 11-14, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_8f74bc50cc/
-- СПЕЦИАЛИСТ В ОБЛАСТИ ДОГОВОРНОГО ПРАВА (дистанционная форма обучения) | May 12, 2027 - July 7, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_54c4586741/
-- ХОЛДИНГИ: новое в правовом регулировании. Особенности корпоративного управления в группах компаний | May 12-14, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_1040a116e1/
-- 2027 ABA/NLADA Equal Justice Conference | May 13-15, 2027 | Columbus | US | https://trueevents.app/en/events/evt_manual_usca_2027-aba-nlada-equal-justice-conference/
-- The Sedona Conference Working Group 11 Annual Meeting 2027 (Data Security and Privacy Liability) | May 13-14, 2027 | Washington, DC | US | https://trueevents.app/en/events/evt_manual_usca_the-sedona-conference-working-group-11-annual-meeting-2027-data-security/
-- CALL/ACBD 2027 Conference | May 16-19, 2027 | Saskatoon | CA | https://trueevents.app/en/events/evt_manual_usca_call-acbd-2027-conference/
-- Journées du Barreau du Québec 2027 | May 17-18, 2027 | Mont-Tremblant | CA | https://trueevents.app/en/events/evt_manual_usca_journ-es-du-barreau-du-qu-bec-2027/
-- АДМИНИСТРАТИВНАЯ ОТВЕТСТВЕННОСТЬ ЮРИДИЧЕСКИХ ЛИЦ: судебная практика применения КоАП РФ | May 17-19, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_9562b35581/
-- МЕЖДУНАРОДНЫЕ КОММЕРЧЕСКИЕ КОНТРАКТЫ: особенности правового регулирования и арбитражная практика | May 17-21, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_cd324feddb/
-- XV Петербургский международный юридический форум (ПМЮФ-2027) | May 20-22, 2027 | Санкт-Петербург | RU | https://trueevents.app/en/events/evt_manual_pmuf_2027/
+- INTA 2027 Annual Meeting | May 8–12, 2027 | San Diego | US | https://trueevents.app/en/events/evt_manual_inta_annual_meeting_2027/
+- CLOC Global Institute 2027 | May 10–13, 2027 | Las Vegas | US | https://trueevents.app/en/events/evt_manual_cloc_global_institute_2027/
+- Global Legal Forum 2027 (#HagueLawWeek) | May 11–12, 2027 | The Hague | NL | https://trueevents.app/en/events/evt_manual_global_legal_forum_hague_2027/
+- ЦИФРОВЫЕ СДЕЛКИ И ЦИФРОВЫЕ ПРАВА: договоры в электронной форме, цифровые активы, риски и судебная практика | May 11–14, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_8f74bc50cc/
+- СПЕЦИАЛИСТ В ОБЛАСТИ ДОГОВОРНОГО ПРАВА (дистанционная форма обучения) | May 12, 2027 – Jul 7, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_54c4586741/
+- ХОЛДИНГИ: новое в правовом регулировании. Особенности корпоративного управления в группах компаний | May 12–14, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_1040a116e1/
+- 2027 ABA/NLADA Equal Justice Conference | May 13–15, 2027 | Columbus | US | https://trueevents.app/en/events/evt_manual_usca_2027-aba-nlada-equal-justice-conference/
+- The Sedona Conference Working Group 11 Annual Meeting 2027 (Data Security and Privacy Liability) | May 13–14, 2027 | Washington, DC | US | https://trueevents.app/en/events/evt_manual_usca_the-sedona-conference-working-group-11-annual-meeting-2027-data-security/
+- CALL/ACBD 2027 Conference | May 16–19, 2027 | Saskatoon | CA | https://trueevents.app/en/events/evt_manual_usca_call-acbd-2027-conference/
+- Journées du Barreau du Québec 2027 | May 17–18, 2027 | Mont-Tremblant | CA | https://trueevents.app/en/events/evt_manual_usca_journ-es-du-barreau-du-qu-bec-2027/
+- АДМИНИСТРАТИВНАЯ ОТВЕТСТВЕННОСТЬ ЮРИДИЧЕСКИХ ЛИЦ: судебная практика применения КоАП РФ | May 17–19, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_9562b35581/
+- МЕЖДУНАРОДНЫЕ КОММЕРЧЕСКИЕ КОНТРАКТЫ: особенности правового регулирования и арбитражная практика | May 17–21, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_cd324feddb/
+- XV Петербургский международный юридический форум (ПМЮФ-2027) | May 20–22, 2027 | Санкт-Петербург | RU | https://trueevents.app/en/events/evt_manual_pmuf_2027/
 - «Ъ» в дни ПМЮФ-2027 | May 20, 2027 |  | RU | https://trueevents.app/en/events/evt_kommersant_events_law_67260beb5b/
-- ИСПОЛНИТЕЛЬНОЕ ПРОИЗВОДСТВО: практические решения | May 20-21, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_a6ec142560/
-- Комплексная программа повышения квалификации корпоративных юристов | May 24-28, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_5ec7aab121/
-- IAPP Canada Symposium 2027 | May 25-28, 2027 | Toronto | CA | https://trueevents.app/en/events/evt_manual_usca_iapp-canada-symposium-2027/
-- ИНФОРМАЦИОННЫЕ ТЕХНОЛОГИИ: правовое регулирование, Интернет, программное обеспечение, ИИ, распоряжение правами | May 25-28, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_9ced90f6f3/
-- FutureLaw 2027 - Europe's Benchmark Legal Innovation Summit | May 26-27, 2027 | Tallinn | EE | https://trueevents.app/en/events/evt_manual_futurelaw_tallinn_2027/
+- ИСПОЛНИТЕЛЬНОЕ ПРОИЗВОДСТВО: практические решения | May 20–21, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_a6ec142560/
+- Комплексная программа повышения квалификации корпоративных юристов | May 24–28, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_5ec7aab121/
+- IAPP Canada Symposium 2027 | May 25–28, 2027 | Toronto | CA | https://trueevents.app/en/events/evt_manual_usca_iapp-canada-symposium-2027/
+- ИНФОРМАЦИОННЫЕ ТЕХНОЛОГИИ: правовое регулирование, Интернет, программное обеспечение, ИИ, распоряжение правами | May 25–28, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_9ced90f6f3/
+- FutureLaw 2027 - Europe's Benchmark Legal Innovation Summit | May 26–27, 2027 | Tallinn | EE | https://trueevents.app/en/events/evt_manual_futurelaw_tallinn_2027/
 - CBA IP Day 2027 | May 27, 2027 | Ottawa | CA | https://trueevents.app/en/events/evt_manual_usca_cba-ip-day-2027/
-- CBA Immigration Law Conference 2027 | May 27-29, 2027 | Calgary | CA | https://trueevents.app/en/events/evt_manual_usca_cba-immigration-law-conference-2027/
+- CBA Immigration Law Conference 2027 | May 27–29, 2027 | Calgary | CA | https://trueevents.app/en/events/evt_manual_usca_cba-immigration-law-conference-2027/
 - In-House Leadership Retreat - Toronto Island | May 28, 2027 | Toronto | CA | https://trueevents.app/en/events/evt_manual_usca_in-house-leadership-retreat-toronto-island/
 - Canadian Technology Law Conference 2027 | May 31, 2027 | Ottawa | CA | https://trueevents.app/en/events/evt_manual_usca_canadian-technology-law-conference-2027/
-- ПРАВА НА РЕЗУЛЬТАТЫ ИНТЕЛЛЕКТУАЛЬНОЙ ДЕЯТЕЛЬНОСТИ: комментарий изменений и практика применения IV Части ГК РФ | May 31, 2027 - June 4, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_c25660f61d/
-- Legal Innovators California 2027 | June 2-3, 2027 | San Francisco | US | https://trueevents.app/en/events/evt_manual_legal_innovators_california_2027/
-- Bucharest Arbitration Days 2027 | June 3-4, 2027 | Bucharest | RO | https://trueevents.app/en/events/evt_manual_bucharest_arbitration_days_2027/
-- CALIcon 2027 | June 3-4, 2027 | Cincinnati | US | https://trueevents.app/en/events/evt_manual_usca_calicon-2027/
-- Privacy Law Scholars Conference 2027 | June 3-4, 2027 | Atlanta | US | https://trueevents.app/en/events/evt_manual_usca_privacy-law-scholars-conference-2027/
-- ЛИЧНЫЕ ФОНДЫ - русские трасты. Создание, управление, налогообложение | June 3-4, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_5eb2ab16d2/
-- London International Disputes Week 2027 (LIDW27) | June 7-11, 2027 | London | GB | https://trueevents.app/en/events/evt_manual_lidw_2027/
-- КОРПОРАТИВНОЕ ПРАВО: реформа Гражданского кодекса РФ и анализ судебной практики | June 7-11, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_9e428fda90/
-- ОСПАРИВАНИЕ ПРЕДПИСАНИЙ И ДРУГИХ НЕНОРМАТИВНЫХ ПРАВОВЫХ АКТОВ, решений, действий (бездействия) публично-властных субъектов в порядке главы 22 КАС РФ, главы 24 АПК РФ | June 7-8, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_b0a10d1c46/
-- Microsoft Build 2027 | June 9-10, 2027 | San Francisco | US | https://trueevents.app/en/events/evt_manual_microsoft_build_2027/
+- ПРАВА НА РЕЗУЛЬТАТЫ ИНТЕЛЛЕКТУАЛЬНОЙ ДЕЯТЕЛЬНОСТИ: комментарий изменений и практика применения IV Части ГК РФ | May 31, 2027 – Jun 4, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_c25660f61d/
+- Legal Innovators California 2027 | Jun 2–3, 2027 | San Francisco | US | https://trueevents.app/en/events/evt_manual_legal_innovators_california_2027/
+- Bucharest Arbitration Days 2027 | Jun 3–4, 2027 | Bucharest | RO | https://trueevents.app/en/events/evt_manual_bucharest_arbitration_days_2027/
+- CALIcon 2027 | Jun 3–4, 2027 | Cincinnati | US | https://trueevents.app/en/events/evt_manual_usca_calicon-2027/
+- Privacy Law Scholars Conference 2027 | Jun 3–4, 2027 | Atlanta | US | https://trueevents.app/en/events/evt_manual_usca_privacy-law-scholars-conference-2027/
+- ЛИЧНЫЕ ФОНДЫ - русские трасты. Создание, управление, налогообложение | Jun 3–4, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_5eb2ab16d2/
+- London International Disputes Week 2027 (LIDW27) | Jun 7–11, 2027 | London | GB | https://trueevents.app/en/events/evt_manual_lidw_2027/
+- КОРПОРАТИВНОЕ ПРАВО: реформа Гражданского кодекса РФ и анализ судебной практики | Jun 7–11, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_9e428fda90/
+- ОСПАРИВАНИЕ ПРЕДПИСАНИЙ И ДРУГИХ НЕНОРМАТИВНЫХ ПРАВОВЫХ АКТОВ, решений, действий (бездействия) публично-властных субъектов в порядке главы 22 КАС РФ, главы 24 АПК РФ | Jun 7–8, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_b0a10d1c46/
+- Microsoft Build 2027 | Jun 9–10, 2027 | San Francisco | US | https://trueevents.app/en/events/evt_manual_microsoft_build_2027/
 - Особенности регулирования земельных и градостроительных отношений в Московском регионе | June 9, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_732817ad04/
-- КОРПОРАТИВНЫЕ СДЕЛКИ И СУДЕБНАЯ ПРАКТИКА: соглашения акционеров, сделки MnA, реорганизация | June 10-11, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_5155136285/
-- 16th Baltic Arbitration Days & White Nights 2027 | June 13-14, 2027 | Riga | LV | https://trueevents.app/en/events/evt_manual_baltic_arbitration_days_2027/
-- LegalTechTalk Europe 2027 | June 16-17, 2027 | London | GB | https://trueevents.app/en/events/evt_manual_legaltechtalk_europe_2027/
-- ДОГОВОРНАЯ РАБОТА НА ПРЕДПРИЯТИИ: разбор типичных ошибок, совершаемых при заключении договоров | June 16-18, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_93c1d4aad4/
-- ОБЕСПЕЧИТЕЛЬНЫЕ СДЕЛКИ И ЗАЩИТА КРЕДИТОРОВ: реформа обязательственного права и особенности применения законодательства | June 16-18, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_97d0ebcc9b/
-- ПОДГОТОВКА И ВЕДЕНИЕ ДЕЛ В СУДЕ. Исполнение судебных решений | June 21-25, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_a349d501d0/
-- ЭЛЕКТРОННЫЕ ДОКУМЕНТООБОРОТ И ПЕРЕПИСКА: особенности цифровых документов, сообщений, специфика доказывания. Новеллы и риски использования ЭЦП, МЧД | June 23-25, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_f72c9966bf/
-- СДЕЛКИ С НЕДВИЖИМОСТЬЮ и особенности РЕГУЛИРОВАНИЯ ЗЕМЕЛЬНЫХ ОТНОШЕНИЙ: реформа земельного законодательства и обзор практики рассмотрения споров | June 28, 2027 - July 2, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_39f006ec13/
-- COLPM Futures Conference 2027 | June 29-30, 2027 |  | US | https://trueevents.app/en/events/evt_manual_usca_colpm-futures-conference-2027/
-- НОВОЕ В ТРУДОВОМ ЗАКОНОДАТЕЛЬСТВЕ: сложные вопросы, пробелы, коллизии | June 29, 2027 - July 2, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_cfc84c5545/
-- IAC Eurasia Arbitration Week 2027 (EAW27) | June 30, 2027 - July 2, 2027 | Astana | KZ | https://trueevents.app/en/events/evt_manual_iac_eaw_2027/
-- ICAIL 2027 - International Conference on Artificial Intelligence and Law | July 5-9, 2027 | Vienna | AT | https://trueevents.app/en/events/evt_manual_icail_vienna_2027/
-- ДОГОВОРНОЕ ПРАВО: реформа Гражданского кодекса РФ и актуальные вопросы судебной практики | July 5-9, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_4ba1dbeba9/
-- НАЛОГОВАЯ БЕЗОПАСНОСТЬ: управление налоговыми рисками, налоговый контроль и защита прав налогоплательщика | July 5-9, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_432a851cd6/
-- БАНКРОТСТВО ОРГАНИЗАЦИЙ и ГРАЖДАН: комментарий новелл законодательства и анализ судебной практики | July 12-16, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_eecea66202/
-- 2027 AALL Annual Meeting & Conference | July 17-20, 2027 | Philadelphia | US | https://trueevents.app/en/events/evt_manual_usca_2027-aall-annual-meeting-conference/
-- ILTACON 2027 | August 8-12, 2027 | Nashville | US | https://trueevents.app/en/events/evt_manual_iltacon_2027/
-- Legal Revolution 2027 | September 2-3, 2027 | Berlin | DE | https://trueevents.app/en/events/evt_manual_legal_revolution_2027/
-- Court Technology Conference (CTC) 2027 | September 14-16, 2027 | Fort Lauderdale | US | https://trueevents.app/en/events/evt_manual_usca_court-technology-conference-ctc-2027/
-- IAPP Privacy. Security. Risk. + AI Governance Global 2027 | September 14-17, 2027 | Vancouver | CA | https://trueevents.app/en/events/evt_manual_usca_iapp-privacy-security-risk-ai-governance-global-2027/
-- ДОГОВОР АРЕНДЫ: проблемные вопросы (вечерняя форма обучения) | September 20, 2027 - October 6, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_cfff9a2685/
-- ЛОКАЛЬНЫЕ И КОРПОРАТИВНЫЕ НОРМАТИВНЫЕ АКТЫ: правовой режим и судебная практика | September 20-21, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_515b19962f/
-- Организация и техника договорной работы (вечерняя форма обучения) | September 22, 2027 - November 22, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_13be05f7cd/
-- Legal Geek Conference 2027 | October 13-14, 2027 | London | GB | https://trueevents.app/en/events/evt_manual_legal_geek_conference_2027/
-- Hong Kong Arbitration Week 2027 | October 18-22, 2027 | Hong Kong | HK | https://trueevents.app/en/events/evt_manual_hong_kong_arbitration_week_2027/
+- КОРПОРАТИВНЫЕ СДЕЛКИ И СУДЕБНАЯ ПРАКТИКА: соглашения акционеров, сделки MnA, реорганизация | Jun 10–11, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_5155136285/
+- 16th Baltic Arbitration Days & White Nights 2027 | Jun 13–14, 2027 | Riga | LV | https://trueevents.app/en/events/evt_manual_baltic_arbitration_days_2027/
+- LegalTechTalk Europe 2027 | Jun 16–17, 2027 | London | GB | https://trueevents.app/en/events/evt_manual_legaltechtalk_europe_2027/
+- ДОГОВОРНАЯ РАБОТА НА ПРЕДПРИЯТИИ: разбор типичных ошибок, совершаемых при заключении договоров | Jun 16–18, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_93c1d4aad4/
+- ОБЕСПЕЧИТЕЛЬНЫЕ СДЕЛКИ И ЗАЩИТА КРЕДИТОРОВ: реформа обязательственного права и особенности применения законодательства | Jun 16–18, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_97d0ebcc9b/
+- ПОДГОТОВКА И ВЕДЕНИЕ ДЕЛ В СУДЕ. Исполнение судебных решений | Jun 21–25, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_a349d501d0/
+- ЭЛЕКТРОННЫЕ ДОКУМЕНТООБОРОТ И ПЕРЕПИСКА: особенности цифровых документов, сообщений, специфика доказывания. Новеллы и риски использования ЭЦП, МЧД | Jun 23–25, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_f72c9966bf/
+- СДЕЛКИ С НЕДВИЖИМОСТЬЮ и особенности РЕГУЛИРОВАНИЯ ЗЕМЕЛЬНЫХ ОТНОШЕНИЙ: реформа земельного законодательства и обзор практики рассмотрения споров | Jun 28, 2027 – Jul 2, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_39f006ec13/
+- COLPM Futures Conference 2027 | Jun 29–30, 2027 |  | US | https://trueevents.app/en/events/evt_manual_usca_colpm-futures-conference-2027/
+- НОВОЕ В ТРУДОВОМ ЗАКОНОДАТЕЛЬСТВЕ: сложные вопросы, пробелы, коллизии | Jun 29, 2027 – Jul 2, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_cfc84c5545/
+- IAC Eurasia Arbitration Week 2027 (EAW27) | Jun 30, 2027 – Jul 2, 2027 | Astana | KZ | https://trueevents.app/en/events/evt_manual_iac_eaw_2027/
+- ICAIL 2027 - International Conference on Artificial Intelligence and Law | Jul 5–9, 2027 | Vienna | AT | https://trueevents.app/en/events/evt_manual_icail_vienna_2027/
+- ДОГОВОРНОЕ ПРАВО: реформа Гражданского кодекса РФ и актуальные вопросы судебной практики | Jul 5–9, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_4ba1dbeba9/
+- НАЛОГОВАЯ БЕЗОПАСНОСТЬ: управление налоговыми рисками, налоговый контроль и защита прав налогоплательщика | Jul 5–9, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_432a851cd6/
+- БАНКРОТСТВО ОРГАНИЗАЦИЙ и ГРАЖДАН: комментарий новелл законодательства и анализ судебной практики | Jul 12–16, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_eecea66202/
+- 2027 AALL Annual Meeting & Conference | Jul 17–20, 2027 | Philadelphia | US | https://trueevents.app/en/events/evt_manual_usca_2027-aall-annual-meeting-conference/
+- ILTACON 2027 | Aug 8–12, 2027 | Nashville | US | https://trueevents.app/en/events/evt_manual_iltacon_2027/
+- Legal Revolution 2027 | Sep 2–3, 2027 | Berlin | DE | https://trueevents.app/en/events/evt_manual_legal_revolution_2027/
+- Court Technology Conference (CTC) 2027 | Sep 14–16, 2027 | Fort Lauderdale | US | https://trueevents.app/en/events/evt_manual_usca_court-technology-conference-ctc-2027/
+- IAPP Privacy. Security. Risk. + AI Governance Global 2027 | Sep 14–17, 2027 | Vancouver | CA | https://trueevents.app/en/events/evt_manual_usca_iapp-privacy-security-risk-ai-governance-global-2027/
+- ДОГОВОР АРЕНДЫ: проблемные вопросы (вечерняя форма обучения) | Sep 20, 2027 – Oct 6, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_cfff9a2685/
+- ЛОКАЛЬНЫЕ И КОРПОРАТИВНЫЕ НОРМАТИВНЫЕ АКТЫ: правовой режим и судебная практика | Sep 20–21, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_515b19962f/
+- Организация и техника договорной работы (вечерняя форма обучения) | Sep 22, 2027 – Nov 22, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_13be05f7cd/
+- Legal Geek Conference 2027 | Oct 13–14, 2027 | London | GB | https://trueevents.app/en/events/evt_manual_legal_geek_conference_2027/
+- Hong Kong Arbitration Week 2027 | Oct 18–22, 2027 | Hong Kong | HK | https://trueevents.app/en/events/evt_manual_hong_kong_arbitration_week_2027/
 - Основные проблемы правового регулирования строительства (вечерняя форма обучения) | October 26, 2027 |  | RU | https://trueevents.app/en/events/evt_statut_events_f117d8a207/
 - In-House Leadership Retreat - Regina | October 29, 2027 | Regina | CA | https://trueevents.app/en/events/evt_manual_usca_in-house-leadership-retreat-regina/
-- Legal Innovators UK 2027 | November 2-3, 2027 | London | GB | https://trueevents.app/en/events/evt_manual_legal_innovators_uk_2027/
-- Legal Hackathon @ UNISG 2027 | November 5-6, 2027 | St. Gallen | CH | https://trueevents.app/en/events/evt_manual_unisg_legal_hackathon_2027/
-- IBA Annual Conference Singapore 2027 | November 14-19, 2027 | Singapore | SG | https://trueevents.app/en/events/evt_manual_iba_annual_conference_2027/
-- IAPP Europe Congress 2027: Privacy, AI Governance, Cybersecurity Law | November 15-18, 2027 | Brussels | BE | https://trueevents.app/en/events/evt_manual_iapp_europe_congress_2027/
-- Legal Innovators New York 2027 | November 16-17, 2027 | New York | US | https://trueevents.app/en/events/evt_manual_legal_innovators_new_york_2027/
-- Microsoft Ignite 2027 | November 16-19, 2027 | San Francisco | US | https://trueevents.app/en/events/evt_manual_microsoft_ignite_2027/
-- 2027 NLADA Annual Conference | November 17-20, 2027 | Portland | US | https://trueevents.app/en/events/evt_manual_usca_2027-nlada-annual-conference/
+- Legal Innovators UK 2027 | Nov 2–3, 2027 | London | GB | https://trueevents.app/en/events/evt_manual_legal_innovators_uk_2027/
+- Legal Hackathon @ UNISG 2027 | Nov 5–6, 2027 | St. Gallen | CH | https://trueevents.app/en/events/evt_manual_unisg_legal_hackathon_2027/
+- IBA Annual Conference Singapore 2027 | Nov 14–19, 2027 | Singapore | SG | https://trueevents.app/en/events/evt_manual_iba_annual_conference_2027/
+- IAPP Europe Congress 2027: Privacy, AI Governance, Cybersecurity Law | Nov 15–18, 2027 | Brussels | BE | https://trueevents.app/en/events/evt_manual_iapp_europe_congress_2027/
+- Legal Innovators New York 2027 | Nov 16–17, 2027 | New York | US | https://trueevents.app/en/events/evt_manual_legal_innovators_new_york_2027/
+- Microsoft Ignite 2027 | Nov 16–19, 2027 | San Francisco | US | https://trueevents.app/en/events/evt_manual_microsoft_ignite_2027/
+- 2027 NLADA Annual Conference | Nov 17–20, 2027 | Portland | US | https://trueevents.app/en/events/evt_manual_usca_2027-nlada-annual-conference/
 - Юридический форум «Ъ». Итоги года | November 26, 2027 |  | RU | https://trueevents.app/en/events/evt_kommersant_events_law_2cc4d660c1/
-- AWS re:Invent 2027 | November 29, 2027 - December 3, 2027 |  |  | https://trueevents.app/en/events/evt_manual_aws_reinvent_2027/
-- GITEX Global 2027 | December 6-9, 2027 | Dubai | AE | https://trueevents.app/en/events/evt_manual_gitex_global_2027/
+- AWS re:Invent 2027 | Nov 29, 2027 – Dec 3, 2027 |  |  | https://trueevents.app/en/events/evt_manual_aws_reinvent_2027/
+- GITEX Global 2027 | Dec 6–9, 2027 | Dubai | AE | https://trueevents.app/en/events/evt_manual_gitex_global_2027/
 - CodeX LLM x Law Hackathon 2027 | Planned for April 2027 (estimated from previous years), date TBA | Stanford | US | https://trueevents.app/en/events/evt_manual_codex_llm_x_law_hackathon_2027/
 - ELTACon Milan 2026 · 10th Anniversary Edition | Date to be announced | Milan | IT | https://trueevents.app/en/events/evt_manual_eltacon_milan_2026/
 - Авторская видеолекция Р. Мифтахутдинова «Ответственность директора перед обществом и его кредиторами: разграничение корпоративного и деликтного режимов ответственности» (М-Логос) | December 14, 2026 |  | RU | https://trueevents.app/en/events/evt_archive_2026_mlogos_miftakhutdinov_director_liability/
-- Научно-практическая конференция «60-летие ЮНСИТРАЛ» (2026) | December 2-3, 2026 | Москва | RU | https://trueevents.app/en/events/evt_archive_2026_privlaw_uncitral_60/
+- Научно-практическая конференция «60-летие ЮНСИТРАЛ» (2026) | Dec 2–3, 2026 | Москва | RU | https://trueevents.app/en/events/evt_archive_2026_privlaw_uncitral_60/
 - XII Общероссийский юридический форум «Право в век высоких технологий» (Уфа, 2026) | December 1, 2026 | Уфа | RU | https://trueevents.app/en/events/evt_archive_2026_all_russian_legal_forum_ufa/
-- Юридический форум «Ъ». Итоги года (2026) | November 20, 2026 |  | RU | https://trueevents.app/en/events/evt_archive_2026_kommersant_year_results/
 - Авторская видеолекция В. Старженецкого «Новые правила о взыскании компенсации за нарушение исключительных прав: анализ первой правоприменительной практики» (М-Логос) | November 18, 2026 |  | RU | https://trueevents.app/en/events/evt_archive_2026_mlogos_starzhenetskiy_ip_compensation/
-- Dubai Arbitration Week 2026 | November 9-13, 2026 | Dubai | AE | https://trueevents.app/en/events/evt_archive_2026_dubai_arbitration_week/
-- Hong Kong Legal Week 2026 | November 2-6, 2026 | Hong Kong | HK | https://trueevents.app/en/events/evt_archive_2026_hong_kong_legal_week/
-- II Форум правовых систем БРИКС+ «Технологические вызовы для права» (2026) | October 29-30, 2026 | Москва | RU | https://trueevents.app/en/events/evt_archive_2026_privlaw_brics_legal_forum_2/
-- Hong Kong Arbitration Week 2026 (15th edition) | October 19-23, 2026 | Hong Kong | HK | https://trueevents.app/en/events/evt_archive_2026_hong_kong_arbitration_week/
-- Legal Geek Conference 2026 (London) | October 14-15, 2026 | London | GB | https://trueevents.app/en/events/evt_archive_2026_legal_geek_conference/
+- Dubai Arbitration Week 2026 | Nov 9–13, 2026 | Dubai | AE | https://trueevents.app/en/events/evt_archive_2026_dubai_arbitration_week/
+- Hong Kong Legal Week 2026 | Nov 2–6, 2026 | Hong Kong | HK | https://trueevents.app/en/events/evt_archive_2026_hong_kong_legal_week/
+- II Форум правовых систем БРИКС+ «Технологические вызовы для права» (2026) | Oct 29–30, 2026 | Москва | RU | https://trueevents.app/en/events/evt_archive_2026_privlaw_brics_legal_forum_2/
+- Hong Kong Arbitration Week 2026 (15th edition) | Oct 19–23, 2026 | Hong Kong | HK | https://trueevents.app/en/events/evt_archive_2026_hong_kong_arbitration_week/
+- Legal Geek Conference 2026 (London) | Oct 14–15, 2026 | London | GB | https://trueevents.app/en/events/evt_archive_2026_legal_geek_conference/
 - X Всероссийский юридический форум компании «Гарант» (2026) | October 14, 2026 | Москва | RU | https://trueevents.app/en/events/evt_archive_2026_garant_all_russian_legal_forum/
-- IBA Annual Conference Copenhagen 2026 | October 4-9, 2026 | Copenhagen | DK | https://trueevents.app/en/events/evt_archive_2026_iba_annual_copenhagen/
-- Конференция «ТехнологИИ Права» 2026 | September 25-26, 2026 | Москва | RU | https://trueevents.app/en/events/evt_archive_2026_tech_pravo_conference/
-- ILTACON 2026 | August 23-27, 2026 | Nashville | US | https://trueevents.app/en/events/evt_archive_2026_iltacon/
-- XIV Петербургский международный юридический форум (ПМЮФ-2026) | June 24-26, 2026 | Санкт-Петербург | RU | https://trueevents.app/en/events/evt_archive_2026_pmuf/
-- «Ъ» в дни ПМЮФ-2026 (юридический форум «Коммерсанта») | June 24, 2026 | Санкт-Петербург | RU | https://trueevents.app/en/events/evt_archive_2026_kommersant_pmyuf/
-- LegalTechTalk 2026 (London) | June 17-18, 2026 | London | GB | https://trueevents.app/en/events/evt_archive_2026_legaltechtalk/
-- Lexpo 2026 | June 8-9, 2026 | Hoofddorp | NL | https://trueevents.app/en/events/evt_archive_2026_lexpo/
-- Bucharest Arbitration Days 2026 (BArD, 7th edition) | June 4-5, 2026 | Bucharest | RO | https://trueevents.app/en/events/evt_archive_2026_bucharest_arbitration_days/
-- London International Disputes Week 2026 (LIDW26) | June 1-5, 2026 | London | GB | https://trueevents.app/en/events/evt_archive_2026_lidw/
-- CLOC Global Institute 2026 | May 11-14, 2026 | Chicago | US | https://trueevents.app/en/events/evt_archive_2026_cloc_global_institute/
+- IBA Annual Conference Copenhagen 2026 | Oct 4–9, 2026 | Copenhagen | DK | https://trueevents.app/en/events/evt_archive_2026_iba_annual_copenhagen/
+- Конференция «ТехнологИИ Права» 2026 | Sep 25–26, 2026 | Москва | RU | https://trueevents.app/en/events/evt_archive_2026_tech_pravo_conference/
+- ILTACON 2026 | Aug 23–27, 2026 | Nashville | US | https://trueevents.app/en/events/evt_archive_2026_iltacon/
+- XIV Петербургский международный юридический форум (ПМЮФ-2026) | Jun 24–26, 2026 | Санкт-Петербург | RU | https://trueevents.app/en/events/evt_archive_2026_pmuf/
+- LegalTechTalk 2026 (London) | Jun 17–18, 2026 | London | GB | https://trueevents.app/en/events/evt_archive_2026_legaltechtalk/
+- Lexpo 2026 | Jun 8–9, 2026 | Hoofddorp | NL | https://trueevents.app/en/events/evt_archive_2026_lexpo/
+- Bucharest Arbitration Days 2026 (BArD, 7th edition) | Jun 4–5, 2026 | Bucharest | RO | https://trueevents.app/en/events/evt_archive_2026_bucharest_arbitration_days/
+- London International Disputes Week 2026 (LIDW26) | Jun 1–5, 2026 | London | GB | https://trueevents.app/en/events/evt_archive_2026_lidw/
+- CLOC Global Institute 2026 | May 11–14, 2026 | Chicago | US | https://trueevents.app/en/events/evt_archive_2026_cloc_global_institute/
 - CodeX FutureLaw 2026 (Stanford) | April 16, 2026 | Stanford | US | https://trueevents.app/en/events/evt_archive_2026_codex_futurelaw/
 - Legal Geek Amsterdam 2026 (Legal Geek Europe) | April 14, 2026 | Amsterdam | NL | https://trueevents.app/en/events/evt_archive_2026_legal_geek_amsterdam/
 - CodeX LLM x Law Hackathon 2026 (Stanford) | April 12, 2026 | Stanford | US | https://trueevents.app/en/events/evt_archive_2026_codex_llm_x_law_hackathon/
-- Paris Arbitration Week 2026 (10th edition) | March 23-27, 2026 | Paris | FR | https://trueevents.app/en/events/evt_archive_2026_paris_arbitration_week/
-- XXII Юридический форум «Ведомостей» (2026) | March 19-20, 2026 | Москва | RU | https://trueevents.app/en/events/evt_archive_2026_vedomosti_legal_forum/
-- Legalweek New York 2026 | March 9-12, 2026 | New York | US | https://trueevents.app/en/events/evt_archive_2026_legalweek_new_york/
+- Paris Arbitration Week 2026 (10th edition) | Mar 23–27, 2026 | Paris | FR | https://trueevents.app/en/events/evt_archive_2026_paris_arbitration_week/
+- XXII Юридический форум «Ведомостей» (2026) | Mar 19–20, 2026 | Москва | RU | https://trueevents.app/en/events/evt_archive_2026_vedomosti_legal_forum/
+- Legalweek New York 2026 | Mar 9–12, 2026 | New York | US | https://trueevents.app/en/events/evt_archive_2026_legalweek_new_york/
 - Гарант Legal Tech Day #3 (2026) | February 27, 2026 |  | RU | https://trueevents.app/en/events/evt_archive_2026_garant_legal_tech_day_3/
-- XIV Международный юридический форум «Правовая защита интеллектуальной собственности» (IP Форум, 2026) | February 13-14, 2026 | Москва | RU | https://trueevents.app/en/events/evt_archive_2026_ip_forum_mgua/
-- Swiss Arbitration Summit 2026 | January 14-18, 2026 | Geneva | CH | https://trueevents.app/en/events/evt_archive_2026_swiss_arbitration_summit/
+- Swiss Arbitration Summit 2026 | Jan 14–18, 2026 | Geneva | CH | https://trueevents.app/en/events/evt_archive_2026_swiss_arbitration_summit/

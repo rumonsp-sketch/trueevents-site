@@ -146,6 +146,250 @@ function todayKey() {
   return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
 }
 
+function isDayKey(value) {
+  const text = String(value || "").trim();
+  const match = text.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!match) return false;
+  const year = Number(match[1]);
+  const month = Number(match[2]);
+  const day = Number(match[3]);
+  const date = new Date(Date.UTC(year, month - 1, day));
+  return date.getUTCFullYear() === year && date.getUTCMonth() === month - 1 && date.getUTCDate() === day;
+}
+
+function resolveSiteToday(options) {
+  const opts = options || {};
+  const query = String(opts.queryToday || "").trim();
+  if (isDayKey(query)) return query;
+  const override = String(opts.override || "").trim();
+  if (isDayKey(override)) return override;
+  return todayKey();
+}
+
+const DATE_MONTHS_RU = [
+  "",
+  "января",
+  "февраля",
+  "марта",
+  "апреля",
+  "мая",
+  "июня",
+  "июля",
+  "августа",
+  "сентября",
+  "октября",
+  "ноября",
+  "декабря",
+];
+const DATE_MONTHS_EN = [
+  "",
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
+];
+const DATE_MONTHS_EN_SHORT = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const DATE_RANGE_DASH = "\u2013";
+
+function formatEventDate(event, lang) {
+  if (!event || event.date_status === "tbd" || !event.start_at) return "";
+  const start = parseDay(event.start_at);
+  if (!start) return "";
+  const end = parseDay(event.end_at) || start;
+  const uiLang = lang === "en" ? "en" : "ru";
+  const sameDay = start.year === end.year && start.month === end.month && start.day === end.day;
+  if (uiLang === "en") {
+    if (sameDay) return `${DATE_MONTHS_EN[start.month]} ${start.day}, ${start.year}`;
+    if (start.year === end.year && start.month === end.month) {
+      return `${DATE_MONTHS_EN_SHORT[start.month]} ${start.day}${DATE_RANGE_DASH}${end.day}, ${start.year}`;
+    }
+    return `${DATE_MONTHS_EN_SHORT[start.month]} ${start.day}, ${start.year} ${DATE_RANGE_DASH} ${DATE_MONTHS_EN_SHORT[end.month]} ${end.day}, ${end.year}`;
+  }
+  if (sameDay) return `${start.day} ${DATE_MONTHS_RU[start.month]} ${start.year}`;
+  if (start.year === end.year && start.month === end.month) {
+    return `${start.day}${DATE_RANGE_DASH}${end.day} ${DATE_MONTHS_RU[start.month]} ${start.year}`;
+  }
+  return `${start.day} ${DATE_MONTHS_RU[start.month]} ${start.year} ${DATE_RANGE_DASH} ${end.day} ${DATE_MONTHS_RU[end.month]} ${end.year}`;
+}
+
+function isUpcomingOnDay(event, today) {
+  if (!event || isCourse(event) || isArchive(event)) return false;
+  if (!isAnnouncedCurrentEdition(event, { today })) return false;
+  return !isPastOnDay(event, today);
+}
+
+function fieldUnverified(event, field) {
+  return Boolean(event && (event.unverified_fields || []).includes(field));
+}
+
+function eventPlaceFact(event, lang) {
+  if (!event) return "";
+  if (event.format === "online") return lang === "en" ? "Online" : "Онлайн";
+  const city = displayCity(event);
+  const country = countryKey(event);
+  if (city && country) return `${city}, ${country}`;
+  return city || country || "";
+}
+
+function eventLanguageFact(event, lang) {
+  const raw = String((event && event.language) || "").trim().toLowerCase();
+  if (!raw) return "";
+  const ru = {
+    ru: "на русском",
+    en: "на английском",
+    ar: "на арабском",
+    fr: "на французском",
+    zh: "на китайском",
+    "ru/en": "на русском и английском",
+    "fr/en": "на французском и английском",
+  };
+  const en = {
+    ru: "in Russian",
+    en: "in English",
+    ar: "in Arabic",
+    fr: "in French",
+    zh: "in Chinese",
+    "ru/en": "in Russian and English",
+    "fr/en": "in French and English",
+  };
+  const table = lang === "en" ? en : ru;
+  return table[raw] || "";
+}
+
+function publishedPriceNote(note) {
+  const text = publicPriceNote(note);
+  if (!text) return "";
+  if (/\d/.test(text) && /(usd|eur|rub|gbp|\$|€|₽|руб)/i.test(text)) return text;
+  return "";
+}
+
+function eventPriceFact(event, lang) {
+  if (!event) return "";
+  if (event.price_type === "free" || (isCourse(event) && (event.cost_type === "free" || event.cost_type === "free_audit"))) {
+    return lang === "en" ? "Free" : "Бесплатно";
+  }
+  if (fieldUnverified(event, "price_from") || event.price_type === "unknown") return "";
+  if (event.price_from != null && event.price_from !== "") {
+    return `${event.price_from} ${event.currency || ""}`.trim();
+  }
+  return publishedPriceNote(event.price_note);
+}
+
+function eventCleFact(event) {
+  if (!event || event.cle_cpd !== true) return "";
+  if (fieldUnverified(event, "cle_cpd")) return "";
+  if (event.cle_cpd_hours != null && event.cle_cpd_hours !== "") return `CLE/CPD ${event.cle_cpd_hours}`;
+  return "CLE/CPD";
+}
+
+function eventFactsLine(event, lang) {
+  if (!event) return "";
+  const date = isUndated(event) ? (lang === "en" ? "date TBA" : "дата уточняется") : formatEventDate(event, lang);
+  const organizer = event.organizer && event.organizer.name ? String(event.organizer.name).trim() : "";
+  const language = eventLanguageFact(event, lang);
+  return [date, eventPlaceFact(event, lang), eventPriceFact(event, lang), eventCleFact(event), language, organizer]
+    .filter(Boolean)
+    .join(" · ");
+}
+
+const DATE_MONTHS_RU_SHORT = ["", "янв", "фев", "мар", "апр", "май", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"];
+
+function eventCardPlaceFact(event, lang) {
+  if (!event) return "";
+  if (event.format === "online") return lang === "en" ? "Online" : "Онлайн";
+  const city = displayCity(event);
+  if (event.format === "hybrid") {
+    const hybrid = lang === "en" ? "Hybrid" : "Гибрид";
+    return city ? `${hybrid} · ${city}` : hybrid;
+  }
+  return city || "";
+}
+
+function eventCardFactsLine(event, lang) {
+  if (!event) return "";
+  const organizer = event.organizer && event.organizer.name ? String(event.organizer.name).trim() : "";
+  return [eventCardPlaceFact(event, lang), eventLanguageFact(event, lang), eventPriceFact(event, lang), eventCleFact(event), organizer]
+    .filter(Boolean)
+    .join(" · ");
+}
+
+function isHappeningNow(event, today) {
+  if (!event || isUndated(event) || event.date_status === "cancelled") return false;
+  const start = String(event.start_at || "").slice(0, 10);
+  const end = String(event.end_at || event.start_at || "").slice(0, 10);
+  const pivot = String(today || todayKey()).slice(0, 10);
+  return Boolean(start && end && start < end && start <= pivot && pivot <= end);
+}
+
+function isRuLocalEvent(event) {
+  if (!event) return false;
+  if (String(event.country_code || event.country || "").toUpperCase() === "RU") return true;
+  const language = String(event.language || "").trim().toLowerCase();
+  return event.format === "online" && (language === "ru" || language.indexOf("ru/") === 0);
+}
+
+function cardDateParts(event, lang) {
+  const uiLang = lang === "en" ? "en" : "ru";
+  const months = uiLang === "en" ? DATE_MONTHS_EN_SHORT : DATE_MONTHS_RU_SHORT;
+  if (!event || event.date_status === "tbd" || !event.start_at) {
+    const month = String((event && event.estimated_month) || "");
+    const monthNum = month.length === 7 ? Number(month.slice(5, 7)) : 0;
+    const year = monthNum ? month.slice(0, 4) : "";
+    const monthNames = uiLang === "en"
+      ? ["", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+      : ["", "январь", "февраль", "март", "апрель", "май", "июнь", "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь"];
+    const planned = monthNum
+      ? (uiLang === "en"
+        ? `Planned for ${monthNames[monthNum]} ${year} (estimated from previous years), date TBA`
+        : `Запланировано на ${monthNames[monthNum]} ${year} (ориентировочно, по прошлым годам), дата уточняется`)
+      : "";
+    return {
+      datetime: "",
+      day: "",
+      month: monthNum ? months[monthNum] : "",
+      until: "",
+      estimated: monthNum ? (uiLang === "en" ? "estimated" : "ориентировочно") : "",
+      tbd: monthNum ? "" : (uiLang === "en" ? "date TBA" : "дата уточняется"),
+      full: planned || (uiLang === "en" ? "date TBA" : "дата уточняется"),
+      planned,
+    };
+  }
+  const start = parseDay(event.start_at);
+  if (!start) {
+    return { datetime: "", day: "", month: "", until: "", estimated: "", tbd: uiLang === "en" ? "date TBA" : "дата уточняется", full: "", planned: "" };
+  }
+  const end = parseDay(event.end_at) || start;
+  const sameDay = start.year === end.year && start.month === end.month && start.day === end.day;
+  const sameMonth = start.year === end.year && start.month === end.month;
+  return {
+    datetime: `${start.year}-${String(start.month).padStart(2, "0")}-${String(start.day).padStart(2, "0")}`,
+    day: sameMonth && !sameDay ? `${start.day}-${end.day}` : String(start.day),
+    month: months[start.month],
+    until: sameMonth ? "" : (uiLang === "en" ? `until ${months[end.month]} ${end.day}, ${end.year}` : `до ${end.day} ${months[end.month]} ${end.year}`),
+    tbd: "",
+    estimated: "",
+    planned: "",
+    full: formatEventDate(event, lang),
+  };
+}
+
+function monthGroupLabel(event, lang) {
+  const start = String((event && event.start_at) || "");
+  if (start.length < 7) return lang === "en" ? "Date TBA" : "Дата уточняется";
+  const year = start.slice(0, 4);
+  const monthNum = Number(start.slice(5, 7));
+  const name = lang === "en" ? DATE_MONTHS_EN[monthNum] : ["", "Январь", "Февраль", "Март", "Апрель", "Май", "Июнь", "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"][monthNum];
+  return `${name} ${year}`;
+}
+
 function isPastEvent(event) {
   if (isArchive(event)) return true;
   if (isUndated(event)) return false;
@@ -193,6 +437,54 @@ function matchesFormat(event, format) {
 function matchesSpec(event, spec) {
   if (!spec || spec === "all") return true;
   return (event.specializations || []).includes(spec);
+}
+
+function normalizeSearchText(value) {
+  return String(value || "")
+    .toLowerCase()
+    .replaceAll("ё", "е")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function eventSearchHaystack(event) {
+  if (!event) return "";
+  const organizer = event.organizer && event.organizer.name ? event.organizer.name : "";
+  const city = event.city_display || event.city || "";
+  return normalizeSearchText([event.title, organizer, city].filter(Boolean).join(" "));
+}
+
+function matchesSearch(event, query) {
+  const needle = normalizeSearchText(query);
+  if (!needle) return true;
+  return eventSearchHaystack(event).includes(needle);
+}
+
+function matchesCityName(event, city) {
+  const needle = normalizeSearchText(city);
+  if (!needle) return true;
+  const value = normalizeSearchText((event && (event.city_display || event.city)) || "");
+  return Boolean(value) && value === needle;
+}
+
+function countFacet(events, filters, facet, value) {
+  const next = Object.assign({}, filters || {}, { [facet]: value });
+  return (events || []).filter((event) => eventMatchesSiteFilters(event, next)).length;
+}
+
+function eventMatchesSiteFilters(event, filters) {
+  const state = filters || {};
+  if (!matchesSearch(event, state.query || "")) return false;
+  if (!matchesCityName(event, state.city || "")) return false;
+  if (!matchesSpec(event, state.spec || "all")) return false;
+  if (!matchesCountry(event, state.country || "all")) return false;
+  if (!matchesFormat(event, state.format || "all")) return false;
+  if (!matchesCle(event, Boolean(state.cleOnly))) return false;
+  if (!matchesFree(event, Boolean(state.freeOnly))) return false;
+  if (!matchesPeriod(event, state.period || "all", state.today)) return false;
+  if (!matchesLanguage(event, state.language || "all")) return false;
+  if ((state.eventType || "all") === "hackathon" && !isHackathon(event)) return false;
+  return true;
 }
 
 const GENERIC_PRICE_NOTES = {
@@ -626,7 +918,52 @@ const PUBLIC_DROP_FIELDS = [
   "verification",
   "quality_score",
   "unverified_note",
+  "discovered_via",
+  "organizer_link_verified",
+  "source_kind",
 ];
+
+const AGGREGATOR_HOSTS = [
+  "legaltechevents.com",
+  "zakon.ru",
+  "shortread.ru",
+  "legal500.com",
+  "chinalawandpractice.com",
+  "lawctopus.com",
+  "scconline.com",
+  "lexpert.ca",
+  "iastem.org",
+  "conferenceindex.org",
+  "conferencealerts.info",
+  "researchfora.com",
+  "allinternationalconference.com",
+  "icaih-etltc.org",
+];
+const MEDIA_HOSTS = ["youtube.com", "youtu.be", "vk.com", "rutube.ru", "vimeo.com"];
+
+function urlHost(url) {
+  try {
+    return new URL(String(url || "")).hostname.toLowerCase();
+  } catch (_err) {
+    return "";
+  }
+}
+
+function hostMatches(host, list) {
+  return list.some((item) => host === item || host.endsWith("." + item));
+}
+
+function isBlockedPublicHost(url) {
+  const host = urlHost(url);
+  return Boolean(host) && (hostMatches(host, AGGREGATOR_HOSTS) || hostMatches(host, MEDIA_HOSTS));
+}
+
+function hasPublicOrganizerLink(event) {
+  if (!event) return false;
+  if (event.organizer_link_verified === false) return false;
+  if (isBlockedPublicHost(event.source_url)) return false;
+  return true;
+}
 
 function publicOrganizer(organizer) {
   if (!organizer || typeof organizer !== "object" || Array.isArray(organizer)) return organizer;
@@ -635,9 +972,36 @@ function publicOrganizer(organizer) {
   return copy;
 }
 
+function keepHttpUrl(value) {
+  return safeHttpUrl(value) ? String(value).trim() : "";
+}
+
+function sanitizePublicUrls(record) {
+  const copy = { ...record };
+  for (const field of ["source_url", "stream_url", "partner_url", "announcement_url"]) {
+    if (copy[field] != null && copy[field] !== "") copy[field] = keepHttpUrl(copy[field]) || null;
+  }
+  if (copy.organizer && typeof copy.organizer === "object") {
+    copy.organizer = { ...copy.organizer };
+    if (copy.organizer.url) copy.organizer.url = keepHttpUrl(copy.organizer.url) || null;
+  }
+  for (const field of ["post_materials", "independent_reviews"]) {
+    if (!Array.isArray(copy[field])) continue;
+    copy[field] = copy[field]
+      .map((item) => {
+        if (!item || typeof item !== "object") return null;
+        const next = { ...item };
+        if (next.url) next.url = keepHttpUrl(next.url);
+        return next.url ? next : null;
+      })
+      .filter(Boolean);
+  }
+  return copy;
+}
+
 function toPublicRecord(record) {
   if (!record || typeof record !== "object") return record;
-  const copy = { ...record };
+  const copy = sanitizePublicUrls(record);
   for (const field of PUBLIC_DROP_FIELDS) delete copy[field];
   if (copy.organizer) copy.organizer = publicOrganizer(copy.organizer);
   if (copy.price_note != null) copy.price_note = publicPriceNote(copy.price_note);
@@ -646,8 +1010,19 @@ function toPublicRecord(record) {
 
 function toPublicPayload(payload, options) {
   const today = (options && options.today) || String((payload && payload.generated_at) || "").slice(0, 10);
-  const events = filterAnnouncedEvents(payload.events || [], { ...(options || {}), today }).map(toPublicRecord);
-  const courses = (payloadCourses(payload) || []).map(toPublicRecord);
+  const catalogEvents = (payload && payload.events) || [];
+  const catalog = { events: catalogEvents, byId: indexEventsById(catalogEvents) };
+  const events = filterAnnouncedEvents(catalogEvents, { ...(options || {}), today })
+    .filter(hasPublicOrganizerLink)
+    .map((event) => {
+      const copy = toPublicRecord(event);
+      copy.estimated_month = isUndated(event) ? estimatedMonthKey(event, catalog) : "";
+      return copy;
+    })
+    .filter((event) => Boolean(safeHttpUrl(event.source_url)));
+  const courses = (payloadCourses(payload) || [])
+    .map(toPublicRecord)
+    .filter((event) => Boolean(safeHttpUrl(event.source_url)));
   return {
     schema_version: payload.schema_version || "1.0",
     generated_at: payload.generated_at,
@@ -661,6 +1036,15 @@ function parseDay(value) {
   const match = raw.match(/^(\d{4})-(\d{2})-(\d{2})$/);
   if (!match) return null;
   return { year: match[1], month: Number(match[2]), day: Number(match[3]) };
+}
+
+function escapeHtmlKeepDash(text) {
+  return stripWarningMarks(text)
+    .replaceAll("\u2014", "-")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
 }
 
 function usefulSummary(event, uiLang) {

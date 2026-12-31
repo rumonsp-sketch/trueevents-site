@@ -1,0 +1,88 @@
+/* TrueEvents: дизайн-токены. Источники и применение: DESIGN.md, 31.12.2026.
+   Подключение: build_site.py добавляет этот файл в начало /assets/site.css;
+   либо отдельный <link> перед site.css. Внешних зависимостей нет.
+   В media queries переменные CSS не подставляются: используются те же значения
+   767px (мобильный), 1023px (свёрнутые фильтры), 1024px (десктоп). */
+:root {
+  color-scheme: light;
+
+  /* Цвета */
+  --te-color-bg: #FFFFFF; /* извлечено: confs.tech, body */
+  --te-color-surface: #F8F8F8; /* извлечено: Luma, background */
+  --te-color-text: #151515; /* извлечено: Luma, textPrimary */
+  --te-color-text-muted: #5A5A5A; /* извлечено: confs.tech, вторичный текст */
+  --te-color-accent: #005A9C; /* извлечено: confs.tech, ссылки */
+  --te-color-accent-hover: #004375; /* предложение */
+  --te-color-on-accent: #FFFFFF; /* предложение */
+  --te-color-accent-soft: #EAF3FA; /* предложение */
+  --brand-navy: #1E3A5F; /* извлечено: extension/icons/icon128.png, тёмно-синий корпуса календаря */
+  --brand-gold: #C9A24A; /* извлечено: extension/icons/icon128.png, золотая лента; только линии и фоны */
+  --brand-gold-soft: #F3E7C7; /* предложение: светлая золотистая заливка hover таблетки */
+  --brand-invite-bg: #F7F8FA; /* предложение: фон плашки-приглашения */
+  --te-color-divider: #EEEEEE; /* извлечено: confs.tech, разделители */
+  --te-color-border: #767676; /* предложение: граница элементов управления */
+  --te-color-hover: rgba(0, 0, 0, 0.03); /* предложение: близко к #00000008 у confs.tech */
+  --te-color-focus: #005A9C; /* предложение */
+  --te-color-success: #17643A; /* предложение */
+  --te-color-success-bg: #E8F5ED; /* предложение */
+  --te-color-warning: #663C00; /* извлечено: confs.tech, предупреждение */
+  --te-color-warning-bg: #FFF4E5; /* извлечено: confs.tech, предупреждение */
+  --te-color-danger: #A32020; /* предложение */
+  --te-color-danger-bg: #FDECEC; /* предложение */
+
+  /* Шрифты */
+  --te-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", system-ui, sans-serif; /* предложение: системный стек по образцу Luma без загрузки шрифта */
+  --te-font-numeric: tabular-nums; /* предложение: использовать как font-variant-numeric */
+  --te-text-xs: 0.8125rem; /* извлечено: Luma --font-size-xs, 13px */
+  --te-text-sm: 0.875rem; /* извлечено: confs.tech и Luma, 14px */
+  --te-text-base: 1rem; /* извлечено: оба образца, 16px */
+  --te-text-title: 1.125rem; /* предложение: название события, 18px */
+  --te-text-h2: 1.25rem; /* извлечено: Luma h2, 20px */
+  --te-text-date: 1.75rem; /* предложение: день в колонке даты, 28px */
+  --te-text-h1: 2rem; /* предложение: 32px */
+  --te-text-brand: 1.75rem; /* предложение: 28px */
+  --te-text-h1-mobile: 1.625rem; /* предложение: 26px */
+  --te-text-brand-mobile: 1.375rem; /* предложение: 22px */
+  --te-text-date-mobile: 1.5rem; /* предложение: 24px */
+  --te-weight-regular: 400; /* извлечено: Luma */
+  --te-weight-medium: 500; /* извлечено: Luma */
+  --te-weight-semibold: 600; /* извлечено: Luma --font-weight-bold */
+  --te-weight-bold: 700; /* извлечено: confs.tech */
+  --te-leading-tight: 1.2; /* предложение */
+  --te-leading-snug: 1.35; /* предложение */
+  --te-leading-body: 1.5; /* извлечено: confs.tech, текст события */
+
+  /* Отступы и размеры */
+  --te-space-1: 4px; /* предложение: шкала с шагом 4px */
+  --te-space-2: 8px; /* предложение */
+  --te-space-3: 12px; /* предложение */
+  --te-space-4: 16px; /* предложение */
+  --te-space-5: 20px; /* предложение */
+  --te-space-6: 24px; /* предложение */
+  --te-space-8: 32px; /* предложение */
+  --te-space-10: 40px; /* предложение */
+  --te-space-12: 48px; /* предложение */
+  --te-container: 1120px; /* предложение: шире 1000px у confs.tech, чтобы вместить фильтры */
+  --te-gutter: 24px; /* предложение */
+  --te-gutter-mobile: 16px; /* извлечено: confs.tech и Luma, 1rem */
+  --te-header-height: 60px; /* предложение: требование 56-64px */
+  --te-header-height-mobile: 56px; /* предложение */
+  --te-control-height: 40px; /* извлечено: confs.tech, поиск и даты */
+  --te-action-height: 36px; /* предложение: компактные действия карточки на десктопе */
+  --te-touch-target: 44px; /* предложение по site-v2: мобильные элементы управления */
+  --te-checkbox-size: 18px; /* предложение */
+  --te-date-col: 124px; /* предложение: колонка даты, чтобы «ориентировочно» помещалось целиком */
+  --te-date-col-mobile: 64px; /* предложение */
+  --te-facts-width: 320px; /* предложение */
+  --te-reading-width: 68ch; /* предложение */
+
+  /* Радиусы, тени, слои */
+  --te-radius-sm: 4px; /* извлечено: confs.tech */
+  --te-radius-md: 8px; /* извлечено: Luma --border-radius */
+  --te-radius-card: 12px; /* извлечено: Luma --card-border-radius */
+  --te-radius-pill: 999px; /* предложение: чипы */
+  --te-shadow-card: none; /* предложение: плоский список */
+  --te-shadow-popover: 0 4px 16px rgba(0, 0, 0, 0.14); /* предложение */
+  --te-highlight-height: 3px; /* извлечено: confs.tech, активная ссылка */
+  --te-z-dropdown: 30; /* предложение */
+}
